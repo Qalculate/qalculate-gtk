@@ -297,7 +297,10 @@ void on_tFunctions_selection_changed(GtkTreeSelection *treeselection, gpointer) 
 			str += "\n";
 			if(f->subtype() == SUBTYPE_DATA_SET) {
 				str += "\n";
-				gchar *gstr = g_strdup_printf(_("Retrieves data from the %s data set for a given object and property. If \"info\" is typed as property, a dialog window will pop up with all properties of the object."), f->title(true, printops.use_unicode_signs, &can_display_unicode_string_function, (void*) gtk_builder_get_object(functions_builder, "functions_textview_description")).c_str());
+				string sinfo = "info";
+				MathFunction *f_atom = CALCULATOR->getActiveFunction("atom");
+				if(f_atom) sinfo = f_atom->getDefaultValue(2);
+				gchar *gstr = g_strdup_printf(_("Retrieves data from the %s data set for a given object and property. If \"%s\" is typed as property, a dialog window will pop up with all properties of the object."), f->title(true, printops.use_unicode_signs, &can_display_unicode_string_function, (void*) gtk_builder_get_object(functions_builder, "functions_textview_description")).c_str(), sinfo.c_str());
 				str += gstr;
 				g_free(gstr);
 				str += "\n";

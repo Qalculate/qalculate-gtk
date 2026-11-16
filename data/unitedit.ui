@@ -500,7 +500,7 @@
                     <property name="can-focus">True</property>
                     <property name="tooltip-text" translatable="yes">Relation to the base unit. For linear relations this should just be a number.
 
-For non-linear relations use \x for the factor and \y for the exponent (e.g. "\x + 273.15" for the relation between degrees Celsius and Kelvin).</property>
+For non-linear relations use \x for the factor and \y for the exponent (e.g. "\x + 273.15" for the relation between degrees Celsius and kelvin).</property>
                     <property name="primary-icon-activatable">False</property>
                     <property name="secondary-icon-activatable">False</property>
                     <signal name="changed" handler="on_unit_changed" swapped="no"/>

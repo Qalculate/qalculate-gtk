@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: qalculate-gtk\n"
 "Report-Msgid-Bugs-To: https://github.com/Qalculate/qalculate-gtk/issues\n"
-"POT-Creation-Date: 2026-09-28 10:48+0200\n"
+"POT-Creation-Date: 2026-11-16 14:57+0100\n"
 "PO-Revision-Date: 2021-05-19:37+0200\n"
 "Last-Translator: Jaap Woldringh <jjh.woldringh@planet.nl>\n"
 "Language-Team:  <kde-i18n-nl@kde.org.>\n"
@@ -19,8 +19,8 @@ msgstr ""
 "X-Generator: KBabel 1.11.2\n"
 "Plural-Forms:  nplurals=2; plural=(n != 1);\n"
 
-#: data/qalculate-gtk.desktop.in:3 src/mainwindow.cc:8640
-#: src/mainwindow.cc:8647
+#: data/qalculate-gtk.desktop.in:3 src/mainwindow.cc:8643
+#: src/mainwindow.cc:8650
 msgid "Qalculate!"
 msgstr "Qalculate!"
 
@@ -30,7 +30,7 @@ msgid "Calculator"
 msgstr "Qalculate!"
 
 #: data/qalculate-gtk.desktop.in:5 data/qalculate-gtk.noinst.appdata.xml:8
-#: src/mainwindow.cc:7254
+#: src/mainwindow.cc:7257
 msgid "Powerful and easy to use calculator"
 msgstr "Gemakkelijk te gebruiken rekenmachine met veel mogelijkheden"
 
@@ -77,12 +77,12 @@ msgstr "Regels met betrekking tot argumenten"
 #: data/matrix.ui:40 data/matrixedit.ui:53 data/shortcuts.ui:175
 #: data/unitedit.ui:59 data/unknownedit.ui:38 data/variableedit.ui:38
 #: src/exportcsvdialog.cc:45 src/exportcsvdialog.cc:47
-#: src/expressionedit.cc:1423 src/historyview.cc:2835 src/historyview.cc:2933
-#: src/historyview.cc:2978 src/importcsvdialog.cc:49 src/importcsvdialog.cc:51
+#: src/expressionedit.cc:1423 src/historyview.cc:2838 src/historyview.cc:2936
+#: src/historyview.cc:2981 src/importcsvdialog.cc:49 src/importcsvdialog.cc:51
 #: src/insertfunctiondialog.cc:65 src/insertfunctiondialog.cc:108
 #: src/insertfunctiondialog.cc:110 src/insertfunctiondialog.cc:973
-#: src/insertfunctiondialog.cc:1081 src/mainwindow.cc:719
-#: src/mainwindow.cc:6955 src/mainwindow.cc:6957 src/mainwindow.cc:7926
+#: src/insertfunctiondialog.cc:1081 src/mainwindow.cc:720
+#: src/mainwindow.cc:6958 src/mainwindow.cc:6960 src/mainwindow.cc:7929
 #: src/matrixdialog.cc:389 src/menubar.cc:1217 src/menubar.cc:1258
 #: src/plotdialog.cc:378 src/plotdialog.cc:380 src/resultview.cc:552
 #: src/resultview.cc:554
@@ -94,11 +94,11 @@ msgstr ""
 #: data/datasets.ui:39 data/functionedit.ui:53 data/functionedit.ui:671
 #: data/matrixedit.ui:68 data/shortcuts.ui:205 data/unitedit.ui:74
 #: data/unknownedit.ui:53 data/variableedit.ui:53 src/expressionedit.cc:1423
-#: src/historyview.cc:2835 src/historyview.cc:2933 src/historyview.cc:2978
+#: src/historyview.cc:2838 src/historyview.cc:2936 src/historyview.cc:2981
 #: src/insertfunctiondialog.cc:65 src/insertfunctiondialog.cc:973
-#: src/insertfunctiondialog.cc:1081 src/mainwindow.cc:719 src/mainwindow.cc:795
-#: src/mainwindow.cc:866 src/mainwindow.cc:921 src/mainwindow.cc:1002
-#: src/mainwindow.cc:1058 src/mainwindow.cc:7926
+#: src/insertfunctiondialog.cc:1081 src/mainwindow.cc:720 src/mainwindow.cc:796
+#: src/mainwindow.cc:867 src/mainwindow.cc:922 src/mainwindow.cc:1003
+#: src/mainwindow.cc:1059 src/mainwindow.cc:7929
 msgid "_OK"
 msgstr ""
 
@@ -177,7 +177,7 @@ msgid "Object"
 msgstr "Object"
 
 #: data/argumentrules.ui:118 data/datasetedit.ui:765 data/main.ui:765
-#: data/plot.ui:235 src/functionsdialog.cc:579
+#: data/plot.ui:235 src/functionsdialog.cc:582
 msgid "Function"
 msgstr "Functie"
 
@@ -262,7 +262,7 @@ msgstr "Type"
 #: data/datasetedit.ui:656 data/functionedit.ui:93 data/matrixedit.ui:107
 #: data/unitedit.ui:113 data/unknownedit.ui:88 data/variableedit.ui:92
 #: src/conversionview.cc:508 src/dataseteditdialog.cc:227
-#: src/functioneditdialog.cc:500 src/historyview.cc:2940 src/menubar.cc:1224
+#: src/functioneditdialog.cc:500 src/historyview.cc:2943 src/menubar.cc:1224
 #: src/nameseditdialog.cc:155 src/unitsdialog.cc:1009
 msgid "Name"
 msgstr "Naam"
@@ -277,8 +277,8 @@ msgstr "Aangepast lettertype voor status"
 #: data/namesedit.ui:24 data/nbases.ui:24 data/percentage.ui:56 data/plot.ui:99
 #: data/precision.ui:31 data/preferences.ui:104 data/setbase.ui:38
 #: data/shortcuts.ui:25 data/units.ui:26 data/variables.ui:24
-#: src/historyview.cc:2800 src/insertfunctiondialog.cc:448
-#: src/mainwindow.cc:723 src/mainwindow.cc:724 src/mainwindow.cc:726
+#: src/historyview.cc:2803 src/insertfunctiondialog.cc:448
+#: src/mainwindow.cc:724 src/mainwindow.cc:725 src/mainwindow.cc:727
 #: src/matrixdialog.cc:381 src/periodictabledialog.cc:86
 msgid "_Close"
 msgstr ""
@@ -379,7 +379,7 @@ msgstr "Beschrijvende naam"
 
 #: data/csvimport.ui:130 data/functionedit.ui:465 data/main.ui:4389
 #: data/matrixedit.ui:425 data/unitedit.ui:125 data/variableedit.ui:223
-#: src/conversionview.cc:519 src/functionsdialog.cc:593 src/unitsdialog.cc:1023
+#: src/conversionview.cc:519 src/functionsdialog.cc:596 src/unitsdialog.cc:1023
 #: src/variablesdialog.cc:544
 msgid "Category"
 msgstr "Categorie"
@@ -540,7 +540,7 @@ msgstr "Be_werken"
 msgid "_Delete"
 msgstr "Wissen"
 
-#: data/datasetedit.ui:636 src/datasetsdialog.cc:163 src/functionsdialog.cc:391
+#: data/datasetedit.ui:636 src/datasetsdialog.cc:163 src/functionsdialog.cc:394
 msgid "Properties"
 msgstr "Eigenschappen"
 
@@ -754,7 +754,7 @@ msgstr "_Toevoegen"
 msgid "_Remove"
 msgstr "_Wissen"
 
-#: data/functionedit.ui:333 src/functionsdialog.cc:332
+#: data/functionedit.ui:333 src/functionsdialog.cc:335
 msgid "Arguments"
 msgstr "Argumenten"
 
@@ -825,7 +825,7 @@ msgid "(De)activate the selected function"
 msgstr "De geselecteerde functie (de)activeren"
 
 #: data/functions.ui:322 data/units.ui:516 data/variables.ui:325
-#: src/functionsdialog.cc:431 src/unitsdialog.cc:389 src/util.cc:1367
+#: src/functionsdialog.cc:434 src/unitsdialog.cc:389 src/util.cc:1368
 #: src/variablesdialog.cc:352
 msgid "Deac_tivate"
 msgstr "Uit_schakelen"
@@ -1081,7 +1081,7 @@ msgid "Select Result and Expression Base…"
 msgstr "Selecteer grondtal voor antwoord en expressie…"
 
 #: data/main.ui:1226 data/main.ui:4717 data/nbases.ui:77
-#: data/preferences.ui:1077 data/preferences.ui:1133 data/setbase.ui:84
+#: data/preferences.ui:1078 data/preferences.ui:1134 data/setbase.ui:84
 #: data/setbase.ui:323 src/expressionedit.cc:1580 src/keypad.cc:1012
 #: src/numberbasesdialog.cc:209 src/numberbasesdialog.cc:251
 msgid "Binary"
@@ -1106,7 +1106,7 @@ msgid "Duodecimal"
 msgstr "Duodecimaal"
 
 #: data/main.ui:1265 data/main.ui:4721 data/nbases.ui:210
-#: data/preferences.ui:1093 data/preferences.ui:1149 data/setbase.ui:152
+#: data/preferences.ui:1094 data/preferences.ui:1150 data/setbase.ui:152
 #: data/setbase.ui:391 src/expressionedit.cc:1584 src/keypad.cc:1015
 #: src/numberbasesdialog.cc:213 src/numberbasesdialog.cc:255
 msgid "Hexadecimal"
@@ -1296,7 +1296,7 @@ msgstr "Gemengde"
 msgid "Interval Display"
 msgstr "Tonen interval"
 
-#: data/main.ui:1832 src/mainwindow.cc:1031
+#: data/main.ui:1832 src/mainwindow.cc:1032
 #, fuzzy
 msgid "Adaptive"
 msgstr "Negatief"
@@ -1313,7 +1313,7 @@ msgstr ""
 msgid "Plus/Minus"
 msgstr ""
 
-#: data/main.ui:1867 data/preferences.ui:1893 src/mainwindow.cc:815
+#: data/main.ui:1867 data/preferences.ui:1894 src/mainwindow.cc:816
 #, fuzzy
 msgid "Relative"
 msgstr "Relatie"
@@ -1503,7 +1503,7 @@ msgid "Angle Unit"
 msgstr "Hoekeenheid"
 
 #: data/main.ui:2364 data/plot.ui:423 data/plot.ui:1329
-#: data/preferences.ui:1450 src/buttonseditdialog.cc:462
+#: data/preferences.ui:1451 src/buttonseditdialog.cc:462
 msgid "None"
 msgstr "Geen"
 
@@ -1531,7 +1531,7 @@ msgstr "Waarschuwen wanneer onbekende noemers ongelijk nul worden aangenomen"
 msgid "Warn About Denominators Assumed Non-Zero"
 msgstr "Waarschuwen als noemers ongelijk nul worden aangenomen"
 
-#: data/main.ui:2601 src/expressionedit.cc:1567 src/mainwindow.cc:1002
+#: data/main.ui:2601 src/expressionedit.cc:1567 src/mainwindow.cc:1003
 msgid "Parsing Mode"
 msgstr "Interpretatie modus"
 
@@ -1667,7 +1667,7 @@ msgstr ""
 msgid "_About"
 msgstr "_Info over"
 
-#: data/main.ui:3130 src/util.cc:961
+#: data/main.ui:3130 src/util.cc:962
 #, fuzzy
 msgid "Toggle minimal window"
 msgstr "Exactmodus aan/uit"
@@ -1744,7 +1744,7 @@ msgstr "Het antwoord converteren naar de geselecteerde eenheid"
 msgid "Calculate the square root of the selected value"
 msgstr "Het antwoord converteren naar de geselecteerde eenheid"
 
-#: data/main.ui:3802 src/historyview.cc:3708
+#: data/main.ui:3802 src/historyview.cc:3721
 msgid "History"
 msgstr "Geschiedenis"
 
@@ -1947,7 +1947,7 @@ msgstr ""
 msgid "Convert number bases"
 msgstr "Getallen converteren naar ander grondtal"
 
-#: data/main.ui:5756 src/util.cc:964
+#: data/main.ui:5756 src/util.cc:965
 msgid "Manage units"
 msgstr "Eenheden beheren"
 
@@ -1987,12 +1987,12 @@ msgstr "OCT"
 msgid "DEC"
 msgstr "DEL"
 
-#: data/main.ui:6204 data/preferences.ui:1124
+#: data/main.ui:6204 data/preferences.ui:1125
 #, fuzzy
 msgid "Two's complement input"
 msgstr "Voltooien toestaan"
 
-#: data/main.ui:6225 data/preferences.ui:1112
+#: data/main.ui:6225 data/preferences.ui:1113
 msgid "Two's complement output"
 msgstr ""
 
@@ -2085,7 +2085,7 @@ msgid "Insert Parsed Text"
 msgstr "Invoegen"
 
 #: data/main.ui:8456 data/main.ui:9265 data/main.ui:9548
-#: src/searchprovider.cc:542
+#: src/searchprovider.cc:543
 msgid "Copy"
 msgstr "Kopiëren"
 
@@ -2102,12 +2102,12 @@ msgstr "_Antwoord kopiëren"
 msgid "Search…"
 msgstr ""
 
-#: data/main.ui:8496 src/historyview.cc:3230 src/historyview.cc:3245
+#: data/main.ui:8496 src/historyview.cc:3233 src/historyview.cc:3248
 #, fuzzy
 msgid "Search by Date…"
 msgstr "Datum invoegen…"
 
-#: data/main.ui:8511 src/historyview.cc:3227
+#: data/main.ui:8511 src/historyview.cc:3230
 msgid "Add Bookmark…"
 msgstr ""
 
@@ -2119,7 +2119,7 @@ msgstr ""
 msgid "Protect"
 msgstr ""
 
-#: data/main.ui:8543 src/historyview.cc:3220
+#: data/main.ui:8543 src/historyview.cc:3223
 msgid "Add Comment…"
 msgstr ""
 
@@ -2319,7 +2319,7 @@ msgstr "Selecteer grondtal…"
 msgid "Display Expression Status"
 msgstr "Expressiestatus tonen"
 
-#: data/main.ui:9570 src/util.cc:966
+#: data/main.ui:9570 src/util.cc:967
 msgid "Store result"
 msgstr "Antwoord opslaan"
 
@@ -2937,7 +2937,7 @@ msgstr "Functie"
 
 #: data/preferences.ui:671 data/preferences.ui:709 data/preferences.ui:782
 #: data/preferences.ui:812 src/buttonseditdialog.cc:183
-#: src/datasetsdialog.cc:524 src/modes.cc:46 src/modes.cc:57 src/util.cc:1065
+#: src/datasetsdialog.cc:524 src/modes.cc:46 src/modes.cc:57 src/util.cc:1066
 msgid "Default"
 msgstr "Standaard"
 
@@ -2996,45 +2996,45 @@ msgstr ""
 msgid "Language"
 msgstr "Taal"
 
-#: data/preferences.ui:841
+#: data/preferences.ui:842
 msgid "Tooltips"
 msgstr ""
 
-#: data/preferences.ui:855
+#: data/preferences.ui:856
 msgid "Show all"
 msgstr ""
 
-#: data/preferences.ui:856
+#: data/preferences.ui:857
 #, fuzzy
 msgid "Hide in keypad"
 msgstr "Voltooien toestaan"
 
-#: data/preferences.ui:857
+#: data/preferences.ui:858
 #, fuzzy
 msgid "Hide all"
 msgstr "Verbergen"
 
-#: data/preferences.ui:875
+#: data/preferences.ui:876
 #, fuzzy
 msgid "Show result above expression"
 msgstr "Eenheidexpressie"
 
-#: data/preferences.ui:902
+#: data/preferences.ui:903
 #, fuzzy
 msgid "Number of expression lines"
 msgstr "Expressie hier invoeren"
 
-#: data/preferences.ui:928
+#: data/preferences.ui:929
 #, fuzzy
 #| msgid "Custom result font"
 msgid "Custom result height"
 msgstr "Aangepast lettertype voor antwoord"
 
-#: data/preferences.ui:968
+#: data/preferences.ui:969
 msgid "Display expression status"
 msgstr "Expressiestatus tonen"
 
-#: data/preferences.ui:972
+#: data/preferences.ui:973
 msgid ""
 "If as-you-type expression status shall be displayed below the expression "
 "entry"
@@ -3042,12 +3042,12 @@ msgstr ""
 "Indien status expressie zoals u-die-intypt moet worden getoond onder de "
 "invoer van de expressie"
 
-#: data/preferences.ui:986
+#: data/preferences.ui:987
 #, fuzzy
 msgid "Show parsed expression in result field"
 msgstr "Expressieveld is leeg."
 
-#: data/preferences.ui:990
+#: data/preferences.ui:991
 #, fuzzy
 msgid ""
 "If as-you-type expression interpretation shall be displayed in the result "
@@ -3056,76 +3056,76 @@ msgstr ""
 "Indien status expressie zoals u-die-intypt moet worden getoond onder de "
 "invoer van de expressie"
 
-#: data/preferences.ui:1004
+#: data/preferences.ui:1005
 msgid "Persistent keypad"
 msgstr ""
 
-#: data/preferences.ui:1020
+#: data/preferences.ui:1021
 msgid "Disable cursor blinking"
 msgstr ""
 
-#: data/preferences.ui:1047
+#: data/preferences.ui:1048
 msgid "Look & Feel"
 msgstr "Uitstraling & gevoel"
 
-#: data/preferences.ui:1081
+#: data/preferences.ui:1082
 msgid ""
 "If two's complement representation shall be used for negative binary numbers."
 msgstr ""
 
-#: data/preferences.ui:1097
+#: data/preferences.ui:1098
 msgid ""
 "If two's complement representation shall be used for negative hexadecimal "
 "numbers."
 msgstr ""
 
-#: data/preferences.ui:1137
+#: data/preferences.ui:1138
 msgid ""
 "Enables two's complement representation for input of negative binary "
 "numbers. All binary numbers starting with 1 are negative, unless binary bits "
 "is set."
 msgstr ""
 
-#: data/preferences.ui:1153
+#: data/preferences.ui:1154
 msgid ""
 "Enables two's complement representation for input of negative hexadecimal "
 "numbers. All hexadecimal numbers starting with 8 or higher are negative, "
 "unless binary bits is set."
 msgstr ""
 
-#: data/preferences.ui:1168
+#: data/preferences.ui:1169
 #, fuzzy
 msgid "Binary bits"
 msgstr "Binair"
 
-#: data/preferences.ui:1181
+#: data/preferences.ui:1182
 msgid "Automatic"
 msgstr ""
 
-#: data/preferences.ui:1208
+#: data/preferences.ui:1209
 #, fuzzy
 msgid "Use lower case letters in non-decimal numbers"
 msgstr "Kleine letters voor getallen gebruiken"
 
-#: data/preferences.ui:1212
+#: data/preferences.ui:1213
 msgid "If lower case letters should be used in numbers with non-decimal base"
 msgstr "Indien kleine letters moeten worden gebruikt in niet-decimale getallen"
 
-#: data/preferences.ui:1225
+#: data/preferences.ui:1226
 msgid "Use special duodecimal symbols"
 msgstr ""
 
-#: data/preferences.ui:1229
+#: data/preferences.ui:1230
 msgid ""
 "If ↊ and ↋ (or X and E) shall be used instead of A and B for digits 10 and "
 "11 in numbers with base 12"
 msgstr ""
 
-#: data/preferences.ui:1242
+#: data/preferences.ui:1243
 msgid "Alternative base prefixes"
 msgstr "Alternatieve voorvoegsels voor het grondtal"
 
-#: data/preferences.ui:1246
+#: data/preferences.ui:1247
 msgid ""
 "If hexadecimal numbers shall be displayed with \"0x0\" and binary numbers "
 "with \"0b00\" as prefixes"
@@ -3133,37 +3133,37 @@ msgstr ""
 "Of hexadecimale getallen moeten worden getoond met het voorvoegsel \"0x0\" "
 "en binaire getallen net het voorvoegsel \"0b00\""
 
-#: data/preferences.ui:1259
+#: data/preferences.ui:1260
 msgid "Spell out logical operators"
 msgstr "Logische operatoren voluit spellen"
 
-#: data/preferences.ui:1263
+#: data/preferences.ui:1264
 msgid "If logical and/or shall be displayed as \"&&\"/\"||\" or \"and\"/\"or\""
 msgstr ""
 "Indien logische and/or moeten worden getoond als \"&&\"/\"||\" of als "
 "\"and\"/\"or\""
 
-#: data/preferences.ui:1288
+#: data/preferences.ui:1289
 msgid "Use E-notation instead of 10<sup><i>n</i></sup>"
 msgstr ""
 
-#: data/preferences.ui:1302
+#: data/preferences.ui:1303
 msgid "Use lower case \"e\" (as in 1e10)"
 msgstr "Kleine letter \"e\" gebruiken (Bv. 1e10)"
 
-#: data/preferences.ui:1306
+#: data/preferences.ui:1307
 msgid "If \"e\" shall be used instead of \"E\" in numbers"
 msgstr "Indien in getallen \"e\" moet worden gebruikt in plaats van \"E\""
 
-#: data/preferences.ui:1319
+#: data/preferences.ui:1320
 msgid "Use comma as decimal separator"
 msgstr ""
 
-#: data/preferences.ui:1336
+#: data/preferences.ui:1337
 msgid "Ignore comma in numbers"
 msgstr "Komma in getallen negeren"
 
-#: data/preferences.ui:1340
+#: data/preferences.ui:1341
 #, fuzzy
 msgid ""
 "Allow commas, ',', to be used as thousands separator instead of as an "
@@ -3172,11 +3172,11 @@ msgstr ""
 "Toestaan dat punten, '.', worden gebruikt als scheidingsteken voor "
 "duizendtallen in plaats van als een alternatief decimaal teken"
 
-#: data/preferences.ui:1353
+#: data/preferences.ui:1354
 msgid "Ignore dots in numbers"
 msgstr "Punten in getallen negeren"
 
-#: data/preferences.ui:1357
+#: data/preferences.ui:1358
 #, fuzzy
 msgid ""
 "Allow dots, '.', to be used as thousands separator instead of as an "
@@ -3185,138 +3185,138 @@ msgstr ""
 "Toestaan dat punten, '.', worden gebruikt als scheidingsteken voor "
 "duizendtallen in plaats van als een alternatief decimaal teken"
 
-#: data/preferences.ui:1370
+#: data/preferences.ui:1371
 msgid "Use 'j' as imaginary unit"
 msgstr ""
 
-#: data/preferences.ui:1374
+#: data/preferences.ui:1375
 msgid ""
 "Use 'j' (instead of 'i') as default symbol for the imaginary unit, and place "
 "it in front of the imaginary part."
 msgstr ""
 
-#: data/preferences.ui:1388
+#: data/preferences.ui:1389
 msgid "Copy result as unformatted ASCII by default"
 msgstr ""
 
-#: data/preferences.ui:1406
+#: data/preferences.ui:1407
 #, fuzzy
 msgid "Use overline for repeating decimals"
 msgstr "Oneindige reeksen aangeven"
 
-#: data/preferences.ui:1410
+#: data/preferences.ui:1411
 msgid ""
 "Use overline (vinculum), instead of ellipsis, for repeating decimals when "
 "indicate repeating decimals is enabled."
 msgstr ""
 
-#: data/preferences.ui:1437
+#: data/preferences.ui:1438
 msgid "Digit grouping"
 msgstr ""
 
-#: data/preferences.ui:1451
+#: data/preferences.ui:1452
 msgid "Standard"
 msgstr ""
 
-#: data/preferences.ui:1452
+#: data/preferences.ui:1453
 msgid "Local"
 msgstr ""
 
-#: data/preferences.ui:1453
+#: data/preferences.ui:1454
 msgid "Custom"
 msgstr ""
 
-#: data/preferences.ui:1510
+#: data/preferences.ui:1511
 msgid "Multiplication sign"
 msgstr "Teken voor vermenigvuldigen"
 
-#: data/preferences.ui:1668
+#: data/preferences.ui:1669
 msgid "Division sign"
 msgstr "Teken voor deling"
 
-#: data/preferences.ui:1695
+#: data/preferences.ui:1696
 #, fuzzy
 msgid "Numbers & Operators"
 msgstr "Grondtal talstelsel"
 
-#: data/preferences.ui:1718
+#: data/preferences.ui:1719
 #, fuzzy
 msgid "Use binary prefixes for information units"
 msgstr "De geselecteerde eenheid wissen"
 
-#: data/preferences.ui:1722
+#: data/preferences.ui:1723
 msgid ""
 "Use binary, instead of decimal, prefixes by default for information units "
 "(e.g. bytes)."
 msgstr ""
 
-#: data/preferences.ui:1735
+#: data/preferences.ui:1736
 #, fuzzy
 msgid "Copy unformatted ASCII without units"
 msgstr "Niet-opgemaakte ASCII kopiëren"
 
-#: data/preferences.ui:1752
+#: data/preferences.ui:1753
 msgid "Conversion to local currency"
 msgstr ""
 
-#: data/preferences.ui:1756
+#: data/preferences.ui:1757
 msgid ""
 "Automatically convert to the local currency when optimal unit conversion is "
 "activated."
 msgstr ""
 
-#: data/preferences.ui:1780
+#: data/preferences.ui:1781
 msgid "Local currency"
 msgstr ""
 
-#: data/preferences.ui:1818
+#: data/preferences.ui:1819
 msgid "Exchange rates updates"
 msgstr "Wisselkoersen ophalen"
 
-#: data/preferences.ui:1855
+#: data/preferences.ui:1856
 #, fuzzy
 msgid "Temperature calculation mode:"
 msgstr "Percentage berekenen"
 
-#: data/preferences.ui:1871 src/mainwindow.cc:808
+#: data/preferences.ui:1872 src/mainwindow.cc:809
 msgid "Absolute"
 msgstr ""
 
-#: data/preferences.ui:1915 src/mainwindow.cc:822
+#: data/preferences.ui:1916 src/mainwindow.cc:823
 msgid "Hybrid"
 msgstr ""
 
-#: data/preferences.ui:1955
+#: data/preferences.ui:1956
 msgid "Units & Currencies"
 msgstr ""
 
-#: data/preferences.ui:1980
+#: data/preferences.ui:1981
 msgid "Show expression completion suggestions"
 msgstr ""
 
-#: data/preferences.ui:1996
+#: data/preferences.ui:1997
 msgid "Search titles and countries"
 msgstr ""
 
-#: data/preferences.ui:2030 data/preferences.ui:2042
+#: data/preferences.ui:2031 data/preferences.ui:2043
 #, fuzzy
 msgid "Minimum characters"
 msgstr "Binaire waarde"
 
-#: data/preferences.ui:2068
+#: data/preferences.ui:2069
 msgid "Popup delay (ms)"
 msgstr ""
 
-#: data/preferences.ui:2101
+#: data/preferences.ui:2102
 #, fuzzy
 msgid "Completion"
 msgstr "Voltooien toestaan"
 
-#: data/preferences.ui:2126
+#: data/preferences.ui:2127
 msgid "Custom status font"
 msgstr "Aangepast lettertype voor status"
 
-#: data/preferences.ui:2130
+#: data/preferences.ui:2131
 msgid ""
 "If you want to use a font other than the default in the status display below "
 "the expression entry"
@@ -3324,61 +3324,61 @@ msgstr ""
 "Indien u voor het tonen van de status onder de invoer van expressies een "
 "ander dan het standaardfont wilt gebruiken"
 
-#: data/preferences.ui:2178
+#: data/preferences.ui:2179
 msgid "Custom expression font"
 msgstr "Aangepast lettertype voor expressie"
 
-#: data/preferences.ui:2182
+#: data/preferences.ui:2183
 msgid ""
 "If you want to use a font other than the default in the expression entry"
 msgstr ""
 "Indien u bij het invoeren van expressies een ander dan het standaardfont "
 "wilt gebruiken"
 
-#: data/preferences.ui:2196
+#: data/preferences.ui:2197
 msgid "Custom result font"
 msgstr "Aangepast lettertype voor antwoord"
 
-#: data/preferences.ui:2200
+#: data/preferences.ui:2201
 msgid "If you want to use a font other than the default in the result display"
 msgstr ""
 "Indien u voor het tonen van het antwoord een ander dan het standaardfont "
 "wilt gebruiken"
 
-#: data/preferences.ui:2230
+#: data/preferences.ui:2231
 #, fuzzy
 msgid "Custom keypad font"
 msgstr "Aangepast lettertype voor status"
 
-#: data/preferences.ui:2234
+#: data/preferences.ui:2235
 #, fuzzy
 msgid "If you want to use a font other than the default in the keypad"
 msgstr ""
 "Indien u voor het tonen van het antwoord een ander dan het standaardfont "
 "wilt gebruiken"
 
-#: data/preferences.ui:2268
+#: data/preferences.ui:2269
 msgid "Status warning color"
 msgstr "Kleur waarschuwingstatus"
 
-#: data/preferences.ui:2280
+#: data/preferences.ui:2281
 msgid "Status error color"
 msgstr "Kleur foutstatus"
 
-#: data/preferences.ui:2292
+#: data/preferences.ui:2293
 msgid "Text color"
 msgstr ""
 
-#: data/preferences.ui:2340
+#: data/preferences.ui:2341
 msgid "Highlight parenthesis background"
 msgstr ""
 
-#: data/preferences.ui:2393
+#: data/preferences.ui:2394
 #, fuzzy
 msgid "Custom application font"
 msgstr "Aangepast lettertype voor expressie"
 
-#: data/preferences.ui:2397
+#: data/preferences.ui:2398
 #, fuzzy
 msgid ""
 "If you want to use a font other than the default for the whole application"
@@ -3386,19 +3386,19 @@ msgstr ""
 "Indien u voor het tonen van het antwoord een ander dan het standaardfont "
 "wilt gebruiken"
 
-#: data/preferences.ui:2411
+#: data/preferences.ui:2412
 #, fuzzy
 msgid "Custom history font"
 msgstr "Aangepast lettertype voor status"
 
-#: data/preferences.ui:2415
+#: data/preferences.ui:2416
 #, fuzzy
 msgid "If you want to use a font other than the default in the history list"
 msgstr ""
 "Indien u voor het tonen van het antwoord een ander dan het standaardfont "
 "wilt gebruiken"
 
-#: data/preferences.ui:2440
+#: data/preferences.ui:2441
 msgid "Fonts & Colors"
 msgstr "Lettertypen & kleuren"
 
@@ -3551,7 +3551,7 @@ msgid ""
 "number.\n"
 "\n"
 "For non-linear relations use \\x for the factor and \\y for the exponent "
-"(e.g. \"\\x + 273.15\" for the relation between degrees Celsius and Kelvin)."
+"(e.g. \"\\x + 273.15\" for the relation between degrees Celsius and kelvin)."
 msgstr ""
 
 #: data/unitedit.ui:519
@@ -3697,7 +3697,7 @@ msgstr ""
 msgid "Unit not found."
 msgstr "kon log10-functie niet vinden."
 
-#: src/buttonseditdialog.cc:259 src/mainwindow.cc:7448
+#: src/buttonseditdialog.cc:259 src/mainwindow.cc:7451
 #: src/shortcutsdialog.cc:255 src/shortcutsdialog.cc:503
 #, fuzzy
 msgid "Mode not found."
@@ -3788,12 +3788,12 @@ msgid "Raise"
 msgstr "Machtsverheffen"
 
 #: src/buttonseditdialog.cc:372 src/expressionstatus.cc:721 src/keypad.cc:517
-#: src/keypad.cc:2757 src/util.cc:970
+#: src/keypad.cc:2757 src/util.cc:971
 msgid "M+ (memory plus)"
 msgstr ""
 
 #: src/buttonseditdialog.cc:376 src/expressionstatus.cc:709 src/keypad.cc:522
-#: src/keypad.cc:2754 src/util.cc:967
+#: src/keypad.cc:2754 src/util.cc:968
 msgid "MC (memory clear)"
 msgstr ""
 
@@ -3802,7 +3802,7 @@ msgid "Backspace"
 msgstr ""
 
 #: src/buttonseditdialog.cc:377 src/expressionstatus.cc:727 src/keypad.cc:523
-#: src/keypad.cc:2758 src/util.cc:971
+#: src/keypad.cc:2758 src/util.cc:972
 msgid "M− (memory minus)"
 msgstr ""
 
@@ -3817,12 +3817,12 @@ msgid "Calculate expression"
 msgstr "Expressie berekenen"
 
 #: src/buttonseditdialog.cc:379 src/keypad.cc:532 src/keypad.cc:2755
-#: src/util.cc:968
+#: src/util.cc:969
 msgid "MR (memory recall)"
 msgstr ""
 
 #: src/buttonseditdialog.cc:379 src/expressionstatus.cc:715 src/keypad.cc:532
-#: src/keypad.cc:2756 src/util.cc:969
+#: src/keypad.cc:2756 src/util.cc:970
 msgid "MS (memory store)"
 msgstr ""
 
@@ -3889,7 +3889,7 @@ msgstr ""
 #. if no category has been selected (previously selected has been renamed/deleted), select "All"
 #: src/conversionview.cc:83 src/conversionview.cc:139 src/conversionview.cc:177
 #: src/functionsdialog.cc:90 src/functionsdialog.cc:160
-#: src/functionsdialog.cc:194 src/functionsdialog.cc:564 src/unitsdialog.cc:113
+#: src/functionsdialog.cc:194 src/functionsdialog.cc:567 src/unitsdialog.cc:113
 #: src/unitsdialog.cc:182 src/unitsdialog.cc:231 src/unitsdialog.cc:979
 #: src/variablesdialog.cc:91 src/variablesdialog.cc:168
 #: src/variablesdialog.cc:209 src/variablesdialog.cc:515
@@ -3899,8 +3899,8 @@ msgstr "Alles"
 #: src/conversionview.cc:130 src/conversionview.cc:131
 #: src/conversionview.cc:132 src/conversionview.cc:179
 #: src/conversionview.cc:460 src/functionsdialog.cc:144
-#: src/functionsdialog.cc:145 src/functionsdialog.cc:196 src/mainwindow.cc:7757
-#: src/mainwindow.cc:7789 src/mainwindow.cc:7813 src/unitsdialog.cc:166
+#: src/functionsdialog.cc:145 src/functionsdialog.cc:196 src/mainwindow.cc:7760
+#: src/mainwindow.cc:7792 src/mainwindow.cc:7816 src/unitsdialog.cc:166
 #: src/unitsdialog.cc:167 src/unitsdialog.cc:233 src/variablesdialog.cc:152
 #: src/variablesdialog.cc:153 src/variablesdialog.cc:211
 msgid "Uncategorized"
@@ -3929,7 +3929,7 @@ msgstr "expressie"
 
 #. indicating that the property is a data set key
 #: src/dataseteditdialog.cc:111 src/datasetsdialog.cc:181
-#: src/functionsdialog.cc:412
+#: src/functionsdialog.cc:415
 msgid "key"
 msgstr "sleutel"
 
@@ -3975,12 +3975,12 @@ msgstr "Nieuw gegevensobject"
 
 #: src/drawstructure.cc:644 src/drawstructure.cc:2799 src/expressionedit.cc:666
 #: src/expressionstatus.cc:1218 src/expressionstatus.cc:1254
-#: src/historyview.cc:710 src/historyview.cc:1295 src/historyview.cc:1349
-#: src/historyview.cc:1602 src/historyview.cc:1662 src/historyview.cc:2185
-#: src/insertfunctiondialog.cc:298 src/keypad.cc:3109 src/mainwindow.cc:2941
-#: src/searchprovider.cc:385 src/searchprovider.cc:408
-#: src/searchprovider.cc:485 src/searchprovider.cc:533
-#: src/searchprovider.cc:534 src/variablesdialog.cc:303
+#: src/historyview.cc:710 src/historyview.cc:1298 src/historyview.cc:1352
+#: src/historyview.cc:1605 src/historyview.cc:1665 src/historyview.cc:2188
+#: src/insertfunctiondialog.cc:298 src/keypad.cc:3109 src/mainwindow.cc:2943
+#: src/searchprovider.cc:386 src/searchprovider.cc:409
+#: src/searchprovider.cc:486 src/searchprovider.cc:534
+#: src/searchprovider.cc:535 src/variablesdialog.cc:303
 msgid "approx."
 msgstr "benadering"
 
@@ -3988,8 +3988,8 @@ msgstr "benadering"
 msgid "and"
 msgstr "and"
 
-#: src/drawstructure.cc:1875 src/historyview.cc:933 src/historyview.cc:968
-#: src/historyview.cc:969
+#: src/drawstructure.cc:1875 src/historyview.cc:936 src/historyview.cc:971
+#: src/historyview.cc:972
 msgid "or"
 msgstr "or"
 
@@ -4248,7 +4248,7 @@ msgstr ""
 msgid "Calculate expression and add to stack"
 msgstr "Expressie berekenen en aan het stapelregister toevoegen"
 
-#: src/expressionedit.cc:1423 src/historyview.cc:2835
+#: src/expressionedit.cc:1423 src/historyview.cc:2838
 #: src/insertfunctiondialog.cc:65
 msgid "Select date"
 msgstr "Datum selecteren"
@@ -4372,18 +4372,18 @@ msgid "Too many arguments for %s()."
 msgstr "Te veel argumenten voor %s()."
 
 #: src/expressionstatus.cc:740 src/expressionstatus.cc:742
-#: src/mainwindow.cc:1666 src/mainwindow.cc:5260 src/searchprovider.cc:222
+#: src/mainwindow.cc:1668 src/mainwindow.cc:5263 src/searchprovider.cc:223
 #, fuzzy
 msgid "factorize"
 msgstr "Ontbinden in factoren"
 
 #: src/expressionstatus.cc:743 src/expressionstatus.cc:745
-#: src/mainwindow.cc:1671 src/mainwindow.cc:5265 src/searchprovider.cc:226
+#: src/mainwindow.cc:1673 src/mainwindow.cc:5268 src/searchprovider.cc:227
 #, fuzzy
 msgid "expand"
 msgstr "Uitwerken"
 
-#: src/expressionstatus.cc:923 src/mainwindow.cc:1434 src/mainwindow.cc:4917
+#: src/expressionstatus.cc:923 src/mainwindow.cc:1435 src/mainwindow.cc:4919
 msgid "hexadecimal"
 msgstr "hexadecimaal"
 
@@ -4391,7 +4391,7 @@ msgstr "hexadecimaal"
 msgid "hexadecimal number"
 msgstr "hexadecimaal getal"
 
-#: src/expressionstatus.cc:925 src/mainwindow.cc:1437 src/mainwindow.cc:4920
+#: src/expressionstatus.cc:925 src/mainwindow.cc:1438 src/mainwindow.cc:4922
 msgid "octal"
 msgstr "octaal"
 
@@ -4399,7 +4399,7 @@ msgstr "octaal"
 msgid "octal number"
 msgstr "octaal getal"
 
-#: src/expressionstatus.cc:927 src/mainwindow.cc:1440 src/mainwindow.cc:4923
+#: src/expressionstatus.cc:927 src/mainwindow.cc:1441 src/mainwindow.cc:4925
 msgid "decimal"
 msgstr "decimaal"
 
@@ -4407,7 +4407,7 @@ msgstr "decimaal"
 msgid "decimal number"
 msgstr "decimaal getal"
 
-#: src/expressionstatus.cc:929 src/mainwindow.cc:1444 src/mainwindow.cc:4927
+#: src/expressionstatus.cc:929 src/mainwindow.cc:1445 src/mainwindow.cc:4929
 msgid "duodecimal"
 msgstr "duodecimaal"
 
@@ -4415,7 +4415,7 @@ msgstr "duodecimaal"
 msgid "duodecimal number"
 msgstr "dodecimaal getal"
 
-#: src/expressionstatus.cc:933 src/mainwindow.cc:1452 src/mainwindow.cc:4935
+#: src/expressionstatus.cc:933 src/mainwindow.cc:1453 src/mainwindow.cc:4937
 msgid "binary"
 msgstr "binair"
 
@@ -4423,7 +4423,7 @@ msgstr "binair"
 msgid "binary number"
 msgstr "binair getal"
 
-#: src/expressionstatus.cc:935 src/mainwindow.cc:1455 src/mainwindow.cc:4938
+#: src/expressionstatus.cc:935 src/mainwindow.cc:1456 src/mainwindow.cc:4940
 msgid "roman"
 msgstr "romeins"
 
@@ -4431,7 +4431,7 @@ msgstr "romeins"
 msgid "roman numerals"
 msgstr "romeinse cijfers"
 
-#: src/expressionstatus.cc:937 src/mainwindow.cc:1458 src/mainwindow.cc:4941
+#: src/expressionstatus.cc:937 src/mainwindow.cc:1459 src/mainwindow.cc:4943
 #, fuzzy
 msgid "bijective"
 msgstr "Object"
@@ -4446,9 +4446,9 @@ msgstr "Object"
 msgid "binary-coded decimal"
 msgstr "Min decimalen"
 
-#: src/expressionstatus.cc:941 src/mainwindow.cc:1464 src/mainwindow.cc:1467
-#: src/mainwindow.cc:1470 src/mainwindow.cc:4947 src/mainwindow.cc:4950
-#: src/mainwindow.cc:4953
+#: src/expressionstatus.cc:941 src/mainwindow.cc:1465 src/mainwindow.cc:1468
+#: src/mainwindow.cc:1471 src/mainwindow.cc:4949 src/mainwindow.cc:4952
+#: src/mainwindow.cc:4955
 msgid "sexagesimal"
 msgstr "sexagesimaal"
 
@@ -4457,15 +4457,15 @@ msgid "sexagesimal number"
 msgstr "sexagesimaal getal"
 
 #: src/expressionstatus.cc:943 src/expressionstatus.cc:944
-#: src/mainwindow.cc:1473 src/mainwindow.cc:1476 src/mainwindow.cc:4956
-#: src/mainwindow.cc:4959
+#: src/mainwindow.cc:1474 src/mainwindow.cc:1477 src/mainwindow.cc:4958
+#: src/mainwindow.cc:4961
 #, fuzzy
 msgid "latitude"
 msgstr "Relatie"
 
 #: src/expressionstatus.cc:945 src/expressionstatus.cc:946
-#: src/mainwindow.cc:1479 src/mainwindow.cc:1482 src/mainwindow.cc:4962
-#: src/mainwindow.cc:4965
+#: src/mainwindow.cc:1480 src/mainwindow.cc:1483 src/mainwindow.cc:4964
+#: src/mainwindow.cc:4967
 msgid "longitude"
 msgstr ""
 
@@ -4489,7 +4489,7 @@ msgstr ""
 msgid "128-bit floating point"
 msgstr ""
 
-#: src/expressionstatus.cc:957 src/mainwindow.cc:1500 src/mainwindow.cc:4983
+#: src/expressionstatus.cc:957 src/mainwindow.cc:1501 src/mainwindow.cc:4985
 msgid "time"
 msgstr "tijd"
 
@@ -4497,7 +4497,7 @@ msgstr "tijd"
 msgid "time format"
 msgstr "tijdnotatie"
 
-#: src/expressionstatus.cc:961 src/mainwindow.cc:1506 src/mainwindow.cc:4989
+#: src/expressionstatus.cc:961 src/mainwindow.cc:1507 src/mainwindow.cc:4991
 msgid "scientific"
 msgstr "wetenschappelijk"
 
@@ -4506,7 +4506,7 @@ msgstr "wetenschappelijk"
 msgid "scientific notation"
 msgstr "Onegte breuken"
 
-#: src/expressionstatus.cc:963 src/mainwindow.cc:1509 src/mainwindow.cc:4992
+#: src/expressionstatus.cc:963 src/mainwindow.cc:1510 src/mainwindow.cc:4994
 msgid "engineering"
 msgstr "technisch"
 
@@ -4515,7 +4515,7 @@ msgstr "technisch"
 msgid "engineering notation"
 msgstr "technisch"
 
-#: src/expressionstatus.cc:965 src/mainwindow.cc:1512 src/mainwindow.cc:4995
+#: src/expressionstatus.cc:965 src/mainwindow.cc:1513 src/mainwindow.cc:4997
 msgid "simple"
 msgstr "eenvoudig"
 
@@ -4524,7 +4524,7 @@ msgstr "eenvoudig"
 msgid "simple notation"
 msgstr "Onegte breuken"
 
-#: src/expressionstatus.cc:967 src/mainwindow.cc:1560 src/mainwindow.cc:5045
+#: src/expressionstatus.cc:967 src/mainwindow.cc:1561 src/mainwindow.cc:5047
 msgid "bases"
 msgstr "grondtallen"
 
@@ -4533,11 +4533,11 @@ msgid "number bases"
 msgstr "grondtallen"
 
 #: src/expressionstatus.cc:969 src/expressionstatus.cc:970
-#: src/mainwindow.cc:1562 src/mainwindow.cc:5055
+#: src/mainwindow.cc:1563 src/mainwindow.cc:5057
 msgid "calendars"
 msgstr "kalenders"
 
-#: src/expressionstatus.cc:971 src/mainwindow.cc:1584 src/mainwindow.cc:5130
+#: src/expressionstatus.cc:971 src/mainwindow.cc:1585 src/mainwindow.cc:5132
 msgid "optimal"
 msgstr "optimale"
 
@@ -4545,7 +4545,7 @@ msgstr "optimale"
 msgid "optimal unit"
 msgstr "meest geschikte eenheid"
 
-#: src/expressionstatus.cc:973 src/mainwindow.cc:1590 src/mainwindow.cc:5143
+#: src/expressionstatus.cc:973 src/mainwindow.cc:1591 src/mainwindow.cc:5145
 msgid "prefix"
 msgstr "voorvoegsel"
 
@@ -4554,7 +4554,7 @@ msgid "optimal prefix"
 msgstr "meest geschikte voorvoegsel"
 
 #. base units
-#: src/expressionstatus.cc:975 src/mainwindow.cc:1595 src/mainwindow.cc:5147
+#: src/expressionstatus.cc:975 src/mainwindow.cc:1596 src/mainwindow.cc:5149
 msgctxt "Units"
 msgid "base"
 msgstr "basis"
@@ -4563,7 +4563,7 @@ msgstr "basis"
 msgid "base units"
 msgstr "basiseenheden"
 
-#: src/expressionstatus.cc:977 src/mainwindow.cc:1601 src/mainwindow.cc:5160
+#: src/expressionstatus.cc:977 src/mainwindow.cc:1602 src/mainwindow.cc:5162
 msgid "mixed"
 msgstr "gemengde"
 
@@ -4572,11 +4572,11 @@ msgid "mixed units"
 msgstr "gemengde eenheden"
 
 #: src/expressionstatus.cc:979 src/expressionstatus.cc:980
-#: src/mainwindow.cc:1607 src/mainwindow.cc:5173
+#: src/mainwindow.cc:1608 src/mainwindow.cc:5175
 msgid "factors"
 msgstr "factoren"
 
-#: src/expressionstatus.cc:981 src/mainwindow.cc:1612 src/mainwindow.cc:5185
+#: src/expressionstatus.cc:981 src/mainwindow.cc:1613 src/mainwindow.cc:5187
 msgid "partial fraction"
 msgstr "partiële breuken"
 
@@ -4584,11 +4584,11 @@ msgstr "partiële breuken"
 msgid "expanded partial fractions"
 msgstr "partiële breuken"
 
-#: src/expressionstatus.cc:983 src/mainwindow.cc:1564 src/mainwindow.cc:5065
+#: src/expressionstatus.cc:983 src/mainwindow.cc:1565 src/mainwindow.cc:5067
 msgid "rectangular"
 msgstr "rechthoekig"
 
-#: src/expressionstatus.cc:983 src/mainwindow.cc:1564 src/mainwindow.cc:5065
+#: src/expressionstatus.cc:983 src/mainwindow.cc:1565 src/mainwindow.cc:5067
 msgid "cartesian"
 msgstr "cartesisch"
 
@@ -4596,7 +4596,7 @@ msgstr "cartesisch"
 msgid "complex rectangular form"
 msgstr "complexe rechthoekige vorm"
 
-#: src/expressionstatus.cc:985 src/mainwindow.cc:1568 src/mainwindow.cc:5078
+#: src/expressionstatus.cc:985 src/mainwindow.cc:1569 src/mainwindow.cc:5080
 msgid "exponential"
 msgstr "exponentiële"
 
@@ -4604,7 +4604,7 @@ msgstr "exponentiële"
 msgid "complex exponential form"
 msgstr "complexe exponentiële vorm"
 
-#: src/expressionstatus.cc:987 src/mainwindow.cc:1572 src/mainwindow.cc:5091
+#: src/expressionstatus.cc:987 src/mainwindow.cc:1573 src/mainwindow.cc:5093
 msgid "polar"
 msgstr "polair"
 
@@ -4616,7 +4616,7 @@ msgstr "complexe polaire vorm"
 msgid "complex cis form"
 msgstr "complexe cis-vorm"
 
-#: src/expressionstatus.cc:991 src/mainwindow.cc:1580 src/mainwindow.cc:5117
+#: src/expressionstatus.cc:991 src/mainwindow.cc:1581 src/mainwindow.cc:5119
 msgid "angle"
 msgstr "hoek"
 
@@ -4624,7 +4624,7 @@ msgstr "hoek"
 msgid "complex angle notation"
 msgstr "complexe hoeknotatie"
 
-#: src/expressionstatus.cc:993 src/mainwindow.cc:1580 src/mainwindow.cc:5117
+#: src/expressionstatus.cc:993 src/mainwindow.cc:1581 src/mainwindow.cc:5119
 msgid "phasor"
 msgstr ""
 
@@ -4637,7 +4637,7 @@ msgid "UTC time zone"
 msgstr "UTC-tijdzone"
 
 #. number base #
-#: src/expressionstatus.cc:1048 src/mainwindow.cc:1618 src/mainwindow.cc:5197
+#: src/expressionstatus.cc:1048 src/mainwindow.cc:1619 src/mainwindow.cc:5199
 msgctxt "Number base"
 msgid "base"
 msgstr "grondtal"
@@ -4647,7 +4647,7 @@ msgstr "grondtal"
 msgid "number base %s"
 msgstr "grondtal %s"
 
-#: src/expressionstatus.cc:1053 src/mainwindow.cc:1622 src/mainwindow.cc:5201
+#: src/expressionstatus.cc:1053 src/mainwindow.cc:1623 src/mainwindow.cc:5203
 #, fuzzy
 msgid "decimals"
 msgstr "decimaal"
@@ -4657,7 +4657,7 @@ msgstr "decimaal"
 msgid "decimal fraction"
 msgstr "Decimale vorm"
 
-#: src/expressionstatus.cc:1059 src/expressionstatus.cc:1065 src/util.cc:685
+#: src/expressionstatus.cc:1059 src/expressionstatus.cc:1065 src/util.cc:686
 msgid "fraction"
 msgstr "breuk"
 
@@ -4682,52 +4682,56 @@ msgid "Conversion (using \"to\") is not supported in functions."
 msgstr ""
 
 #: src/functionsdialog.cc:135 src/functionsdialog.cc:136
-#: src/functionsdialog.cc:200 src/mainwindow.cc:7755 src/menubar.cc:1599
-#: src/util.cc:1317 src/util.cc:1318
+#: src/functionsdialog.cc:200 src/mainwindow.cc:7758 src/menubar.cc:1599
+#: src/util.cc:1318 src/util.cc:1319
 msgid "User functions"
 msgstr "Gebruikersfuncties"
 
 #: src/functionsdialog.cc:153 src/functionsdialog.cc:154
-#: src/functionsdialog.cc:198 src/mainwindow.cc:7753 src/mainwindow.cc:7785
-#: src/mainwindow.cc:7809 src/unitsdialog.cc:174 src/unitsdialog.cc:175
-#: src/unitsdialog.cc:235 src/util.cc:1319 src/util.cc:1320
+#: src/functionsdialog.cc:198 src/mainwindow.cc:7756 src/mainwindow.cc:7788
+#: src/mainwindow.cc:7812 src/unitsdialog.cc:174 src/unitsdialog.cc:175
+#: src/unitsdialog.cc:235 src/util.cc:1320 src/util.cc:1321
 #: src/variablesdialog.cc:161 src/variablesdialog.cc:162
 #: src/variablesdialog.cc:213
 msgid "Inactive"
 msgstr "Inactief"
 
-#: src/functionsdialog.cc:300
-#, c-format
+#: src/functionsdialog.cc:303
+#, fuzzy, c-format
+#| msgid ""
+#| "Retrieves data from the %s data set for a given object and property. If "
+#| "\"%s\" is typed as property, a dialog window will pop up with all "
+#| "properties of the object."
 msgid ""
 "Retrieves data from the %s data set for a given object and property. If "
-"\"info\" is typed as property, a dialog window will pop up with all "
-"properties of the object."
+"\"%s\" is typed as property, a dialog window will pop up with all properties "
+"of the object."
 msgstr ""
 "Haalt gegevens op van een gegeven object of eigenschap uit de "
-"gegevensverzameling %s. Indien als eigenschap \"info\" wordt ingetypt krijgt "
-"u een dialoogvenster te zien waarin alle eigenschappen van het object worden "
+"gegevensverzameling %s. Indien als eigenschap \"%s\" wordt ingetypt krijgt u "
+"een dialoogvenster te zien waarin alle eigenschappen van het object worden "
 "genoemd."
 
-#: src/functionsdialog.cc:312 src/insertfunctiondialog.cc:794
+#: src/functionsdialog.cc:315 src/insertfunctiondialog.cc:794
 msgid "Example:"
 msgstr "bv."
 
 #. optional argument
-#: src/functionsdialog.cc:358 src/insertfunctiondialog.cc:655
+#: src/functionsdialog.cc:361 src/insertfunctiondialog.cc:655
 #: src/insertfunctiondialog.cc:666
 msgid "optional"
 msgstr "optioneel"
 
 #. argument default, in description
-#: src/functionsdialog.cc:362
+#: src/functionsdialog.cc:365
 msgid "default: "
 msgstr "standaard: "
 
-#: src/functionsdialog.cc:376
+#: src/functionsdialog.cc:379
 msgid "Requirement"
 msgstr "Vereiste"
 
-#: src/functionsdialog.cc:433 src/unitsdialog.cc:391 src/util.cc:1371
+#: src/functionsdialog.cc:436 src/unitsdialog.cc:391 src/util.cc:1372
 #: src/variablesdialog.cc:354
 #, fuzzy
 msgid "Ac_tivate"
@@ -4737,7 +4741,7 @@ msgstr "Acti_veren"
 msgid "History Answer Value"
 msgstr ""
 
-#: src/historyview.cc:112 src/mainwindow.cc:8848
+#: src/historyview.cc:112 src/mainwindow.cc:8851
 msgid "answer"
 msgstr "antwoord"
 
@@ -4767,31 +4771,31 @@ msgid ""
 "rate or increase the time limit in preferences."
 msgstr ""
 
-#: src/historyview.cc:2154 src/mainwindow.cc:2698
+#: src/historyview.cc:2157 src/mainwindow.cc:2700
 msgid "RPN Register Moved"
 msgstr "RPN-register is verplaatst"
 
-#: src/historyview.cc:2160 src/mainwindow.cc:2699 src/mainwindow.cc:5496
+#: src/historyview.cc:2163 src/mainwindow.cc:2701 src/mainwindow.cc:5499
 msgid "RPN Operation"
 msgstr "RPN-bewerking"
 
-#: src/historyview.cc:2800
+#: src/historyview.cc:2803
 msgid "Search"
 msgstr ""
 
-#: src/historyview.cc:2800
+#: src/historyview.cc:2803
 msgid "_Search"
 msgstr ""
 
-#: src/historyview.cc:2878 src/historyview.cc:3226
+#: src/historyview.cc:2881 src/historyview.cc:3229
 msgid "Remove Bookmark"
 msgstr ""
 
-#: src/historyview.cc:2933
+#: src/historyview.cc:2936
 msgid "Add Bookmark"
 msgstr ""
 
-#: src/historyview.cc:2961
+#: src/historyview.cc:2964
 #, fuzzy
 msgid ""
 "A bookmark with the selected name already exists.\n"
@@ -4800,20 +4804,20 @@ msgstr ""
 "Er bestaat al een variabele of eenheid met deze naam.\n"
 "Wilt u die overschrijven?"
 
-#: src/historyview.cc:2976 src/historyview.cc:3219
+#: src/historyview.cc:2979 src/historyview.cc:3222
 msgid "Edit Comment…"
 msgstr ""
 
-#: src/historyview.cc:2978
+#: src/historyview.cc:2981
 #, fuzzy
 msgid "Comment"
 msgstr "Komma"
 
-#: src/historyview.cc:3264
+#: src/historyview.cc:3267
 msgid "No items found"
 msgstr ""
 
-#: src/historyview.cc:3698 src/stackview.cc:794
+#: src/historyview.cc:3711 src/stackview.cc:794
 msgid "Index"
 msgstr "Index"
 
@@ -4892,7 +4896,7 @@ msgstr ""
 msgid "Raise (Ctrl+*)"
 msgstr "Machtsverheffen (Ctrl+*)"
 
-#: src/keypad.cc:810 src/util.cc:929
+#: src/keypad.cc:810 src/util.cc:930
 msgid "Set unknowns"
 msgstr "Onbekenden een waarde geven"
 
@@ -4936,7 +4940,7 @@ msgstr "Alle functies"
 msgid "All variables"
 msgstr "Alle variabelen"
 
-#: src/keypad.cc:2685 src/mainwindow.cc:7833 src/variablesdialog.cc:258
+#: src/keypad.cc:2685 src/mainwindow.cc:7836 src/variablesdialog.cc:258
 #: src/variablesdialog.cc:418 src/variablesdialog.cc:433
 #: src/variablesdialog.cc:449 src/variablesdialog.cc:469
 msgid "Variable does not exist anymore."
@@ -4973,7 +4977,7 @@ msgstr ""
 msgid "TITLE"
 msgstr ""
 
-#: src/main.cc:67 src/util.cc:980
+#: src/main.cc:67 src/util.cc:981
 msgid "Update exchange rates"
 msgstr "Wisselkoersen bijwerken"
 
@@ -4986,7 +4990,7 @@ msgstr "Voorberekenen"
 msgid "[EXPRESSION]"
 msgstr ""
 
-#: src/main.cc:175 src/searchprovider.cc:990
+#: src/main.cc:175 src/searchprovider.cc:991
 msgid "Failed to load global definitions!\n"
 msgstr "Inlezen van globale definities is mislukt!\n"
 
@@ -5003,25 +5007,25 @@ msgid ""
 "simultaneous instances?"
 msgstr ""
 
-#: src/mainwindow.cc:254
+#: src/mainwindow.cc:255
 msgid "Set Window Title"
 msgstr ""
 
-#: src/mainwindow.cc:529
+#: src/mainwindow.cc:530
 #, fuzzy
 msgid "Exchange rate source:"
 msgid_plural "Exchange rate sources:"
 msgstr[0] "Wisselkoersen ophalen"
 msgstr[1] "Wisselkoersen ophalen"
 
-#: src/mainwindow.cc:531
+#: src/mainwindow.cc:532
 #, c-format
 msgid "updated %s"
 msgid_plural "updated %s"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/mainwindow.cc:551
+#: src/mainwindow.cc:552
 msgid ""
 "When errors, warnings and other information are generated during "
 "calculation, the icon in the upper right corner of the expression entry "
@@ -5029,36 +5033,36 @@ msgid ""
 "message will be shown."
 msgstr ""
 
-#: src/mainwindow.cc:611
+#: src/mainwindow.cc:612
 msgid "Path of executable not found."
 msgstr ""
 
-#: src/mainwindow.cc:621
+#: src/mainwindow.cc:622
 #, fuzzy
 msgid "curl not found."
 msgstr "kon log10-functie niet vinden."
 
-#: src/mainwindow.cc:686
+#: src/mainwindow.cc:687
 #, c-format
 msgid ""
 "Failed to run update script.\n"
 "%s"
 msgstr ""
 
-#: src/mainwindow.cc:710
+#: src/mainwindow.cc:711
 msgid "Failed to check for updates."
 msgstr ""
 
-#: src/mainwindow.cc:710
+#: src/mainwindow.cc:711
 #, fuzzy
 msgid "No updates found."
 msgstr "kon log10-functie niet vinden."
 
-#: src/mainwindow.cc:724
+#: src/mainwindow.cc:725
 msgid "_Download"
 msgstr ""
 
-#: src/mainwindow.cc:736
+#: src/mainwindow.cc:737
 #, c-format
 msgid ""
 "A new version of %s is available at %s.\n"
@@ -5066,7 +5070,7 @@ msgid ""
 "Do you wish to update to version %s?"
 msgstr ""
 
-#: src/mainwindow.cc:738
+#: src/mainwindow.cc:739
 #, c-format
 msgid ""
 "A new version of %s is available.\n"
@@ -5074,175 +5078,175 @@ msgid ""
 "You can get version %s at %s."
 msgstr ""
 
-#: src/mainwindow.cc:795
+#: src/mainwindow.cc:796
 #, fuzzy
 msgid "Temperature Calculation Mode"
 msgstr "Percentage berekenen"
 
-#: src/mainwindow.cc:805
+#: src/mainwindow.cc:806
 msgid ""
 "The expression is ambiguous.\n"
 "Please select temperature calculation mode\n"
 "(the mode can later be changed in preferences)."
 msgstr ""
 
-#: src/mainwindow.cc:858
+#: src/mainwindow.cc:859
 msgid "Unknown variables (e.g. x, y, z) are by default assumed real."
 msgstr ""
 
-#: src/mainwindow.cc:866
+#: src/mainwindow.cc:867
 #, fuzzy
 msgid "Sinc Function"
 msgstr "Functie bewerken"
 
-#: src/mainwindow.cc:876
+#: src/mainwindow.cc:877
 msgid "Please select desired variant of the sinc function."
 msgstr ""
 
-#: src/mainwindow.cc:879
+#: src/mainwindow.cc:880
 #, fuzzy
 msgid "Unnormalized"
 msgstr "Niet-gecategoriseerd"
 
-#: src/mainwindow.cc:886
+#: src/mainwindow.cc:887
 #, fuzzy
 msgid "Normalized"
 msgstr "Normaal"
 
-#: src/mainwindow.cc:921
+#: src/mainwindow.cc:922
 msgid "Interpretation of comma"
 msgstr ""
 
-#: src/mainwindow.cc:921
+#: src/mainwindow.cc:922
 msgid "Interpretation of dots"
 msgstr ""
 
-#: src/mainwindow.cc:931
+#: src/mainwindow.cc:932
 msgid ""
 "Please select interpretation of comma (\",\")\n"
 "(this can later be changed in preferences)."
 msgstr ""
 
-#: src/mainwindow.cc:931
+#: src/mainwindow.cc:932
 msgid ""
 "Please select interpretation of dots (\".\")\n"
 "(this can later be changed in preferences)."
 msgstr ""
 
-#: src/mainwindow.cc:934
+#: src/mainwindow.cc:935
 msgid "Both dot and comma as decimal separators"
 msgstr ""
 
-#: src/mainwindow.cc:941
+#: src/mainwindow.cc:942
 msgid "Comma as thousands separator"
 msgstr ""
 
-#: src/mainwindow.cc:941
+#: src/mainwindow.cc:942
 msgid "Dot as thousands separator"
 msgstr ""
 
-#: src/mainwindow.cc:948
+#: src/mainwindow.cc:949
 msgid ""
 "Comma as separator for function arguments\n"
 "and matrix/vector elements"
 msgstr ""
 
-#: src/mainwindow.cc:948
+#: src/mainwindow.cc:949
 msgid "Only dot as decimal separator"
 msgstr ""
 
-#: src/mainwindow.cc:1012
+#: src/mainwindow.cc:1013
 msgid ""
 "The expression is ambiguous.\n"
 "Please select interpretation of expressions with implicit multiplication\n"
 "(this can later be changed in preferences)."
 msgstr ""
 
-#: src/mainwindow.cc:1015
+#: src/mainwindow.cc:1016
 #, fuzzy
 msgid "Implicit multiplication first"
 msgstr "Impliciet vermenigvuldigen beperken"
 
-#: src/mainwindow.cc:1023
+#: src/mainwindow.cc:1024
 #, fuzzy
 msgid "Conventional"
 msgstr "Conversie"
 
-#: src/mainwindow.cc:1058
+#: src/mainwindow.cc:1059
 #, fuzzy
 msgid "Percentage Interpretation"
 msgstr "Percentage berekenen"
 
-#: src/mainwindow.cc:1068
+#: src/mainwindow.cc:1069
 msgid "Please select interpretation of percentage addition."
 msgstr ""
 
-#: src/mainwindow.cc:1071
+#: src/mainwindow.cc:1072
 msgid "Add percentage of original value"
 msgstr ""
 
-#: src/mainwindow.cc:1079
+#: src/mainwindow.cc:1080
 msgid "Add percentage multiplied by 1/100"
 msgstr ""
 
-#: src/mainwindow.cc:2264
+#: src/mainwindow.cc:2266
 msgid "My Variables"
 msgstr "Mijn variabelen"
 
-#: src/mainwindow.cc:2870
+#: src/mainwindow.cc:2872
 msgid "Processing…"
 msgstr "Verwerken…"
 
-#: src/mainwindow.cc:3141
+#: src/mainwindow.cc:3143
 msgid "Factorizing…"
 msgstr "Ontbinden in factoren…"
 
-#: src/mainwindow.cc:3145
+#: src/mainwindow.cc:3147
 msgid "Expanding partial fractions…"
 msgstr "Splitsen in partiële breuken…"
 
-#: src/mainwindow.cc:3149
+#: src/mainwindow.cc:3151
 msgid "Expanding…"
 msgstr "Uitwerken…"
 
-#: src/mainwindow.cc:3154 src/mainwindow.cc:5436
+#: src/mainwindow.cc:3156 src/mainwindow.cc:5439
 msgid "Calculating…"
 msgstr "Berekenen…"
 
-#: src/mainwindow.cc:3158
+#: src/mainwindow.cc:3160
 msgid "Converting…"
 msgstr "Converteert…"
 
-#: src/mainwindow.cc:5036
+#: src/mainwindow.cc:5038
 msgid "Time zone parsing failed."
 msgstr ""
 
-#: src/mainwindow.cc:5669 src/mainwindow.cc:7279 src/openhelp.cc:361
+#: src/mainwindow.cc:5672 src/mainwindow.cc:7282 src/openhelp.cc:361
 #, c-format
 msgid ""
 "Failed to open %s.\n"
 "%s"
 msgstr ""
 
-#: src/mainwindow.cc:5823
+#: src/mainwindow.cc:5826
 msgid "Couldn't write definitions"
 msgstr "Kon definities niet schrijven"
 
-#: src/mainwindow.cc:5825 src/mainwindow.cc:5827 src/mainwindow.cc:6610
-#: src/mainwindow.cc:6612 src/mainwindow.cc:6655 src/mainwindow.cc:6657
+#: src/mainwindow.cc:5828 src/mainwindow.cc:5830 src/mainwindow.cc:6613
+#: src/mainwindow.cc:6615 src/mainwindow.cc:6658 src/mainwindow.cc:6660
 msgid "Ignore"
 msgstr ""
 
-#: src/mainwindow.cc:5825 src/mainwindow.cc:6610 src/mainwindow.cc:6655
+#: src/mainwindow.cc:5828 src/mainwindow.cc:6613 src/mainwindow.cc:6658
 msgid "Cancel"
 msgstr ""
 
-#: src/mainwindow.cc:5825 src/mainwindow.cc:5827 src/mainwindow.cc:6610
-#: src/mainwindow.cc:6612 src/mainwindow.cc:6655 src/mainwindow.cc:6657
+#: src/mainwindow.cc:5828 src/mainwindow.cc:5830 src/mainwindow.cc:6613
+#: src/mainwindow.cc:6615 src/mainwindow.cc:6658 src/mainwindow.cc:6660
 msgid "Retry"
 msgstr ""
 
-#: src/mainwindow.cc:6608
+#: src/mainwindow.cc:6611
 #, fuzzy, c-format
 msgid ""
 "Couldn't write history to\n"
@@ -5251,7 +5255,7 @@ msgstr ""
 "Kon de voorkeurinstellingen niet schrijven naar\n"
 "%s"
 
-#: src/mainwindow.cc:6653
+#: src/mainwindow.cc:6656
 #, c-format
 msgid ""
 "Couldn't write preferences to\n"
@@ -5260,36 +5264,36 @@ msgstr ""
 "Kon de voorkeurinstellingen niet schrijven naar\n"
 "%s"
 
-#: src/mainwindow.cc:6955 src/mainwindow.cc:6957
+#: src/mainwindow.cc:6958 src/mainwindow.cc:6960
 #, fuzzy
 msgid "Select definitions file"
 msgstr "Definities opslaan bij verlaten"
 
-#: src/mainwindow.cc:6955 src/mainwindow.cc:6957
+#: src/mainwindow.cc:6958 src/mainwindow.cc:6960
 #, fuzzy
 msgid "_Import"
 msgstr "Importeren als"
 
-#: src/mainwindow.cc:6961
+#: src/mainwindow.cc:6964
 #, fuzzy
 msgid "XML Files"
 msgstr "Alle bestanden"
 
-#: src/mainwindow.cc:6981
+#: src/mainwindow.cc:6984
 #, fuzzy, c-format
 msgid "Could not copy %s to %s."
 msgstr ""
 "Kon niet exporteren naar bestand \n"
 "%s"
 
-#: src/mainwindow.cc:6989
+#: src/mainwindow.cc:6992
 #, fuzzy, c-format
 msgid "Could not read %s."
 msgstr ""
 "Kon niet exporteren naar bestand \n"
 "%s"
 
-#: src/mainwindow.cc:6997
+#: src/mainwindow.cc:7000
 #, fuzzy, c-format
 msgid "Could not copy file to %s."
 msgstr ""
@@ -5297,68 +5301,68 @@ msgstr ""
 "%s"
 
 #. replace with list of translators
-#: src/mainwindow.cc:7253
+#: src/mainwindow.cc:7256
 msgid "translator-credits"
 msgstr ""
 "Rinse de Vries <RinseDeVries@home.nl>\n"
 "Jaap Woldringh <jjh.woldringh@planet.nl>"
 
-#: src/mainwindow.cc:7787 src/menubar.cc:1687 src/util.cc:1313 src/util.cc:1314
+#: src/mainwindow.cc:7790 src/menubar.cc:1687 src/util.cc:1314 src/util.cc:1315
 #: src/variablesdialog.cc:143 src/variablesdialog.cc:144
 #: src/variablesdialog.cc:215
 msgid "User variables"
 msgstr "Gebruikersvariabelen"
 
-#: src/mainwindow.cc:7811 src/menubar.cc:1427 src/menubar.cc:1522
+#: src/mainwindow.cc:7814 src/menubar.cc:1427 src/menubar.cc:1522
 #: src/unitsdialog.cc:158 src/unitsdialog.cc:159 src/unitsdialog.cc:237
-#: src/util.cc:1315 src/util.cc:1316
+#: src/util.cc:1316 src/util.cc:1317
 msgid "User units"
 msgstr "Gebruikerseenheden"
 
-#: src/mainwindow.cc:7920
+#: src/mainwindow.cc:7923
 msgid "No unknowns in result."
 msgstr "Geen onbekenden in antwoord."
 
-#: src/mainwindow.cc:7926
+#: src/mainwindow.cc:7929
 msgid "Set Unknowns"
 msgstr "Onbekenden een waarde geven"
 
-#: src/mainwindow.cc:7926
+#: src/mainwindow.cc:7929
 msgid "_Apply"
 msgstr "_Toepassen"
 
-#: src/mainwindow.cc:8845
+#: src/mainwindow.cc:8848
 msgid "ans"
 msgstr "antw"
 
-#: src/mainwindow.cc:8846
+#: src/mainwindow.cc:8849
 msgid "Last Answer"
 msgstr "Laatste antwoord"
 
-#: src/mainwindow.cc:8847
+#: src/mainwindow.cc:8850
 msgid ""
 "Contains the result of the most recent calculation. Multiple results of an "
 "equation is represented as a vector. Access separate solutions using ans(n) "
 "(e.g. ans(1) for the first solution)."
 msgstr ""
 
-#: src/mainwindow.cc:8850
+#: src/mainwindow.cc:8853
 msgid "Answer 2"
 msgstr "Antwoord 2"
 
-#: src/mainwindow.cc:8851
+#: src/mainwindow.cc:8854
 msgid "Answer 3"
 msgstr "Antwoord 3"
 
-#: src/mainwindow.cc:8852
+#: src/mainwindow.cc:8855
 msgid "Answer 4"
 msgstr "Antwoord 4"
 
-#: src/mainwindow.cc:8853
+#: src/mainwindow.cc:8856
 msgid "Answer 5"
 msgstr "Antwoord 5"
 
-#: src/mainwindow.cc:8863
+#: src/mainwindow.cc:8866
 msgid "Memory"
 msgstr ""
 
@@ -5592,22 +5596,22 @@ msgid ""
 "path, for plotting to work."
 msgstr ""
 
-#: src/preferencesdialog.cc:120 src/preferencesdialog.cc:133
+#: src/preferencesdialog.cc:121 src/preferencesdialog.cc:134
 msgid "never"
 msgstr "nooit"
 
-#: src/preferencesdialog.cc:121 src/preferencesdialog.cc:135
+#: src/preferencesdialog.cc:122 src/preferencesdialog.cc:136
 msgid "ask"
 msgstr "vragen"
 
-#: src/preferencesdialog.cc:129
+#: src/preferencesdialog.cc:130
 #, c-format
 msgid "%i day"
 msgid_plural "%i days"
 msgstr[0] "%i dag"
 msgstr[1] "%i dagen"
 
-#: src/preferencesdialog.cc:296
+#: src/preferencesdialog.cc:299
 msgid "Please restart the program for the language change to take effect."
 msgstr ""
 
@@ -5643,7 +5647,7 @@ msgstr "Bestand voor opslaan PNG-afbeelding selecteren"
 msgid "Copied"
 msgstr "Gekopieerd"
 
-#: src/searchprovider.cc:543
+#: src/searchprovider.cc:544
 msgid "Copy result to clipboard"
 msgstr "Antwoord kopiëren"
 
@@ -5697,361 +5701,361 @@ msgstr "Onbekende variabele bewerken (globaal)"
 msgid "New Unknown Variable"
 msgstr "Nieuwe onbekende variabele"
 
-#: src/util.cc:910
+#: src/util.cc:911
 #, fuzzy
 msgid "Insert function"
 msgstr "Functie verbergen"
 
-#: src/util.cc:911
+#: src/util.cc:912
 #, fuzzy
 msgid "Insert function (dialog)"
 msgstr "Functie bewerken (globaal)"
 
-#: src/util.cc:912
+#: src/util.cc:913
 #, fuzzy
 msgid "Insert variable"
 msgstr "Invoegen"
 
-#: src/util.cc:913
+#: src/util.cc:914
 #, fuzzy
 msgid "Insert unit"
 msgstr "Invoegen"
 
-#: src/util.cc:914
+#: src/util.cc:915
 #, fuzzy
 msgid "Insert text"
 msgstr "Invoegen"
 
-#: src/util.cc:915
+#: src/util.cc:916
 #, fuzzy
 msgid "Insert date"
 msgstr "Datum invoegen…"
 
-#: src/util.cc:916
+#: src/util.cc:917
 #, fuzzy
 msgid "Insert vector"
 msgstr "Vector invoegen…"
 
-#: src/util.cc:917
+#: src/util.cc:918
 #, fuzzy
 msgid "Insert matrix"
 msgstr "Matrix invoegen…"
 
-#: src/util.cc:918
+#: src/util.cc:919
 #, fuzzy
 msgid "Insert parentheses"
 msgstr "Datum invoegen…"
 
-#: src/util.cc:919
+#: src/util.cc:920
 msgid "Insert smart parentheses"
 msgstr ""
 
-#: src/util.cc:920
-msgid "Convert to unit"
-msgstr "Converteren naar eenheid"
-
 #: src/util.cc:921
-#, fuzzy
-msgid "Convert to unit (entry)"
+msgid "Convert to unit"
 msgstr "Converteren naar eenheid"
 
 #: src/util.cc:922
 #, fuzzy
+msgid "Convert to unit (entry)"
+msgstr "Converteren naar eenheid"
+
+#: src/util.cc:923
+#, fuzzy
 msgid "Convert to optimal unit"
 msgstr "Converteren naar meest geschikte eenheid"
 
-#: src/util.cc:923
+#: src/util.cc:924
 #, fuzzy
 msgid "Convert to base units"
 msgstr "Converteren naar basiseenheden"
 
-#: src/util.cc:924
+#: src/util.cc:925
 #, fuzzy
 msgid "Convert to optimal prefix"
 msgstr "Converteren naar meest geschikte eenheid"
 
-#: src/util.cc:925
+#: src/util.cc:926
 #, fuzzy
 msgid "Convert to number base"
 msgstr "Getallen converteren naar ander grondtal"
 
-#: src/util.cc:926
+#: src/util.cc:927
 #, fuzzy
 msgid "Factorize result"
 msgstr "Antwoord opslaan"
 
-#: src/util.cc:927
+#: src/util.cc:928
 #, fuzzy
 msgid "Expand result"
 msgstr "Uitwerken"
 
-#: src/util.cc:928
+#: src/util.cc:929
 msgid "Expand partial fractions"
 msgstr "Splitsen in partiële breuken"
 
-#: src/util.cc:930
+#: src/util.cc:931
 #, fuzzy
 msgid "RPN: down"
 msgstr "RPN-modus"
 
-#: src/util.cc:931
+#: src/util.cc:932
 msgid "RPN: up"
 msgstr ""
 
-#: src/util.cc:932
+#: src/util.cc:933
 msgid "RPN: swap"
 msgstr ""
 
-#: src/util.cc:933
+#: src/util.cc:934
 #, fuzzy
 msgid "RPN: copy"
 msgstr "RPN-modus"
 
-#: src/util.cc:934
+#: src/util.cc:935
 #, fuzzy
 msgid "RPN: lastx"
 msgstr "RPN-notatie"
 
-#: src/util.cc:935
+#: src/util.cc:936
 #, fuzzy
 msgid "RPN: delete register"
 msgstr "Het geselecteerde register wissen"
 
-#: src/util.cc:936
+#: src/util.cc:937
 #, fuzzy
 msgid "RPN: clear stack"
 msgstr "Het RPN-stapelgeheugen (stack) wissen"
 
-#: src/util.cc:937
+#: src/util.cc:938
 msgid "Load meta mode"
 msgstr ""
 
-#: src/util.cc:938
+#: src/util.cc:939
 #, fuzzy
 msgid "Set expression base"
 msgstr "Lettertype voor expressie selecteren"
 
-#: src/util.cc:939
+#: src/util.cc:940
 #, fuzzy
 msgid "Set result base"
 msgstr "Lettertype voor antwoord selecteren"
 
-#: src/util.cc:940
+#: src/util.cc:941
 #, fuzzy
 msgid "Toggle exact mode"
 msgstr "Exactmodus aan/uit"
 
-#: src/util.cc:941
+#: src/util.cc:942
 msgid "Set angle unit to degrees"
 msgstr ""
 
-#: src/util.cc:942
+#: src/util.cc:943
 msgid "Set angle unit to radians"
 msgstr ""
 
-#: src/util.cc:943
+#: src/util.cc:944
 msgid "Set angle unit to gradians"
 msgstr ""
 
-#: src/util.cc:944
+#: src/util.cc:945
 #, fuzzy
 msgid "Toggle simple fractions"
 msgstr "Onegte breuken"
 
-#: src/util.cc:945
+#: src/util.cc:946
 #, fuzzy
 msgid "Toggle mixed fractions"
 msgstr "Onegte breuken"
 
-#: src/util.cc:946
+#: src/util.cc:947
 #, fuzzy
 msgid "Toggle scientific notation"
 msgstr "Onegte breuken"
 
-#: src/util.cc:947
+#: src/util.cc:948
 #, fuzzy
 msgid "Toggle simple notation"
 msgstr "Onegte breuken"
 
-#: src/util.cc:948
+#: src/util.cc:949
 #, fuzzy
 msgid "Toggle precision"
 msgstr "Nauwkeurigheid lezen"
 
-#: src/util.cc:949
+#: src/util.cc:950
 #, fuzzy
 msgid "Toggle max decimals"
 msgstr "Max decimalen"
 
-#: src/util.cc:950
+#: src/util.cc:951
 #, fuzzy
 msgid "Toggle min decimals"
 msgstr "Min decimalen"
 
-#: src/util.cc:951
+#: src/util.cc:952
 #, fuzzy
 msgid "Toggle max/min decimals"
 msgstr "Exactmodus aan/uit"
 
-#: src/util.cc:952
+#: src/util.cc:953
 #, fuzzy
 msgid "Toggle RPN mode"
 msgstr "RPN"
 
-#: src/util.cc:953
+#: src/util.cc:954
 #, fuzzy
 msgid "Toggle calculate as you type"
 msgstr "Qalculate!"
 
-#: src/util.cc:954
+#: src/util.cc:955
 msgid "Toggle programming keypad"
 msgstr ""
 
-#: src/util.cc:955
+#: src/util.cc:956
 msgid "Show keypad"
 msgstr ""
 
-#: src/util.cc:956
+#: src/util.cc:957
 #, fuzzy
 msgid "Show history"
 msgstr "Geschiedenis"
 
-#: src/util.cc:957
+#: src/util.cc:958
 #, fuzzy
 msgid "Search history"
 msgstr "Geschiedenis"
 
-#: src/util.cc:958
+#: src/util.cc:959
 #, fuzzy
 msgid "Clear history"
 msgstr "Geschiedenis"
 
-#: src/util.cc:959
+#: src/util.cc:960
 #, fuzzy
 msgid "Show conversion"
 msgstr "Conversie"
 
-#: src/util.cc:960
+#: src/util.cc:961
 #, fuzzy
 msgid "Show RPN stack"
 msgstr "RPN-stapelgeheugen"
 
-#: src/util.cc:962
+#: src/util.cc:963
 msgid "Manage variables"
 msgstr "Variabelen beheren"
 
-#: src/util.cc:963
+#: src/util.cc:964
 msgid "Manage functions"
 msgstr "Functies beheren"
 
-#: src/util.cc:965
+#: src/util.cc:966
 msgid "Manage data sets"
 msgstr "Gegevensverzamelingen beheren"
 
-#: src/util.cc:972
+#: src/util.cc:973
 msgid "New variable"
 msgstr "Nieuwe variabele"
 
-#: src/util.cc:973
+#: src/util.cc:974
 msgid "New function"
 msgstr "Nieuwe functie"
 
-#: src/util.cc:974
+#: src/util.cc:975
 msgid "Open plot functions/data"
 msgstr "Functies/gegevens plotten"
 
-#: src/util.cc:975
+#: src/util.cc:976
 msgid "Open convert number bases"
 msgstr "Getallen converteren naar ander grondtal"
 
-#: src/util.cc:976
+#: src/util.cc:977
 #, fuzzy
 msgid "Open floating point conversion"
 msgstr "Geen extra conversie"
 
-#: src/util.cc:977
+#: src/util.cc:978
 msgid "Open calendar conversion"
 msgstr "Kalenderconversie"
 
-#: src/util.cc:978
+#: src/util.cc:979
 msgid "Open percentage calculation tool"
 msgstr "Percentage berekenen"
 
-#: src/util.cc:979
+#: src/util.cc:980
 msgid "Open periodic table"
 msgstr "Periodiek systeem"
 
-#: src/util.cc:981
+#: src/util.cc:982
 msgid "Copy result"
 msgstr "Antwoord kopiëren"
 
-#: src/util.cc:982
+#: src/util.cc:983
 #, fuzzy
 msgid "Insert result"
 msgstr "Invoegen"
 
-#: src/util.cc:983
+#: src/util.cc:984
 msgid "Save result image"
 msgstr "Afbeelding van het antwoord opslaan"
 
-#: src/util.cc:984
+#: src/util.cc:985
 msgid "Help"
 msgstr "Help"
 
-#: src/util.cc:985
+#: src/util.cc:986
 msgid "Quit"
 msgstr "Afsluiten"
 
-#: src/util.cc:986
+#: src/util.cc:987
 #, fuzzy
 msgid "Toggle chain mode"
 msgstr "Exactmodus aan/uit"
 
-#: src/util.cc:987
+#: src/util.cc:988
 #, fuzzy
 msgid "Toggle keep above"
 msgstr "Exactmodus aan/uit"
 
-#: src/util.cc:988
+#: src/util.cc:989
 #, fuzzy
 msgid "Show/hide completion"
 msgstr "Voltooien toestaan"
 
-#: src/util.cc:989
+#: src/util.cc:990
 msgid "Perform completion (activate first item)"
 msgstr ""
 
-#: src/util.cc:1057
+#: src/util.cc:1058
 #, fuzzy
 msgid "Formatted result"
 msgstr "Antwoord opslaan"
 
-#: src/util.cc:1058
+#: src/util.cc:1059
 #, fuzzy
 msgid "Unformatted ASCII result"
 msgstr "Niet-opgemaakte ASCII kopiëren"
 
-#: src/util.cc:1059
+#: src/util.cc:1060
 #, fuzzy
 msgid "Unformatted ASCII result without units"
 msgstr "Niet-opgemaakte ASCII kopiëren"
 
-#: src/util.cc:1060
+#: src/util.cc:1061
 #, fuzzy
 msgid "Formatted expression"
 msgstr "Expressie niet gegeven."
 
-#: src/util.cc:1061
+#: src/util.cc:1062
 #, fuzzy
 msgid "Unformatted ASCII expression"
 msgstr "Niet-opgemaakte ASCII kopiëren"
 
-#: src/util.cc:1062
+#: src/util.cc:1063
 #, fuzzy
 msgid "Formatted expression + result"
 msgstr "Expressieveld is leeg."
 
-#: src/util.cc:1063
+#: src/util.cc:1064
 #, fuzzy
 msgid "Unformatted ASCII expression + result"
 msgstr "Niet-opgemaakte ASCII kopiëren"

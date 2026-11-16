@@ -262,13 +262,14 @@ void on_preferences_combo_language_changed(GtkComboBox *w, gpointer) {
 		case 6: {custom_lang = "hu"; break;}
 		case 7: {custom_lang = "ka"; break;}
 		case 8: {custom_lang = "nl"; break;}
-		case 9: {custom_lang = "pt_PT"; break;}
-		case 10: {custom_lang = "pt_BR"; break;}
-		case 11: {custom_lang = "ru"; break;}
-		case 12: {custom_lang = "sl"; break;}
-		case 13: {custom_lang = "sv"; break;}
-		case 14: {custom_lang = "zh_CN"; break;}
-		case 15: {custom_lang = "zh_TW"; break;}
+		case 9: {custom_lang = "pl"; break;}
+		case 10: {custom_lang = "pt_PT"; break;}
+		case 11: {custom_lang = "pt_BR"; break;}
+		case 12: {custom_lang = "ru"; break;}
+		case 13: {custom_lang = "sl"; break;}
+		case 14: {custom_lang = "sv"; break;}
+		case 15: {custom_lang = "zh_CN"; break;}
+		case 16: {custom_lang = "zh_TW"; break;}
 	}
 #else
 	switch(gtk_combo_box_get_active(w)) {
@@ -281,13 +282,14 @@ void on_preferences_combo_language_changed(GtkComboBox *w, gpointer) {
 		case 6: {custom_lang = "hu_HU.UTF8"; break;}
 		case 7: {custom_lang = "ka_GE.UTF8"; break;}
 		case 8: {custom_lang = "nl_NL.UTF8"; break;}
-		case 9: {custom_lang = "pt_PT.UTF8"; break;}
-		case 10: {custom_lang = "pt_BR.UTF8"; break;}
-		case 11: {custom_lang = "ru_RU.UTF8"; break;}
-		case 12: {custom_lang = "sl_SI.UTF8"; break;}
-		case 13: {custom_lang = "sv_SE.UTF8"; break;}
-		case 14: {custom_lang = "zh_CN.UTF8"; break;}
-		case 15: {custom_lang = "zh_TW.UTF8"; break;}
+		case 9: {custom_lang = "pl_PL.UTF8"; break;}
+		case 10: {custom_lang = "pt_PT.UTF8"; break;}
+		case 11: {custom_lang = "pt_BR.UTF8"; break;}
+		case 12: {custom_lang = "ru_RU.UTF8"; break;}
+		case 13: {custom_lang = "sl_SI.UTF8"; break;}
+		case 14: {custom_lang = "sv_SE.UTF8"; break;}
+		case 15: {custom_lang = "zh_CN.UTF8"; break;}
+		case 16: {custom_lang = "zh_TW.UTF8"; break;}
 	}
 #endif
 	if(!custom_lang.empty()) {

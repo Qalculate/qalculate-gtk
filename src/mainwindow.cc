@@ -1645,6 +1645,7 @@ void do_auto_calc(int recalculate = 1, std::string str = std::string()) {
 				}
 				if(str_left.empty()) break;
 				to_str = str_left;
+				str_left = "";
 			}
 			if(do_to) {
 				str = from_str;
@@ -5231,6 +5232,7 @@ void execute_expression(bool force, bool do_mathoperation, MathOperation op, Mat
 			}
 			if(str_left.empty()) break;
 			to_str = str_left;
+			str_left = "";
 		}
 		if(do_to) {
 			if(from_str.empty()) {

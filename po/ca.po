@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: qalculate-gtk\n"
 "Report-Msgid-Bugs-To: https://github.com/Qalculate/qalculate-gtk/issues\n"
-"POT-Creation-Date: 2026-09-28 10:48+0200\n"
+"POT-Creation-Date: 2026-11-16 14:57+0100\n"
 "PO-Revision-Date: 2021-06-10 22:39-0600\n"
 "Last-Translator: Alex Henrie <alexhenrie24@gmail.com>\n"
 "Language-Team: Catalan <ca@dodds.net>\n"
@@ -17,8 +17,8 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 2.4.3\n"
 
-#: data/qalculate-gtk.desktop.in:3 src/mainwindow.cc:8640
-#: src/mainwindow.cc:8647
+#: data/qalculate-gtk.desktop.in:3 src/mainwindow.cc:8643
+#: src/mainwindow.cc:8650
 msgid "Qalculate!"
 msgstr "Qalculate!"
 
@@ -27,7 +27,7 @@ msgid "Calculator"
 msgstr "Calculadora"
 
 #: data/qalculate-gtk.desktop.in:5 data/qalculate-gtk.noinst.appdata.xml:8
-#: src/mainwindow.cc:7254
+#: src/mainwindow.cc:7257
 msgid "Powerful and easy to use calculator"
 msgstr "Calculadora poderosa i fàcil a usar"
 
@@ -82,12 +82,12 @@ msgstr "Regles d'argument"
 #: data/matrix.ui:40 data/matrixedit.ui:53 data/shortcuts.ui:175
 #: data/unitedit.ui:59 data/unknownedit.ui:38 data/variableedit.ui:38
 #: src/exportcsvdialog.cc:45 src/exportcsvdialog.cc:47
-#: src/expressionedit.cc:1423 src/historyview.cc:2835 src/historyview.cc:2933
-#: src/historyview.cc:2978 src/importcsvdialog.cc:49 src/importcsvdialog.cc:51
+#: src/expressionedit.cc:1423 src/historyview.cc:2838 src/historyview.cc:2936
+#: src/historyview.cc:2981 src/importcsvdialog.cc:49 src/importcsvdialog.cc:51
 #: src/insertfunctiondialog.cc:65 src/insertfunctiondialog.cc:108
 #: src/insertfunctiondialog.cc:110 src/insertfunctiondialog.cc:973
-#: src/insertfunctiondialog.cc:1081 src/mainwindow.cc:719
-#: src/mainwindow.cc:6955 src/mainwindow.cc:6957 src/mainwindow.cc:7926
+#: src/insertfunctiondialog.cc:1081 src/mainwindow.cc:720
+#: src/mainwindow.cc:6958 src/mainwindow.cc:6960 src/mainwindow.cc:7929
 #: src/matrixdialog.cc:389 src/menubar.cc:1217 src/menubar.cc:1258
 #: src/plotdialog.cc:378 src/plotdialog.cc:380 src/resultview.cc:552
 #: src/resultview.cc:554
@@ -99,11 +99,11 @@ msgstr "_Cancel·la"
 #: data/datasets.ui:39 data/functionedit.ui:53 data/functionedit.ui:671
 #: data/matrixedit.ui:68 data/shortcuts.ui:205 data/unitedit.ui:74
 #: data/unknownedit.ui:53 data/variableedit.ui:53 src/expressionedit.cc:1423
-#: src/historyview.cc:2835 src/historyview.cc:2933 src/historyview.cc:2978
+#: src/historyview.cc:2838 src/historyview.cc:2936 src/historyview.cc:2981
 #: src/insertfunctiondialog.cc:65 src/insertfunctiondialog.cc:973
-#: src/insertfunctiondialog.cc:1081 src/mainwindow.cc:719 src/mainwindow.cc:795
-#: src/mainwindow.cc:866 src/mainwindow.cc:921 src/mainwindow.cc:1002
-#: src/mainwindow.cc:1058 src/mainwindow.cc:7926
+#: src/insertfunctiondialog.cc:1081 src/mainwindow.cc:720 src/mainwindow.cc:796
+#: src/mainwindow.cc:867 src/mainwindow.cc:922 src/mainwindow.cc:1003
+#: src/mainwindow.cc:1059 src/mainwindow.cc:7929
 msgid "_OK"
 msgstr "_D'acord"
 
@@ -182,7 +182,7 @@ msgid "Object"
 msgstr "Objecte"
 
 #: data/argumentrules.ui:118 data/datasetedit.ui:765 data/main.ui:765
-#: data/plot.ui:235 src/functionsdialog.cc:579
+#: data/plot.ui:235 src/functionsdialog.cc:582
 msgid "Function"
 msgstr "Funció"
 
@@ -263,7 +263,7 @@ msgstr "Tipus"
 #: data/datasetedit.ui:656 data/functionedit.ui:93 data/matrixedit.ui:107
 #: data/unitedit.ui:113 data/unknownedit.ui:88 data/variableedit.ui:92
 #: src/conversionview.cc:508 src/dataseteditdialog.cc:227
-#: src/functioneditdialog.cc:500 src/historyview.cc:2940 src/menubar.cc:1224
+#: src/functioneditdialog.cc:500 src/historyview.cc:2943 src/menubar.cc:1224
 #: src/nameseditdialog.cc:155 src/unitsdialog.cc:1009
 msgid "Name"
 msgstr "Nom"
@@ -277,8 +277,8 @@ msgstr "Personalitza els botons de teclat numèric"
 #: data/namesedit.ui:24 data/nbases.ui:24 data/percentage.ui:56 data/plot.ui:99
 #: data/precision.ui:31 data/preferences.ui:104 data/setbase.ui:38
 #: data/shortcuts.ui:25 data/units.ui:26 data/variables.ui:24
-#: src/historyview.cc:2800 src/insertfunctiondialog.cc:448
-#: src/mainwindow.cc:723 src/mainwindow.cc:724 src/mainwindow.cc:726
+#: src/historyview.cc:2803 src/insertfunctiondialog.cc:448
+#: src/mainwindow.cc:724 src/mainwindow.cc:725 src/mainwindow.cc:727
 #: src/matrixdialog.cc:381 src/periodictabledialog.cc:86
 msgid "_Close"
 msgstr "_Tanca"
@@ -377,7 +377,7 @@ msgstr "Nom descriptiu"
 
 #: data/csvimport.ui:130 data/functionedit.ui:465 data/main.ui:4389
 #: data/matrixedit.ui:425 data/unitedit.ui:125 data/variableedit.ui:223
-#: src/conversionview.cc:519 src/functionsdialog.cc:593 src/unitsdialog.cc:1023
+#: src/conversionview.cc:519 src/functionsdialog.cc:596 src/unitsdialog.cc:1023
 #: src/variablesdialog.cc:544
 msgid "Category"
 msgstr "Categoria"
@@ -532,7 +532,7 @@ msgstr "_Edita"
 msgid "_Delete"
 msgstr "_Suprimeix"
 
-#: data/datasetedit.ui:636 src/datasetsdialog.cc:163 src/functionsdialog.cc:391
+#: data/datasetedit.ui:636 src/datasetsdialog.cc:163 src/functionsdialog.cc:394
 msgid "Properties"
 msgstr "Propietats"
 
@@ -744,7 +744,7 @@ msgstr "_Afegeix"
 msgid "_Remove"
 msgstr "_Elimina"
 
-#: data/functionedit.ui:333 src/functionsdialog.cc:332
+#: data/functionedit.ui:333 src/functionsdialog.cc:335
 msgid "Arguments"
 msgstr "Arguments"
 
@@ -813,7 +813,7 @@ msgid "(De)activate the selected function"
 msgstr "(Des)activa la funció seleccionada"
 
 #: data/functions.ui:322 data/units.ui:516 data/variables.ui:325
-#: src/functionsdialog.cc:431 src/unitsdialog.cc:389 src/util.cc:1367
+#: src/functionsdialog.cc:434 src/unitsdialog.cc:389 src/util.cc:1368
 #: src/variablesdialog.cc:352
 msgid "Deac_tivate"
 msgstr "Desacti_va"
@@ -1065,7 +1065,7 @@ msgid "Select Result and Expression Base…"
 msgstr "Selecciona la base del resultat i de l'expressió…"
 
 #: data/main.ui:1226 data/main.ui:4717 data/nbases.ui:77
-#: data/preferences.ui:1077 data/preferences.ui:1133 data/setbase.ui:84
+#: data/preferences.ui:1078 data/preferences.ui:1134 data/setbase.ui:84
 #: data/setbase.ui:323 src/expressionedit.cc:1580 src/keypad.cc:1012
 #: src/numberbasesdialog.cc:209 src/numberbasesdialog.cc:251
 msgid "Binary"
@@ -1090,7 +1090,7 @@ msgid "Duodecimal"
 msgstr "Duodecimal"
 
 #: data/main.ui:1265 data/main.ui:4721 data/nbases.ui:210
-#: data/preferences.ui:1093 data/preferences.ui:1149 data/setbase.ui:152
+#: data/preferences.ui:1094 data/preferences.ui:1150 data/setbase.ui:152
 #: data/setbase.ui:391 src/expressionedit.cc:1584 src/keypad.cc:1015
 #: src/numberbasesdialog.cc:213 src/numberbasesdialog.cc:255
 msgid "Hexadecimal"
@@ -1285,7 +1285,7 @@ msgstr "Mixta"
 msgid "Interval Display"
 msgstr "Presentació d'intervals"
 
-#: data/main.ui:1832 src/mainwindow.cc:1031
+#: data/main.ui:1832 src/mainwindow.cc:1032
 msgid "Adaptive"
 msgstr "Adaptativa"
 
@@ -1301,7 +1301,7 @@ msgstr "Interval"
 msgid "Plus/Minus"
 msgstr "Més/Menys"
 
-#: data/main.ui:1867 data/preferences.ui:1893 src/mainwindow.cc:815
+#: data/main.ui:1867 data/preferences.ui:1894 src/mainwindow.cc:816
 msgid "Relative"
 msgstr "Relatiu"
 
@@ -1496,7 +1496,7 @@ msgid "Angle Unit"
 msgstr "Unitat d'angle"
 
 #: data/main.ui:2364 data/plot.ui:423 data/plot.ui:1329
-#: data/preferences.ui:1450 src/buttonseditdialog.cc:462
+#: data/preferences.ui:1451 src/buttonseditdialog.cc:462
 msgid "None"
 msgstr "Cap"
 
@@ -1525,7 +1525,7 @@ msgstr ""
 msgid "Warn About Denominators Assumed Non-Zero"
 msgstr "Adverteix en quant als denominadors presumiblement no zeros"
 
-#: data/main.ui:2601 src/expressionedit.cc:1567 src/mainwindow.cc:1002
+#: data/main.ui:2601 src/expressionedit.cc:1567 src/mainwindow.cc:1003
 msgid "Parsing Mode"
 msgstr "Mode d'anàlisi"
 
@@ -1659,7 +1659,7 @@ msgstr "Cercar actualitzacions"
 msgid "_About"
 msgstr "_Quant al"
 
-#: data/main.ui:3130 src/util.cc:961
+#: data/main.ui:3130 src/util.cc:962
 msgid "Toggle minimal window"
 msgstr "Commuta la finestra mínima"
 
@@ -1727,7 +1727,7 @@ msgstr "Exponencia al valor seleccionat"
 msgid "Calculate the square root of the selected value"
 msgstr "Calcula l'arrel quadrada del valor seleccionat"
 
-#: data/main.ui:3802 src/historyview.cc:3708
+#: data/main.ui:3802 src/historyview.cc:3721
 msgid "History"
 msgstr "Historial"
 
@@ -1929,7 +1929,7 @@ msgstr "STO"
 msgid "Convert number bases"
 msgstr "Converteix entre bases numèriques"
 
-#: data/main.ui:5756 src/util.cc:964
+#: data/main.ui:5756 src/util.cc:965
 msgid "Manage units"
 msgstr "Gestiona les unitats"
 
@@ -1967,11 +1967,11 @@ msgstr "OCT"
 msgid "DEC"
 msgstr "DEC"
 
-#: data/main.ui:6204 data/preferences.ui:1124
+#: data/main.ui:6204 data/preferences.ui:1125
 msgid "Two's complement input"
 msgstr "Entrada de complement a dos"
 
-#: data/main.ui:6225 data/preferences.ui:1112
+#: data/main.ui:6225 data/preferences.ui:1113
 msgid "Two's complement output"
 msgstr "Sortida de complement a dos"
 
@@ -2059,7 +2059,7 @@ msgid "Insert Parsed Text"
 msgstr "Insereix el text analitzat"
 
 #: data/main.ui:8456 data/main.ui:9265 data/main.ui:9548
-#: src/searchprovider.cc:542
+#: src/searchprovider.cc:543
 msgid "Copy"
 msgstr "Copia"
 
@@ -2075,11 +2075,11 @@ msgstr "Copia el text complet"
 msgid "Search…"
 msgstr "Cerca…"
 
-#: data/main.ui:8496 src/historyview.cc:3230 src/historyview.cc:3245
+#: data/main.ui:8496 src/historyview.cc:3233 src/historyview.cc:3248
 msgid "Search by Date…"
 msgstr "Cerca per data…"
 
-#: data/main.ui:8511 src/historyview.cc:3227
+#: data/main.ui:8511 src/historyview.cc:3230
 msgid "Add Bookmark…"
 msgstr "Afegeix un marcador…"
 
@@ -2091,7 +2091,7 @@ msgstr "Marcadors"
 msgid "Protect"
 msgstr "Protegeix"
 
-#: data/main.ui:8543 src/historyview.cc:3220
+#: data/main.ui:8543 src/historyview.cc:3223
 msgid "Add Comment…"
 msgstr "Afegeix un comentari…"
 
@@ -2283,7 +2283,7 @@ msgstr "Selecciona la base numèrica…"
 msgid "Display Expression Status"
 msgstr "Mostra l'estat de l'expressió"
 
-#: data/main.ui:9570 src/util.cc:966
+#: data/main.ui:9570 src/util.cc:967
 msgid "Store result"
 msgstr "Desa el resultat"
 
@@ -2914,7 +2914,7 @@ msgstr "Espaiat de botó"
 
 #: data/preferences.ui:671 data/preferences.ui:709 data/preferences.ui:782
 #: data/preferences.ui:812 src/buttonseditdialog.cc:183
-#: src/datasetsdialog.cc:524 src/modes.cc:46 src/modes.cc:57 src/util.cc:1065
+#: src/datasetsdialog.cc:524 src/modes.cc:46 src/modes.cc:57 src/util.cc:1066
 msgid "Default"
 msgstr "Predeterminat"
 
@@ -2970,45 +2970,45 @@ msgstr "Contrast alt fosc"
 msgid "Language"
 msgstr "Idioma"
 
-#: data/preferences.ui:841
+#: data/preferences.ui:842
 msgid "Tooltips"
 msgstr ""
 
-#: data/preferences.ui:855
+#: data/preferences.ui:856
 #, fuzzy
 msgid "Show all"
 msgstr "Mostra el teclat numèric"
 
-#: data/preferences.ui:856
+#: data/preferences.ui:857
 #, fuzzy
 msgid "Hide in keypad"
 msgstr "Mostra/amaga el teclat numèric dret"
 
-#: data/preferences.ui:857
+#: data/preferences.ui:858
 #, fuzzy
 msgid "Hide all"
 msgstr "Amaga"
 
-#: data/preferences.ui:875
+#: data/preferences.ui:876
 #, fuzzy
 msgid "Show result above expression"
 msgstr "Expressió analitzada de l'historial"
 
-#: data/preferences.ui:902
+#: data/preferences.ui:903
 msgid "Number of expression lines"
 msgstr "Nombre de línies d'expressió"
 
-#: data/preferences.ui:928
+#: data/preferences.ui:929
 #, fuzzy
 #| msgid "Custom result font"
 msgid "Custom result height"
 msgstr "Tipus de lletra personalitzat per al resultat"
 
-#: data/preferences.ui:968
+#: data/preferences.ui:969
 msgid "Display expression status"
 msgstr "Mostra l'estat de l'expressió"
 
-#: data/preferences.ui:972
+#: data/preferences.ui:973
 msgid ""
 "If as-you-type expression status shall be displayed below the expression "
 "entry"
@@ -3016,12 +3016,12 @@ msgstr ""
 "Si, mentre teclegeu, l'estat d'expressió es mostrarà abaix de l'entrada "
 "d'expressió"
 
-#: data/preferences.ui:986
+#: data/preferences.ui:987
 #, fuzzy
 msgid "Show parsed expression in result field"
 msgstr "El camp d'expressió està buit."
 
-#: data/preferences.ui:990
+#: data/preferences.ui:991
 #, fuzzy
 msgid ""
 "If as-you-type expression interpretation shall be displayed in the result "
@@ -3030,26 +3030,26 @@ msgstr ""
 "Si, mentre teclegeu, l'estat d'expressió es mostrarà abaix de l'entrada "
 "d'expressió"
 
-#: data/preferences.ui:1004
+#: data/preferences.ui:1005
 msgid "Persistent keypad"
 msgstr "Teclat numèric persistent"
 
-#: data/preferences.ui:1020
+#: data/preferences.ui:1021
 msgid "Disable cursor blinking"
 msgstr ""
 
-#: data/preferences.ui:1047
+#: data/preferences.ui:1048
 msgid "Look & Feel"
 msgstr "Aparença"
 
-#: data/preferences.ui:1081
+#: data/preferences.ui:1082
 msgid ""
 "If two's complement representation shall be used for negative binary numbers."
 msgstr ""
 "Si la representació de complement a dos s'usarà pels nombres binaris "
 "negatius."
 
-#: data/preferences.ui:1097
+#: data/preferences.ui:1098
 msgid ""
 "If two's complement representation shall be used for negative hexadecimal "
 "numbers."
@@ -3057,52 +3057,52 @@ msgstr ""
 "Si la representació de complement a dos s'usarà pels nombres hexadecimals "
 "negatius."
 
-#: data/preferences.ui:1137
+#: data/preferences.ui:1138
 msgid ""
 "Enables two's complement representation for input of negative binary "
 "numbers. All binary numbers starting with 1 are negative, unless binary bits "
 "is set."
 msgstr ""
 
-#: data/preferences.ui:1153
+#: data/preferences.ui:1154
 msgid ""
 "Enables two's complement representation for input of negative hexadecimal "
 "numbers. All hexadecimal numbers starting with 8 or higher are negative, "
 "unless binary bits is set."
 msgstr ""
 
-#: data/preferences.ui:1168
+#: data/preferences.ui:1169
 #, fuzzy
 msgid "Binary bits"
 msgstr "Binària"
 
-#: data/preferences.ui:1181
+#: data/preferences.ui:1182
 msgid "Automatic"
 msgstr ""
 
-#: data/preferences.ui:1208
+#: data/preferences.ui:1209
 msgid "Use lower case letters in non-decimal numbers"
 msgstr "Usa lletres minúscules en nombres no decimals"
 
-#: data/preferences.ui:1212
+#: data/preferences.ui:1213
 msgid "If lower case letters should be used in numbers with non-decimal base"
 msgstr "Si es deuen usar lletres minúscules en els nombres amb base no decimal"
 
-#: data/preferences.ui:1225
+#: data/preferences.ui:1226
 msgid "Use special duodecimal symbols"
 msgstr ""
 
-#: data/preferences.ui:1229
+#: data/preferences.ui:1230
 msgid ""
 "If ↊ and ↋ (or X and E) shall be used instead of A and B for digits 10 and "
 "11 in numbers with base 12"
 msgstr ""
 
-#: data/preferences.ui:1242
+#: data/preferences.ui:1243
 msgid "Alternative base prefixes"
 msgstr "Prefixes de base alternatius"
 
-#: data/preferences.ui:1246
+#: data/preferences.ui:1247
 msgid ""
 "If hexadecimal numbers shall be displayed with \"0x0\" and binary numbers "
 "with \"0b00\" as prefixes"
@@ -3110,35 +3110,35 @@ msgstr ""
 "Si es mostraran els nombres hexadecimals amb \"0x0\" i els nombres binaris "
 "amb \"0b00\" com a prefixes"
 
-#: data/preferences.ui:1259
+#: data/preferences.ui:1260
 msgid "Spell out logical operators"
 msgstr "Enuncia els operadors lògics"
 
-#: data/preferences.ui:1263
+#: data/preferences.ui:1264
 msgid "If logical and/or shall be displayed as \"&&\"/\"||\" or \"and\"/\"or\""
 msgstr "Si i/o lògics es mostraran com a \"&&\"/\"||\" o \"and\"/\"or\""
 
-#: data/preferences.ui:1288
+#: data/preferences.ui:1289
 msgid "Use E-notation instead of 10<sup><i>n</i></sup>"
 msgstr "Usa la notació E en lloc de 10<sup><i>n</i></sup>"
 
-#: data/preferences.ui:1302
+#: data/preferences.ui:1303
 msgid "Use lower case \"e\" (as in 1e10)"
 msgstr "Usa \"e\" minúscula (tal com 1e10)"
 
-#: data/preferences.ui:1306
+#: data/preferences.ui:1307
 msgid "If \"e\" shall be used instead of \"E\" in numbers"
 msgstr "Si s'usarà \"e\" en lloc de \"E\" en nombres"
 
-#: data/preferences.ui:1319
+#: data/preferences.ui:1320
 msgid "Use comma as decimal separator"
 msgstr "Usa la coma com a separador decimal"
 
-#: data/preferences.ui:1336
+#: data/preferences.ui:1337
 msgid "Ignore comma in numbers"
 msgstr "Ignora comas en els nombres"
 
-#: data/preferences.ui:1340
+#: data/preferences.ui:1341
 msgid ""
 "Allow commas, ',', to be used as thousands separator instead of as an "
 "function argument separator"
@@ -3146,11 +3146,11 @@ msgstr ""
 "Permet que les comes, ',', s'usin com a separador de millars en lloc de ser "
 "un separador dels arguments d'una funció"
 
-#: data/preferences.ui:1353
+#: data/preferences.ui:1354
 msgid "Ignore dots in numbers"
 msgstr "Ignora els punts en els nombres"
 
-#: data/preferences.ui:1357
+#: data/preferences.ui:1358
 msgid ""
 "Allow dots, '.', to be used as thousands separator instead of as an "
 "alternative decimal sign"
@@ -3158,11 +3158,11 @@ msgstr ""
 "Permet que els punts, '.', s'usin com a separador de millars en lloc d'un "
 "signe decimal alternatiu"
 
-#: data/preferences.ui:1370
+#: data/preferences.ui:1371
 msgid "Use 'j' as imaginary unit"
 msgstr "Usa 'j' com a unitat imaginària"
 
-#: data/preferences.ui:1374
+#: data/preferences.ui:1375
 msgid ""
 "Use 'j' (instead of 'i') as default symbol for the imaginary unit, and place "
 "it in front of the imaginary part."
@@ -3170,54 +3170,54 @@ msgstr ""
 "Usa 'j' (en lloc de 'i') com al símbol predeterminat pela unitat imaginària, "
 "i col·loca'l davant la part imaginària."
 
-#: data/preferences.ui:1388
+#: data/preferences.ui:1389
 msgid "Copy result as unformatted ASCII by default"
 msgstr ""
 
-#: data/preferences.ui:1406
+#: data/preferences.ui:1407
 #, fuzzy
 msgid "Use overline for repeating decimals"
 msgstr "Indica els decimals periòdics"
 
-#: data/preferences.ui:1410
+#: data/preferences.ui:1411
 msgid ""
 "Use overline (vinculum), instead of ellipsis, for repeating decimals when "
 "indicate repeating decimals is enabled."
 msgstr ""
 
-#: data/preferences.ui:1437
+#: data/preferences.ui:1438
 msgid "Digit grouping"
 msgstr "Agrupament de xifres"
 
-#: data/preferences.ui:1451
+#: data/preferences.ui:1452
 msgid "Standard"
 msgstr "Estàndar"
 
-#: data/preferences.ui:1452
+#: data/preferences.ui:1453
 msgid "Local"
 msgstr "Local"
 
-#: data/preferences.ui:1453
+#: data/preferences.ui:1454
 msgid "Custom"
 msgstr "Personalitzat"
 
-#: data/preferences.ui:1510
+#: data/preferences.ui:1511
 msgid "Multiplication sign"
 msgstr "Signe de multiplicació"
 
-#: data/preferences.ui:1668
+#: data/preferences.ui:1669
 msgid "Division sign"
 msgstr "Signe de divisó"
 
-#: data/preferences.ui:1695
+#: data/preferences.ui:1696
 msgid "Numbers & Operators"
 msgstr "Nombres i operadors"
 
-#: data/preferences.ui:1718
+#: data/preferences.ui:1719
 msgid "Use binary prefixes for information units"
 msgstr "Una els prefixes binaris per a les unitats d'informació"
 
-#: data/preferences.ui:1722
+#: data/preferences.ui:1723
 msgid ""
 "Use binary, instead of decimal, prefixes by default for information units "
 "(e.g. bytes)."
@@ -3225,16 +3225,16 @@ msgstr ""
 "Usa els prefixes binaris, en lloc dels decimals, per defecte per a les "
 "unitats d'informació (e.g. bytes)."
 
-#: data/preferences.ui:1735
+#: data/preferences.ui:1736
 #, fuzzy
 msgid "Copy unformatted ASCII without units"
 msgstr "Copiar ASCII sense format"
 
-#: data/preferences.ui:1752
+#: data/preferences.ui:1753
 msgid "Conversion to local currency"
 msgstr "Conversió a la moneda local"
 
-#: data/preferences.ui:1756
+#: data/preferences.ui:1757
 msgid ""
 "Automatically convert to the local currency when optimal unit conversion is "
 "activated."
@@ -3242,55 +3242,55 @@ msgstr ""
 "Converteix a la moneda local automàticament quan la conversió d'unitat "
 "òptima està activada."
 
-#: data/preferences.ui:1780
+#: data/preferences.ui:1781
 msgid "Local currency"
 msgstr "Moneda local"
 
-#: data/preferences.ui:1818
+#: data/preferences.ui:1819
 msgid "Exchange rates updates"
 msgstr "Actualitzacions de taxes d'intercanvi"
 
-#: data/preferences.ui:1855
+#: data/preferences.ui:1856
 msgid "Temperature calculation mode:"
 msgstr "Mode de càlcul de temperatura:"
 
-#: data/preferences.ui:1871 src/mainwindow.cc:808
+#: data/preferences.ui:1872 src/mainwindow.cc:809
 msgid "Absolute"
 msgstr "Absolut"
 
-#: data/preferences.ui:1915 src/mainwindow.cc:822
+#: data/preferences.ui:1916 src/mainwindow.cc:823
 msgid "Hybrid"
 msgstr "Híbrid"
 
-#: data/preferences.ui:1955
+#: data/preferences.ui:1956
 msgid "Units & Currencies"
 msgstr "Unitats i monedes"
 
-#: data/preferences.ui:1980
+#: data/preferences.ui:1981
 msgid "Show expression completion suggestions"
 msgstr "Mostra els suggeriments de compleció d'expressió"
 
-#: data/preferences.ui:1996
+#: data/preferences.ui:1997
 msgid "Search titles and countries"
 msgstr "Cerca en els títols i països"
 
-#: data/preferences.ui:2030 data/preferences.ui:2042
+#: data/preferences.ui:2031 data/preferences.ui:2043
 msgid "Minimum characters"
 msgstr "Caràcters mínims"
 
-#: data/preferences.ui:2068
+#: data/preferences.ui:2069
 msgid "Popup delay (ms)"
 msgstr "Retard de caixa emergent (ms)"
 
-#: data/preferences.ui:2101
+#: data/preferences.ui:2102
 msgid "Completion"
 msgstr "Compleció"
 
-#: data/preferences.ui:2126
+#: data/preferences.ui:2127
 msgid "Custom status font"
 msgstr "Tipus de lletra personalitzat per a l'estat"
 
-#: data/preferences.ui:2130
+#: data/preferences.ui:2131
 msgid ""
 "If you want to use a font other than the default in the status display below "
 "the expression entry"
@@ -3298,76 +3298,76 @@ msgstr ""
 "Si voleu usar altre tipus de lletra que el predeterminat en la presentació "
 "de l'estat abaix de l'entrada d'expressió"
 
-#: data/preferences.ui:2178
+#: data/preferences.ui:2179
 msgid "Custom expression font"
 msgstr "Tipus de lletra personalitzat per a l'expressió"
 
-#: data/preferences.ui:2182
+#: data/preferences.ui:2183
 msgid ""
 "If you want to use a font other than the default in the expression entry"
 msgstr ""
 "Si voleu usar altre tipus de lletra que el predeterminat en l'entrada "
 "d'expressió"
 
-#: data/preferences.ui:2196
+#: data/preferences.ui:2197
 msgid "Custom result font"
 msgstr "Tipus de lletra personalitzat per al resultat"
 
-#: data/preferences.ui:2200
+#: data/preferences.ui:2201
 msgid "If you want to use a font other than the default in the result display"
 msgstr ""
 "Si voleu usar altre tipus de lletra que el predeterminat en la presentació "
 "del resultat"
 
-#: data/preferences.ui:2230
+#: data/preferences.ui:2231
 msgid "Custom keypad font"
 msgstr "Tipus de lletra personalitzat per al teclat numèric"
 
-#: data/preferences.ui:2234
+#: data/preferences.ui:2235
 msgid "If you want to use a font other than the default in the keypad"
 msgstr ""
 "Si voleu usar altre tipus de lletra que el predeterminat en el teclat numèric"
 
-#: data/preferences.ui:2268
+#: data/preferences.ui:2269
 msgid "Status warning color"
 msgstr "Color d'estat d'advertència"
 
-#: data/preferences.ui:2280
+#: data/preferences.ui:2281
 msgid "Status error color"
 msgstr "Color d'estat d'error"
 
-#: data/preferences.ui:2292
+#: data/preferences.ui:2293
 msgid "Text color"
 msgstr "Color de text"
 
-#: data/preferences.ui:2340
+#: data/preferences.ui:2341
 #, fuzzy
 msgid "Highlight parenthesis background"
 msgstr "Parèntesi dret"
 
-#: data/preferences.ui:2393
+#: data/preferences.ui:2394
 msgid "Custom application font"
 msgstr "Tipus de lletra personalitzat per a l'aplicació"
 
-#: data/preferences.ui:2397
+#: data/preferences.ui:2398
 msgid ""
 "If you want to use a font other than the default for the whole application"
 msgstr ""
 "Si voleu usar altre tipus de lletra que el predeterminat per a l'aplicació "
 "sencera"
 
-#: data/preferences.ui:2411
+#: data/preferences.ui:2412
 msgid "Custom history font"
 msgstr "Tipus de lletra personalitzat per a la històrial"
 
-#: data/preferences.ui:2415
+#: data/preferences.ui:2416
 #, fuzzy
 msgid "If you want to use a font other than the default in the history list"
 msgstr ""
 "Si voleu usar altre tipus de lletra que el predeterminat per a l'aplicació "
 "sencera"
 
-#: data/preferences.ui:2440
+#: data/preferences.ui:2441
 msgid "Fonts & Colors"
 msgstr "Tipus de lletra i colors"
 
@@ -3517,13 +3517,13 @@ msgid ""
 "number.\n"
 "\n"
 "For non-linear relations use \\x for the factor and \\y for the exponent "
-"(e.g. \"\\x + 273.15\" for the relation between degrees Celsius and Kelvin)."
+"(e.g. \"\\x + 273.15\" for the relation between degrees Celsius and kelvin)."
 msgstr ""
 "Relació a la unitat base. Per als relacions linears això només deu ser un "
 "nombre.\n"
 "\n"
 "Per a les relacions no linears useu \\x pel factor i \\y pel exponent (per "
-"exemple \"\\x + 273,15\" pela relació entre graus Celsius i Kelvin)."
+"exemple \"\\x + 273,15\" pela relació entre graus Celsius i kelvin)."
 
 #: data/unitedit.ui:519
 msgid "Specify for non-linear relation, for conversion back to the base unit."
@@ -3668,7 +3668,7 @@ msgstr "No s'ha trobat la variable."
 msgid "Unit not found."
 msgstr "No s'ha trobat la unitat."
 
-#: src/buttonseditdialog.cc:259 src/mainwindow.cc:7448
+#: src/buttonseditdialog.cc:259 src/mainwindow.cc:7451
 #: src/shortcutsdialog.cc:255 src/shortcutsdialog.cc:503
 msgid "Mode not found."
 msgstr "No s'ha trobat el mode."
@@ -3753,12 +3753,12 @@ msgid "Raise"
 msgstr "Exponencia"
 
 #: src/buttonseditdialog.cc:372 src/expressionstatus.cc:721 src/keypad.cc:517
-#: src/keypad.cc:2757 src/util.cc:970
+#: src/keypad.cc:2757 src/util.cc:971
 msgid "M+ (memory plus)"
 msgstr "M+ (afegeix a la memòria)"
 
 #: src/buttonseditdialog.cc:376 src/expressionstatus.cc:709 src/keypad.cc:522
-#: src/keypad.cc:2754 src/util.cc:967
+#: src/keypad.cc:2754 src/util.cc:968
 msgid "MC (memory clear)"
 msgstr "MC (neteja la memòria)"
 
@@ -3767,7 +3767,7 @@ msgid "Backspace"
 msgstr "Retrocés"
 
 #: src/buttonseditdialog.cc:377 src/expressionstatus.cc:727 src/keypad.cc:523
-#: src/keypad.cc:2758 src/util.cc:971
+#: src/keypad.cc:2758 src/util.cc:972
 msgid "M− (memory minus)"
 msgstr "M− (elimina de la memòria)"
 
@@ -3781,12 +3781,12 @@ msgid "Calculate expression"
 msgstr "Calcula l'expressió"
 
 #: src/buttonseditdialog.cc:379 src/keypad.cc:532 src/keypad.cc:2755
-#: src/util.cc:968
+#: src/util.cc:969
 msgid "MR (memory recall)"
 msgstr "MR (retira de la memòria)"
 
 #: src/buttonseditdialog.cc:379 src/expressionstatus.cc:715 src/keypad.cc:532
-#: src/keypad.cc:2756 src/util.cc:969
+#: src/keypad.cc:2756 src/util.cc:970
 msgid "MS (memory store)"
 msgstr "MS (desa a la memòria)"
 
@@ -3851,7 +3851,7 @@ msgstr "Indi (nacional)"
 #. if no category has been selected (previously selected has been renamed/deleted), select "All"
 #: src/conversionview.cc:83 src/conversionview.cc:139 src/conversionview.cc:177
 #: src/functionsdialog.cc:90 src/functionsdialog.cc:160
-#: src/functionsdialog.cc:194 src/functionsdialog.cc:564 src/unitsdialog.cc:113
+#: src/functionsdialog.cc:194 src/functionsdialog.cc:567 src/unitsdialog.cc:113
 #: src/unitsdialog.cc:182 src/unitsdialog.cc:231 src/unitsdialog.cc:979
 #: src/variablesdialog.cc:91 src/variablesdialog.cc:168
 #: src/variablesdialog.cc:209 src/variablesdialog.cc:515
@@ -3861,8 +3861,8 @@ msgstr "Tot"
 #: src/conversionview.cc:130 src/conversionview.cc:131
 #: src/conversionview.cc:132 src/conversionview.cc:179
 #: src/conversionview.cc:460 src/functionsdialog.cc:144
-#: src/functionsdialog.cc:145 src/functionsdialog.cc:196 src/mainwindow.cc:7757
-#: src/mainwindow.cc:7789 src/mainwindow.cc:7813 src/unitsdialog.cc:166
+#: src/functionsdialog.cc:145 src/functionsdialog.cc:196 src/mainwindow.cc:7760
+#: src/mainwindow.cc:7792 src/mainwindow.cc:7816 src/unitsdialog.cc:166
 #: src/unitsdialog.cc:167 src/unitsdialog.cc:233 src/variablesdialog.cc:152
 #: src/variablesdialog.cc:153 src/variablesdialog.cc:211
 msgid "Uncategorized"
@@ -3891,7 +3891,7 @@ msgstr "expressió"
 
 #. indicating that the property is a data set key
 #: src/dataseteditdialog.cc:111 src/datasetsdialog.cc:181
-#: src/functionsdialog.cc:412
+#: src/functionsdialog.cc:415
 msgid "key"
 msgstr "clau"
 
@@ -3937,12 +3937,12 @@ msgstr "Objecte de dades nou"
 
 #: src/drawstructure.cc:644 src/drawstructure.cc:2799 src/expressionedit.cc:666
 #: src/expressionstatus.cc:1218 src/expressionstatus.cc:1254
-#: src/historyview.cc:710 src/historyview.cc:1295 src/historyview.cc:1349
-#: src/historyview.cc:1602 src/historyview.cc:1662 src/historyview.cc:2185
-#: src/insertfunctiondialog.cc:298 src/keypad.cc:3109 src/mainwindow.cc:2941
-#: src/searchprovider.cc:385 src/searchprovider.cc:408
-#: src/searchprovider.cc:485 src/searchprovider.cc:533
-#: src/searchprovider.cc:534 src/variablesdialog.cc:303
+#: src/historyview.cc:710 src/historyview.cc:1298 src/historyview.cc:1352
+#: src/historyview.cc:1605 src/historyview.cc:1665 src/historyview.cc:2188
+#: src/insertfunctiondialog.cc:298 src/keypad.cc:3109 src/mainwindow.cc:2943
+#: src/searchprovider.cc:386 src/searchprovider.cc:409
+#: src/searchprovider.cc:486 src/searchprovider.cc:534
+#: src/searchprovider.cc:535 src/variablesdialog.cc:303
 msgid "approx."
 msgstr "aprox."
 
@@ -3950,8 +3950,8 @@ msgstr "aprox."
 msgid "and"
 msgstr "and"
 
-#: src/drawstructure.cc:1875 src/historyview.cc:933 src/historyview.cc:968
-#: src/historyview.cc:969
+#: src/drawstructure.cc:1875 src/historyview.cc:936 src/historyview.cc:971
+#: src/historyview.cc:972
 msgid "or"
 msgstr "or"
 
@@ -4202,7 +4202,7 @@ msgstr "Atura el procés"
 msgid "Calculate expression and add to stack"
 msgstr "Calcula l'expressió i afegeix-la a la pila"
 
-#: src/expressionedit.cc:1423 src/historyview.cc:2835
+#: src/expressionedit.cc:1423 src/historyview.cc:2838
 #: src/insertfunctiondialog.cc:65
 msgid "Select date"
 msgstr "Selecció de data"
@@ -4318,16 +4318,16 @@ msgid "Too many arguments for %s()."
 msgstr "Hi ha massa arguments per a %s()."
 
 #: src/expressionstatus.cc:740 src/expressionstatus.cc:742
-#: src/mainwindow.cc:1666 src/mainwindow.cc:5260 src/searchprovider.cc:222
+#: src/mainwindow.cc:1668 src/mainwindow.cc:5263 src/searchprovider.cc:223
 msgid "factorize"
 msgstr "factoritza"
 
 #: src/expressionstatus.cc:743 src/expressionstatus.cc:745
-#: src/mainwindow.cc:1671 src/mainwindow.cc:5265 src/searchprovider.cc:226
+#: src/mainwindow.cc:1673 src/mainwindow.cc:5268 src/searchprovider.cc:227
 msgid "expand"
 msgstr "expandeix"
 
-#: src/expressionstatus.cc:923 src/mainwindow.cc:1434 src/mainwindow.cc:4917
+#: src/expressionstatus.cc:923 src/mainwindow.cc:1435 src/mainwindow.cc:4919
 msgid "hexadecimal"
 msgstr "hexadecimal"
 
@@ -4335,7 +4335,7 @@ msgstr "hexadecimal"
 msgid "hexadecimal number"
 msgstr "nombre hexadecimal"
 
-#: src/expressionstatus.cc:925 src/mainwindow.cc:1437 src/mainwindow.cc:4920
+#: src/expressionstatus.cc:925 src/mainwindow.cc:1438 src/mainwindow.cc:4922
 msgid "octal"
 msgstr "octal"
 
@@ -4343,7 +4343,7 @@ msgstr "octal"
 msgid "octal number"
 msgstr "nombre octal"
 
-#: src/expressionstatus.cc:927 src/mainwindow.cc:1440 src/mainwindow.cc:4923
+#: src/expressionstatus.cc:927 src/mainwindow.cc:1441 src/mainwindow.cc:4925
 msgid "decimal"
 msgstr "decimal"
 
@@ -4351,7 +4351,7 @@ msgstr "decimal"
 msgid "decimal number"
 msgstr "nombre decimal"
 
-#: src/expressionstatus.cc:929 src/mainwindow.cc:1444 src/mainwindow.cc:4927
+#: src/expressionstatus.cc:929 src/mainwindow.cc:1445 src/mainwindow.cc:4929
 msgid "duodecimal"
 msgstr "duodecimal"
 
@@ -4359,7 +4359,7 @@ msgstr "duodecimal"
 msgid "duodecimal number"
 msgstr "nombre duodecimal"
 
-#: src/expressionstatus.cc:933 src/mainwindow.cc:1452 src/mainwindow.cc:4935
+#: src/expressionstatus.cc:933 src/mainwindow.cc:1453 src/mainwindow.cc:4937
 msgid "binary"
 msgstr "binària"
 
@@ -4367,7 +4367,7 @@ msgstr "binària"
 msgid "binary number"
 msgstr "nombre binari"
 
-#: src/expressionstatus.cc:935 src/mainwindow.cc:1455 src/mainwindow.cc:4938
+#: src/expressionstatus.cc:935 src/mainwindow.cc:1456 src/mainwindow.cc:4940
 msgid "roman"
 msgstr "romana"
 
@@ -4375,7 +4375,7 @@ msgstr "romana"
 msgid "roman numerals"
 msgstr "numerals romans"
 
-#: src/expressionstatus.cc:937 src/mainwindow.cc:1458 src/mainwindow.cc:4941
+#: src/expressionstatus.cc:937 src/mainwindow.cc:1459 src/mainwindow.cc:4943
 msgid "bijective"
 msgstr "bijectiva"
 
@@ -4388,9 +4388,9 @@ msgstr "base 26 bijectiva"
 msgid "binary-coded decimal"
 msgstr "Mín de decimals"
 
-#: src/expressionstatus.cc:941 src/mainwindow.cc:1464 src/mainwindow.cc:1467
-#: src/mainwindow.cc:1470 src/mainwindow.cc:4947 src/mainwindow.cc:4950
-#: src/mainwindow.cc:4953
+#: src/expressionstatus.cc:941 src/mainwindow.cc:1465 src/mainwindow.cc:1468
+#: src/mainwindow.cc:1471 src/mainwindow.cc:4949 src/mainwindow.cc:4952
+#: src/mainwindow.cc:4955
 msgid "sexagesimal"
 msgstr "sexagesimal"
 
@@ -4399,14 +4399,14 @@ msgid "sexagesimal number"
 msgstr "nombre sexagesimal"
 
 #: src/expressionstatus.cc:943 src/expressionstatus.cc:944
-#: src/mainwindow.cc:1473 src/mainwindow.cc:1476 src/mainwindow.cc:4956
-#: src/mainwindow.cc:4959
+#: src/mainwindow.cc:1474 src/mainwindow.cc:1477 src/mainwindow.cc:4958
+#: src/mainwindow.cc:4961
 msgid "latitude"
 msgstr "latitud"
 
 #: src/expressionstatus.cc:945 src/expressionstatus.cc:946
-#: src/mainwindow.cc:1479 src/mainwindow.cc:1482 src/mainwindow.cc:4962
-#: src/mainwindow.cc:4965
+#: src/mainwindow.cc:1480 src/mainwindow.cc:1483 src/mainwindow.cc:4964
+#: src/mainwindow.cc:4967
 msgid "longitude"
 msgstr "longitud"
 
@@ -4430,7 +4430,7 @@ msgstr "punt flotant de 80 bits (x86)"
 msgid "128-bit floating point"
 msgstr "punt flotant de 128 bits"
 
-#: src/expressionstatus.cc:957 src/mainwindow.cc:1500 src/mainwindow.cc:4983
+#: src/expressionstatus.cc:957 src/mainwindow.cc:1501 src/mainwindow.cc:4985
 msgid "time"
 msgstr "temps"
 
@@ -4438,7 +4438,7 @@ msgstr "temps"
 msgid "time format"
 msgstr "format de temps"
 
-#: src/expressionstatus.cc:961 src/mainwindow.cc:1506 src/mainwindow.cc:4989
+#: src/expressionstatus.cc:961 src/mainwindow.cc:1507 src/mainwindow.cc:4991
 msgid "scientific"
 msgstr "científica"
 
@@ -4446,7 +4446,7 @@ msgstr "científica"
 msgid "scientific notation"
 msgstr "notació científica"
 
-#: src/expressionstatus.cc:963 src/mainwindow.cc:1509 src/mainwindow.cc:4992
+#: src/expressionstatus.cc:963 src/mainwindow.cc:1510 src/mainwindow.cc:4994
 msgid "engineering"
 msgstr "enginyeria"
 
@@ -4454,7 +4454,7 @@ msgstr "enginyeria"
 msgid "engineering notation"
 msgstr "notació enginyeria"
 
-#: src/expressionstatus.cc:965 src/mainwindow.cc:1512 src/mainwindow.cc:4995
+#: src/expressionstatus.cc:965 src/mainwindow.cc:1513 src/mainwindow.cc:4997
 msgid "simple"
 msgstr "senzilla"
 
@@ -4462,7 +4462,7 @@ msgstr "senzilla"
 msgid "simple notation"
 msgstr "notació senzilla"
 
-#: src/expressionstatus.cc:967 src/mainwindow.cc:1560 src/mainwindow.cc:5045
+#: src/expressionstatus.cc:967 src/mainwindow.cc:1561 src/mainwindow.cc:5047
 msgid "bases"
 msgstr "bases"
 
@@ -4471,11 +4471,11 @@ msgid "number bases"
 msgstr "bases numèriques"
 
 #: src/expressionstatus.cc:969 src/expressionstatus.cc:970
-#: src/mainwindow.cc:1562 src/mainwindow.cc:5055
+#: src/mainwindow.cc:1563 src/mainwindow.cc:5057
 msgid "calendars"
 msgstr "calendaris"
 
-#: src/expressionstatus.cc:971 src/mainwindow.cc:1584 src/mainwindow.cc:5130
+#: src/expressionstatus.cc:971 src/mainwindow.cc:1585 src/mainwindow.cc:5132
 msgid "optimal"
 msgstr "òptima"
 
@@ -4483,7 +4483,7 @@ msgstr "òptima"
 msgid "optimal unit"
 msgstr "unitat òptima"
 
-#: src/expressionstatus.cc:973 src/mainwindow.cc:1590 src/mainwindow.cc:5143
+#: src/expressionstatus.cc:973 src/mainwindow.cc:1591 src/mainwindow.cc:5145
 msgid "prefix"
 msgstr "prefix"
 
@@ -4492,7 +4492,7 @@ msgid "optimal prefix"
 msgstr "prefix òptim"
 
 #. base units
-#: src/expressionstatus.cc:975 src/mainwindow.cc:1595 src/mainwindow.cc:5147
+#: src/expressionstatus.cc:975 src/mainwindow.cc:1596 src/mainwindow.cc:5149
 #, fuzzy
 msgctxt "Units"
 msgid "base"
@@ -4502,7 +4502,7 @@ msgstr "base"
 msgid "base units"
 msgstr "unitats bases"
 
-#: src/expressionstatus.cc:977 src/mainwindow.cc:1601 src/mainwindow.cc:5160
+#: src/expressionstatus.cc:977 src/mainwindow.cc:1602 src/mainwindow.cc:5162
 msgid "mixed"
 msgstr "mixta"
 
@@ -4511,11 +4511,11 @@ msgid "mixed units"
 msgstr "unitats mixtes"
 
 #: src/expressionstatus.cc:979 src/expressionstatus.cc:980
-#: src/mainwindow.cc:1607 src/mainwindow.cc:5173
+#: src/mainwindow.cc:1608 src/mainwindow.cc:5175
 msgid "factors"
 msgstr "factors"
 
-#: src/expressionstatus.cc:981 src/mainwindow.cc:1612 src/mainwindow.cc:5185
+#: src/expressionstatus.cc:981 src/mainwindow.cc:1613 src/mainwindow.cc:5187
 msgid "partial fraction"
 msgstr "fracció parcial"
 
@@ -4523,11 +4523,11 @@ msgstr "fracció parcial"
 msgid "expanded partial fractions"
 msgstr "fraccions parcials expandides"
 
-#: src/expressionstatus.cc:983 src/mainwindow.cc:1564 src/mainwindow.cc:5065
+#: src/expressionstatus.cc:983 src/mainwindow.cc:1565 src/mainwindow.cc:5067
 msgid "rectangular"
 msgstr "rectangular"
 
-#: src/expressionstatus.cc:983 src/mainwindow.cc:1564 src/mainwindow.cc:5065
+#: src/expressionstatus.cc:983 src/mainwindow.cc:1565 src/mainwindow.cc:5067
 msgid "cartesian"
 msgstr "cartesià"
 
@@ -4535,7 +4535,7 @@ msgstr "cartesià"
 msgid "complex rectangular form"
 msgstr "forma rectangular complexa"
 
-#: src/expressionstatus.cc:985 src/mainwindow.cc:1568 src/mainwindow.cc:5078
+#: src/expressionstatus.cc:985 src/mainwindow.cc:1569 src/mainwindow.cc:5080
 msgid "exponential"
 msgstr "exponencial"
 
@@ -4543,7 +4543,7 @@ msgstr "exponencial"
 msgid "complex exponential form"
 msgstr "forma exponencial complexa"
 
-#: src/expressionstatus.cc:987 src/mainwindow.cc:1572 src/mainwindow.cc:5091
+#: src/expressionstatus.cc:987 src/mainwindow.cc:1573 src/mainwindow.cc:5093
 msgid "polar"
 msgstr "polar"
 
@@ -4555,7 +4555,7 @@ msgstr "forma polar complexa"
 msgid "complex cis form"
 msgstr "forma cis complexa"
 
-#: src/expressionstatus.cc:991 src/mainwindow.cc:1580 src/mainwindow.cc:5117
+#: src/expressionstatus.cc:991 src/mainwindow.cc:1581 src/mainwindow.cc:5119
 msgid "angle"
 msgstr "angle"
 
@@ -4563,7 +4563,7 @@ msgstr "angle"
 msgid "complex angle notation"
 msgstr "notació complexa d'angle"
 
-#: src/expressionstatus.cc:993 src/mainwindow.cc:1580 src/mainwindow.cc:5117
+#: src/expressionstatus.cc:993 src/mainwindow.cc:1581 src/mainwindow.cc:5119
 msgid "phasor"
 msgstr "fasor"
 
@@ -4576,7 +4576,7 @@ msgid "UTC time zone"
 msgstr "zona horària UTC"
 
 #. number base #
-#: src/expressionstatus.cc:1048 src/mainwindow.cc:1618 src/mainwindow.cc:5197
+#: src/expressionstatus.cc:1048 src/mainwindow.cc:1619 src/mainwindow.cc:5199
 #, fuzzy
 msgctxt "Number base"
 msgid "base"
@@ -4587,7 +4587,7 @@ msgstr "base"
 msgid "number base %s"
 msgstr "base numèrica %s"
 
-#: src/expressionstatus.cc:1053 src/mainwindow.cc:1622 src/mainwindow.cc:5201
+#: src/expressionstatus.cc:1053 src/mainwindow.cc:1623 src/mainwindow.cc:5203
 #, fuzzy
 msgid "decimals"
 msgstr "decimal"
@@ -4597,7 +4597,7 @@ msgstr "decimal"
 msgid "decimal fraction"
 msgstr "Fracció decimal"
 
-#: src/expressionstatus.cc:1059 src/expressionstatus.cc:1065 src/util.cc:685
+#: src/expressionstatus.cc:1059 src/expressionstatus.cc:1065 src/util.cc:686
 msgid "fraction"
 msgstr "fracció"
 
@@ -4622,51 +4622,55 @@ msgid "Conversion (using \"to\") is not supported in functions."
 msgstr ""
 
 #: src/functionsdialog.cc:135 src/functionsdialog.cc:136
-#: src/functionsdialog.cc:200 src/mainwindow.cc:7755 src/menubar.cc:1599
-#: src/util.cc:1317 src/util.cc:1318
+#: src/functionsdialog.cc:200 src/mainwindow.cc:7758 src/menubar.cc:1599
+#: src/util.cc:1318 src/util.cc:1319
 msgid "User functions"
 msgstr "Funcions de l'usuari"
 
 #: src/functionsdialog.cc:153 src/functionsdialog.cc:154
-#: src/functionsdialog.cc:198 src/mainwindow.cc:7753 src/mainwindow.cc:7785
-#: src/mainwindow.cc:7809 src/unitsdialog.cc:174 src/unitsdialog.cc:175
-#: src/unitsdialog.cc:235 src/util.cc:1319 src/util.cc:1320
+#: src/functionsdialog.cc:198 src/mainwindow.cc:7756 src/mainwindow.cc:7788
+#: src/mainwindow.cc:7812 src/unitsdialog.cc:174 src/unitsdialog.cc:175
+#: src/unitsdialog.cc:235 src/util.cc:1320 src/util.cc:1321
 #: src/variablesdialog.cc:161 src/variablesdialog.cc:162
 #: src/variablesdialog.cc:213
 msgid "Inactive"
 msgstr "Desactivat"
 
-#: src/functionsdialog.cc:300
-#, c-format
+#: src/functionsdialog.cc:303
+#, fuzzy, c-format
+#| msgid ""
+#| "Retrieves data from the %s data set for a given object and property. If "
+#| "\"%s\" is typed as property, a dialog window will pop up with all "
+#| "properties of the object."
 msgid ""
 "Retrieves data from the %s data set for a given object and property. If "
-"\"info\" is typed as property, a dialog window will pop up with all "
-"properties of the object."
+"\"%s\" is typed as property, a dialog window will pop up with all properties "
+"of the object."
 msgstr ""
 "Obté dades del conjunt de dades %s per a un objecte i una propietat donats. "
-"Si \"info\" és de tipus propietat, una finestra de diàleg emergirà amb totes "
+"Si \"%s\" és de tipus propietat, una finestra de diàleg emergirà amb totes "
 "les propietats de l'objecte."
 
-#: src/functionsdialog.cc:312 src/insertfunctiondialog.cc:794
+#: src/functionsdialog.cc:315 src/insertfunctiondialog.cc:794
 msgid "Example:"
 msgstr "Exemple:"
 
 #. optional argument
-#: src/functionsdialog.cc:358 src/insertfunctiondialog.cc:655
+#: src/functionsdialog.cc:361 src/insertfunctiondialog.cc:655
 #: src/insertfunctiondialog.cc:666
 msgid "optional"
 msgstr "opcional"
 
 #. argument default, in description
-#: src/functionsdialog.cc:362
+#: src/functionsdialog.cc:365
 msgid "default: "
 msgstr "default: "
 
-#: src/functionsdialog.cc:376
+#: src/functionsdialog.cc:379
 msgid "Requirement"
 msgstr "Requisit"
 
-#: src/functionsdialog.cc:433 src/unitsdialog.cc:391 src/util.cc:1371
+#: src/functionsdialog.cc:436 src/unitsdialog.cc:391 src/util.cc:1372
 #: src/variablesdialog.cc:354
 msgid "Ac_tivate"
 msgstr "Acti_va"
@@ -4675,7 +4679,7 @@ msgstr "Acti_va"
 msgid "History Answer Value"
 msgstr "Valor de resposta de l'historial"
 
-#: src/historyview.cc:112 src/mainwindow.cc:8848
+#: src/historyview.cc:112 src/mainwindow.cc:8851
 msgid "answer"
 msgstr "resposta"
 
@@ -4705,31 +4709,31 @@ msgstr ""
 "Ha trigat massa temps generar les dades a dibuixar. Si us plau, disminuïu la "
 "taxa de mostreig o augmenta el límit de temps en les preferències."
 
-#: src/historyview.cc:2154 src/mainwindow.cc:2698
+#: src/historyview.cc:2157 src/mainwindow.cc:2700
 msgid "RPN Register Moved"
 msgstr "S'ha mogut el registre NPI"
 
-#: src/historyview.cc:2160 src/mainwindow.cc:2699 src/mainwindow.cc:5496
+#: src/historyview.cc:2163 src/mainwindow.cc:2701 src/mainwindow.cc:5499
 msgid "RPN Operation"
 msgstr "Operació NPI"
 
-#: src/historyview.cc:2800
+#: src/historyview.cc:2803
 msgid "Search"
 msgstr "Cerca"
 
-#: src/historyview.cc:2800
+#: src/historyview.cc:2803
 msgid "_Search"
 msgstr "_Cerca"
 
-#: src/historyview.cc:2878 src/historyview.cc:3226
+#: src/historyview.cc:2881 src/historyview.cc:3229
 msgid "Remove Bookmark"
 msgstr "Elimina el marcador"
 
-#: src/historyview.cc:2933
+#: src/historyview.cc:2936
 msgid "Add Bookmark"
 msgstr "Afegeix un marcador"
 
-#: src/historyview.cc:2961
+#: src/historyview.cc:2964
 msgid ""
 "A bookmark with the selected name already exists.\n"
 "Do you want to overwrite it?"
@@ -4737,19 +4741,19 @@ msgstr ""
 "Un marcador amb el nom seleccionat ja existeix.\n"
 "Voleu sobreescriure'l?"
 
-#: src/historyview.cc:2976 src/historyview.cc:3219
+#: src/historyview.cc:2979 src/historyview.cc:3222
 msgid "Edit Comment…"
 msgstr "Edita el comentari…"
 
-#: src/historyview.cc:2978
+#: src/historyview.cc:2981
 msgid "Comment"
 msgstr "Comentari"
 
-#: src/historyview.cc:3264
+#: src/historyview.cc:3267
 msgid "No items found"
 msgstr "No s'ha trobat cap element"
 
-#: src/historyview.cc:3698 src/stackview.cc:794
+#: src/historyview.cc:3711 src/stackview.cc:794
 msgid "Index"
 msgstr "Índex"
 
@@ -4828,7 +4832,7 @@ msgstr "Clic del mig: %s"
 msgid "Raise (Ctrl+*)"
 msgstr "Exponencia (Ctrl+*)"
 
-#: src/keypad.cc:810 src/util.cc:929
+#: src/keypad.cc:810 src/util.cc:930
 msgid "Set unknowns"
 msgstr "Estableix les desconegudes"
 
@@ -4870,7 +4874,7 @@ msgstr "Totes les funcions"
 msgid "All variables"
 msgstr "Totes les variables"
 
-#: src/keypad.cc:2685 src/mainwindow.cc:7833 src/variablesdialog.cc:258
+#: src/keypad.cc:2685 src/mainwindow.cc:7836 src/variablesdialog.cc:258
 #: src/variablesdialog.cc:418 src/variablesdialog.cc:433
 #: src/variablesdialog.cc:449 src/variablesdialog.cc:469
 msgid "Variable does not exist anymore."
@@ -4905,7 +4909,7 @@ msgstr "Especifica el títol de finestra"
 msgid "TITLE"
 msgstr "TÍTOL"
 
-#: src/main.cc:67 src/util.cc:980
+#: src/main.cc:67 src/util.cc:981
 msgid "Update exchange rates"
 msgstr "Actualitza les taxes d'intercanvi"
 
@@ -4917,7 +4921,7 @@ msgstr "Expressió a calcular"
 msgid "[EXPRESSION]"
 msgstr "[EXPRESSIÓ]"
 
-#: src/main.cc:175 src/searchprovider.cc:990
+#: src/main.cc:175 src/searchprovider.cc:991
 msgid "Failed to load global definitions!\n"
 msgstr "S'ha fallat en carregar les definicions globals!\n"
 
@@ -4942,25 +4946,25 @@ msgstr ""
 "Voleu, malgrat això, canviar el comportament predeterminat i permetre "
 "múltiples instàncies simultànies?"
 
-#: src/mainwindow.cc:254
+#: src/mainwindow.cc:255
 msgid "Set Window Title"
 msgstr "Estableix el títol de la finestra"
 
-#: src/mainwindow.cc:529
+#: src/mainwindow.cc:530
 #, fuzzy
 msgid "Exchange rate source:"
 msgid_plural "Exchange rate sources:"
 msgstr[0] "Actualitzacions de taxes d'intercanvi"
 msgstr[1] "Actualitzacions de taxes d'intercanvi"
 
-#: src/mainwindow.cc:531
+#: src/mainwindow.cc:532
 #, fuzzy, c-format
 msgid "updated %s"
 msgid_plural "updated %s"
 msgstr[0] "Actualitza"
 msgstr[1] "Actualitza"
 
-#: src/mainwindow.cc:551
+#: src/mainwindow.cc:552
 msgid ""
 "When errors, warnings and other information are generated during "
 "calculation, the icon in the upper right corner of the expression entry "
@@ -4972,15 +4976,15 @@ msgstr ""
 "reflectir això. Si mantingueu el punter sobre la icona o feu clic en ella, "
 "el missatge es mostrarà."
 
-#: src/mainwindow.cc:611
+#: src/mainwindow.cc:612
 msgid "Path of executable not found."
 msgstr "No s'ha trobat el camí de l'executable."
 
-#: src/mainwindow.cc:621
+#: src/mainwindow.cc:622
 msgid "curl not found."
 msgstr "No s'ha trobat curl."
 
-#: src/mainwindow.cc:686
+#: src/mainwindow.cc:687
 #, c-format
 msgid ""
 "Failed to run update script.\n"
@@ -4989,20 +4993,20 @@ msgstr ""
 "S'ha fallat en executar l'script d'actualització.\n"
 "%s"
 
-#: src/mainwindow.cc:710
+#: src/mainwindow.cc:711
 msgid "Failed to check for updates."
 msgstr "S'ha fallat en cercar actualitzacions."
 
-#: src/mainwindow.cc:710
+#: src/mainwindow.cc:711
 msgid "No updates found."
 msgstr "No s'ha trobat cap actualització."
 
-#: src/mainwindow.cc:724
+#: src/mainwindow.cc:725
 #, fuzzy
 msgid "_Download"
 msgstr "Avall"
 
-#: src/mainwindow.cc:736
+#: src/mainwindow.cc:737
 #, c-format
 msgid ""
 "A new version of %s is available at %s.\n"
@@ -5013,7 +5017,7 @@ msgstr ""
 "\n"
 "Voleu actualitzar a la versió %s?"
 
-#: src/mainwindow.cc:738
+#: src/mainwindow.cc:739
 #, c-format
 msgid ""
 "A new version of %s is available.\n"
@@ -5024,11 +5028,11 @@ msgstr ""
 "\n"
 "Podeu aconseguir la versió %s a %s."
 
-#: src/mainwindow.cc:795
+#: src/mainwindow.cc:796
 msgid "Temperature Calculation Mode"
 msgstr "Mode de càlcul de temperatura"
 
-#: src/mainwindow.cc:805
+#: src/mainwindow.cc:806
 msgid ""
 "The expression is ambiguous.\n"
 "Please select temperature calculation mode\n"
@@ -5038,39 +5042,39 @@ msgstr ""
 "Si us plau, seleccioneu el mode de càlcul de temperatura\n"
 "(es pot canviar el mode després en les preferències)."
 
-#: src/mainwindow.cc:858
+#: src/mainwindow.cc:859
 msgid "Unknown variables (e.g. x, y, z) are by default assumed real."
 msgstr ""
 
-#: src/mainwindow.cc:866
+#: src/mainwindow.cc:867
 #, fuzzy
 msgid "Sinc Function"
 msgstr "Edició de funció"
 
-#: src/mainwindow.cc:876
+#: src/mainwindow.cc:877
 msgid "Please select desired variant of the sinc function."
 msgstr ""
 
-#: src/mainwindow.cc:879
+#: src/mainwindow.cc:880
 #, fuzzy
 msgid "Unnormalized"
 msgstr "Sense categoria"
 
-#: src/mainwindow.cc:886
+#: src/mainwindow.cc:887
 #, fuzzy
 msgid "Normalized"
 msgstr "Normal"
 
-#: src/mainwindow.cc:921
+#: src/mainwindow.cc:922
 #, fuzzy
 msgid "Interpretation of comma"
 msgstr "Interpretació de punts"
 
-#: src/mainwindow.cc:921
+#: src/mainwindow.cc:922
 msgid "Interpretation of dots"
 msgstr "Interpretació de punts"
 
-#: src/mainwindow.cc:931
+#: src/mainwindow.cc:932
 #, fuzzy
 msgid ""
 "Please select interpretation of comma (\",\")\n"
@@ -5079,7 +5083,7 @@ msgstr ""
 "Si us plau, seleccioneu la interpretació de punts (\".\")\n"
 "(es pot canviar això després en les preferències)."
 
-#: src/mainwindow.cc:931
+#: src/mainwindow.cc:932
 msgid ""
 "Please select interpretation of dots (\".\")\n"
 "(this can later be changed in preferences)."
@@ -5087,30 +5091,30 @@ msgstr ""
 "Si us plau, seleccioneu la interpretació de punts (\".\")\n"
 "(es pot canviar això després en les preferències)."
 
-#: src/mainwindow.cc:934
+#: src/mainwindow.cc:935
 msgid "Both dot and comma as decimal separators"
 msgstr "Ambdós punt i coma com a separadors decimals"
 
-#: src/mainwindow.cc:941
+#: src/mainwindow.cc:942
 #, fuzzy
 msgid "Comma as thousands separator"
 msgstr "Punt com a separador de millars"
 
-#: src/mainwindow.cc:941
+#: src/mainwindow.cc:942
 msgid "Dot as thousands separator"
 msgstr "Punt com a separador de millars"
 
-#: src/mainwindow.cc:948
+#: src/mainwindow.cc:949
 msgid ""
 "Comma as separator for function arguments\n"
 "and matrix/vector elements"
 msgstr ""
 
-#: src/mainwindow.cc:948
+#: src/mainwindow.cc:949
 msgid "Only dot as decimal separator"
 msgstr "Només punt com a separador decimal"
 
-#: src/mainwindow.cc:1012
+#: src/mainwindow.cc:1013
 msgid ""
 "The expression is ambiguous.\n"
 "Please select interpretation of expressions with implicit multiplication\n"
@@ -5121,67 +5125,67 @@ msgstr ""
 "implícita\n"
 "(es pot canviar aixó després en les preferències)."
 
-#: src/mainwindow.cc:1015
+#: src/mainwindow.cc:1016
 msgid "Implicit multiplication first"
 msgstr "Primer la multiplicació implícita"
 
-#: src/mainwindow.cc:1023
+#: src/mainwindow.cc:1024
 msgid "Conventional"
 msgstr "Convencional"
 
-#: src/mainwindow.cc:1058
+#: src/mainwindow.cc:1059
 #, fuzzy
 msgid "Percentage Interpretation"
 msgstr "Eina de càlcul de percentatge"
 
-#: src/mainwindow.cc:1068
+#: src/mainwindow.cc:1069
 #, fuzzy
 msgid "Please select interpretation of percentage addition."
 msgstr ""
 "Si us plau, seleccioneu la interpretació de punts (\".\")\n"
 "(es pot canviar això després en les preferències)."
 
-#: src/mainwindow.cc:1071
+#: src/mainwindow.cc:1072
 msgid "Add percentage of original value"
 msgstr ""
 
-#: src/mainwindow.cc:1079
+#: src/mainwindow.cc:1080
 msgid "Add percentage multiplied by 1/100"
 msgstr ""
 
-#: src/mainwindow.cc:2264
+#: src/mainwindow.cc:2266
 msgid "My Variables"
 msgstr "Les meves variables"
 
-#: src/mainwindow.cc:2870
+#: src/mainwindow.cc:2872
 msgid "Processing…"
 msgstr "S'està processant…"
 
-#: src/mainwindow.cc:3141
+#: src/mainwindow.cc:3143
 msgid "Factorizing…"
 msgstr "S'està factoritzant…"
 
-#: src/mainwindow.cc:3145
+#: src/mainwindow.cc:3147
 msgid "Expanding partial fractions…"
 msgstr "S'estan expandint les fraccions parcials…"
 
-#: src/mainwindow.cc:3149
+#: src/mainwindow.cc:3151
 msgid "Expanding…"
 msgstr "S'està expandint…"
 
-#: src/mainwindow.cc:3154 src/mainwindow.cc:5436
+#: src/mainwindow.cc:3156 src/mainwindow.cc:5439
 msgid "Calculating…"
 msgstr "S'està calculant…"
 
-#: src/mainwindow.cc:3158
+#: src/mainwindow.cc:3160
 msgid "Converting…"
 msgstr "S'està convertint…"
 
-#: src/mainwindow.cc:5036
+#: src/mainwindow.cc:5038
 msgid "Time zone parsing failed."
 msgstr "L'anàlisi de la zona horària ha fallat."
 
-#: src/mainwindow.cc:5669 src/mainwindow.cc:7279 src/openhelp.cc:361
+#: src/mainwindow.cc:5672 src/mainwindow.cc:7282 src/openhelp.cc:361
 #, c-format
 msgid ""
 "Failed to open %s.\n"
@@ -5190,26 +5194,26 @@ msgstr ""
 "S'ha fallat en obrir %s.\n"
 "%s"
 
-#: src/mainwindow.cc:5823
+#: src/mainwindow.cc:5826
 msgid "Couldn't write definitions"
 msgstr "No s'ha pogut escriure les definicions"
 
-#: src/mainwindow.cc:5825 src/mainwindow.cc:5827 src/mainwindow.cc:6610
-#: src/mainwindow.cc:6612 src/mainwindow.cc:6655 src/mainwindow.cc:6657
+#: src/mainwindow.cc:5828 src/mainwindow.cc:5830 src/mainwindow.cc:6613
+#: src/mainwindow.cc:6615 src/mainwindow.cc:6658 src/mainwindow.cc:6660
 msgid "Ignore"
 msgstr ""
 
-#: src/mainwindow.cc:5825 src/mainwindow.cc:6610 src/mainwindow.cc:6655
+#: src/mainwindow.cc:5828 src/mainwindow.cc:6613 src/mainwindow.cc:6658
 #, fuzzy
 msgid "Cancel"
 msgstr "_Cancel·la"
 
-#: src/mainwindow.cc:5825 src/mainwindow.cc:5827 src/mainwindow.cc:6610
-#: src/mainwindow.cc:6612 src/mainwindow.cc:6655 src/mainwindow.cc:6657
+#: src/mainwindow.cc:5828 src/mainwindow.cc:5830 src/mainwindow.cc:6613
+#: src/mainwindow.cc:6615 src/mainwindow.cc:6658 src/mainwindow.cc:6660
 msgid "Retry"
 msgstr ""
 
-#: src/mainwindow.cc:6608
+#: src/mainwindow.cc:6611
 #, fuzzy, c-format
 msgid ""
 "Couldn't write history to\n"
@@ -5218,7 +5222,7 @@ msgstr ""
 "No s'ha pogut escriure les preferèncias a\n"
 "%s"
 
-#: src/mainwindow.cc:6653
+#: src/mainwindow.cc:6656
 #, c-format
 msgid ""
 "Couldn't write preferences to\n"
@@ -5227,95 +5231,95 @@ msgstr ""
 "No s'ha pogut escriure les preferèncias a\n"
 "%s"
 
-#: src/mainwindow.cc:6955 src/mainwindow.cc:6957
+#: src/mainwindow.cc:6958 src/mainwindow.cc:6960
 msgid "Select definitions file"
 msgstr "Selecció del fitxer de definicions"
 
-#: src/mainwindow.cc:6955 src/mainwindow.cc:6957
+#: src/mainwindow.cc:6958 src/mainwindow.cc:6960
 msgid "_Import"
 msgstr "_Importa"
 
-#: src/mainwindow.cc:6961
+#: src/mainwindow.cc:6964
 #, fuzzy
 msgid "XML Files"
 msgstr "Tots els fitxers"
 
-#: src/mainwindow.cc:6981
+#: src/mainwindow.cc:6984
 #, c-format
 msgid "Could not copy %s to %s."
 msgstr "No s'ha pogut copiar %s a %s."
 
-#: src/mainwindow.cc:6989
+#: src/mainwindow.cc:6992
 #, c-format
 msgid "Could not read %s."
 msgstr "No s'ha pogut llegir %s."
 
-#: src/mainwindow.cc:6997
+#: src/mainwindow.cc:7000
 #, c-format
 msgid "Could not copy file to %s."
 msgstr "No s'ha pogut copiar el fitxer a %s."
 
 #. replace with list of translators
-#: src/mainwindow.cc:7253
+#: src/mainwindow.cc:7256
 msgid "translator-credits"
 msgstr "Alex Henrie <alexhenrie24@gmail.com>"
 
-#: src/mainwindow.cc:7787 src/menubar.cc:1687 src/util.cc:1313 src/util.cc:1314
+#: src/mainwindow.cc:7790 src/menubar.cc:1687 src/util.cc:1314 src/util.cc:1315
 #: src/variablesdialog.cc:143 src/variablesdialog.cc:144
 #: src/variablesdialog.cc:215
 msgid "User variables"
 msgstr "Variables d'usuari"
 
-#: src/mainwindow.cc:7811 src/menubar.cc:1427 src/menubar.cc:1522
+#: src/mainwindow.cc:7814 src/menubar.cc:1427 src/menubar.cc:1522
 #: src/unitsdialog.cc:158 src/unitsdialog.cc:159 src/unitsdialog.cc:237
-#: src/util.cc:1315 src/util.cc:1316
+#: src/util.cc:1316 src/util.cc:1317
 msgid "User units"
 msgstr "Unitats d'usuari"
 
-#: src/mainwindow.cc:7920
+#: src/mainwindow.cc:7923
 msgid "No unknowns in result."
 msgstr "No hi ha cap desconeguda en el resultat."
 
-#: src/mainwindow.cc:7926
+#: src/mainwindow.cc:7929
 msgid "Set Unknowns"
 msgstr "Estableix les desconegudes"
 
-#: src/mainwindow.cc:7926
+#: src/mainwindow.cc:7929
 msgid "_Apply"
 msgstr "_Aplica"
 
-#: src/mainwindow.cc:8845
+#: src/mainwindow.cc:8848
 msgid "ans"
 msgstr "res"
 
-#: src/mainwindow.cc:8846
+#: src/mainwindow.cc:8849
 msgid "Last Answer"
 msgstr "Última resposta"
 
-#: src/mainwindow.cc:8847
+#: src/mainwindow.cc:8850
 msgid ""
 "Contains the result of the most recent calculation. Multiple results of an "
 "equation is represented as a vector. Access separate solutions using ans(n) "
 "(e.g. ans(1) for the first solution)."
 msgstr ""
 
-#: src/mainwindow.cc:8850
+#: src/mainwindow.cc:8853
 msgid "Answer 2"
 msgstr "Resposta 2"
 
-#: src/mainwindow.cc:8851
+#: src/mainwindow.cc:8854
 msgid "Answer 3"
 msgstr "Resposta 3"
 
-#: src/mainwindow.cc:8852
+#: src/mainwindow.cc:8855
 msgid "Answer 4"
 msgstr "Resposta 4"
 
-#: src/mainwindow.cc:8853
+#: src/mainwindow.cc:8856
 msgid "Answer 5"
 msgstr "Resposta 5"
 
-#: src/mainwindow.cc:8863
+#: src/mainwindow.cc:8866
 msgid "Memory"
 msgstr "Memòria"
 
@@ -5544,22 +5548,22 @@ msgstr ""
 "%s (%s) necessita instal·lar-se separadament, i trobar-se en el camí de "
 "cerca d'executables, per a que funcioni el dibuix."
 
-#: src/preferencesdialog.cc:120 src/preferencesdialog.cc:133
+#: src/preferencesdialog.cc:121 src/preferencesdialog.cc:134
 msgid "never"
 msgstr "mai"
 
-#: src/preferencesdialog.cc:121 src/preferencesdialog.cc:135
+#: src/preferencesdialog.cc:122 src/preferencesdialog.cc:136
 msgid "ask"
 msgstr "pregunta"
 
-#: src/preferencesdialog.cc:129
+#: src/preferencesdialog.cc:130
 #, c-format
 msgid "%i day"
 msgid_plural "%i days"
 msgstr[0] "%i dia"
 msgstr[1] "%i dies"
 
-#: src/preferencesdialog.cc:296
+#: src/preferencesdialog.cc:299
 msgid "Please restart the program for the language change to take effect."
 msgstr ""
 
@@ -5596,7 +5600,7 @@ msgstr "Selecció del fitxer al qual desar la imatge PNG"
 msgid "Copied"
 msgstr "Copiat"
 
-#: src/searchprovider.cc:543
+#: src/searchprovider.cc:544
 msgid "Copy result to clipboard"
 msgstr "Copia el resultat al porta-retalls"
 
@@ -5654,321 +5658,321 @@ msgstr "Edita la variable desconeguda (global)"
 msgid "New Unknown Variable"
 msgstr "Variable desconeguda nova"
 
-#: src/util.cc:910
+#: src/util.cc:911
 msgid "Insert function"
 msgstr "Insereix una funció"
 
-#: src/util.cc:911
+#: src/util.cc:912
 msgid "Insert function (dialog)"
 msgstr "Insereix una funció (diàleg)"
 
-#: src/util.cc:912
+#: src/util.cc:913
 msgid "Insert variable"
 msgstr "Insereix una variable"
 
-#: src/util.cc:913
+#: src/util.cc:914
 msgid "Insert unit"
 msgstr "Insereix una unitat"
 
-#: src/util.cc:914
+#: src/util.cc:915
 msgid "Insert text"
 msgstr "Insereix text"
 
-#: src/util.cc:915
+#: src/util.cc:916
 msgid "Insert date"
 msgstr "Insereix una data"
 
-#: src/util.cc:916
+#: src/util.cc:917
 msgid "Insert vector"
 msgstr "Insereix un vector"
 
-#: src/util.cc:917
+#: src/util.cc:918
 msgid "Insert matrix"
 msgstr "Insereix una matriu"
 
-#: src/util.cc:918
+#: src/util.cc:919
 msgid "Insert parentheses"
 msgstr "Insereix parèntesis"
 
-#: src/util.cc:919
+#: src/util.cc:920
 msgid "Insert smart parentheses"
 msgstr "Insereix parèntesis intel·ligents"
 
-#: src/util.cc:920
+#: src/util.cc:921
 msgid "Convert to unit"
 msgstr "Converteix a altra unitat"
 
-#: src/util.cc:921
+#: src/util.cc:922
 msgid "Convert to unit (entry)"
 msgstr "Converteix a altra unitat (entrada)"
 
-#: src/util.cc:922
+#: src/util.cc:923
 msgid "Convert to optimal unit"
 msgstr "Converteix a la unitat òptima"
 
-#: src/util.cc:923
+#: src/util.cc:924
 msgid "Convert to base units"
 msgstr "Converteix a les unitats bases"
 
-#: src/util.cc:924
+#: src/util.cc:925
 msgid "Convert to optimal prefix"
 msgstr "Converteix al prefix òptim"
 
-#: src/util.cc:925
+#: src/util.cc:926
 msgid "Convert to number base"
 msgstr "Converteix a la base numèrica"
 
-#: src/util.cc:926
+#: src/util.cc:927
 msgid "Factorize result"
 msgstr "Factoritza el resultat"
 
-#: src/util.cc:927
+#: src/util.cc:928
 msgid "Expand result"
 msgstr "Expandeix el resultat"
 
-#: src/util.cc:928
+#: src/util.cc:929
 msgid "Expand partial fractions"
 msgstr "Expandeix les fraccions parcials"
 
-#: src/util.cc:930
+#: src/util.cc:931
 msgid "RPN: down"
 msgstr "NPI: avall"
 
-#: src/util.cc:931
+#: src/util.cc:932
 msgid "RPN: up"
 msgstr "NPI: amunt"
 
-#: src/util.cc:932
+#: src/util.cc:933
 msgid "RPN: swap"
 msgstr "NPI: intercanvia"
 
-#: src/util.cc:933
+#: src/util.cc:934
 msgid "RPN: copy"
 msgstr "NPI: copia"
 
-#: src/util.cc:934
+#: src/util.cc:935
 msgid "RPN: lastx"
 msgstr "RPN: última x"
 
-#: src/util.cc:935
+#: src/util.cc:936
 msgid "RPN: delete register"
 msgstr "NPI: suprimeix el registre"
 
-#: src/util.cc:936
+#: src/util.cc:937
 msgid "RPN: clear stack"
 msgstr "NPI: neteja la pila"
 
-#: src/util.cc:937
+#: src/util.cc:938
 msgid "Load meta mode"
 msgstr "Carrega el mode meta"
 
-#: src/util.cc:938
+#: src/util.cc:939
 msgid "Set expression base"
 msgstr "Estableix la base d'expressió"
 
-#: src/util.cc:939
+#: src/util.cc:940
 msgid "Set result base"
 msgstr "Estableix la base del resultat"
 
-#: src/util.cc:940
+#: src/util.cc:941
 msgid "Toggle exact mode"
 msgstr "Commuta el mode exacte"
 
-#: src/util.cc:941
+#: src/util.cc:942
 msgid "Set angle unit to degrees"
 msgstr "Estableix la unitat d'angle com a graus"
 
-#: src/util.cc:942
+#: src/util.cc:943
 msgid "Set angle unit to radians"
 msgstr "Estableix la unitat d'angle com a radians"
 
-#: src/util.cc:943
+#: src/util.cc:944
 msgid "Set angle unit to gradians"
 msgstr "Estableix la unitat d'angle com a gradians"
 
-#: src/util.cc:944
+#: src/util.cc:945
 msgid "Toggle simple fractions"
 msgstr "Commuta les fraccions senzilles"
 
-#: src/util.cc:945
+#: src/util.cc:946
 msgid "Toggle mixed fractions"
 msgstr "Commuta les fraccions mixtes"
 
-#: src/util.cc:946
+#: src/util.cc:947
 msgid "Toggle scientific notation"
 msgstr "Commuta la notació científica"
 
-#: src/util.cc:947
+#: src/util.cc:948
 msgid "Toggle simple notation"
 msgstr "Commuta la notació senzilla"
 
-#: src/util.cc:948
+#: src/util.cc:949
 #, fuzzy
 msgid "Toggle precision"
 msgstr "Llegeix la precisió"
 
-#: src/util.cc:949
+#: src/util.cc:950
 #, fuzzy
 msgid "Toggle max decimals"
 msgstr "Màx de decimals"
 
-#: src/util.cc:950
+#: src/util.cc:951
 #, fuzzy
 msgid "Toggle min decimals"
 msgstr "Mín de decimals"
 
-#: src/util.cc:951
+#: src/util.cc:952
 #, fuzzy
 msgid "Toggle max/min decimals"
 msgstr "Commuta el mode de cadena"
 
-#: src/util.cc:952
+#: src/util.cc:953
 msgid "Toggle RPN mode"
 msgstr "Commuta el mode NPI"
 
-#: src/util.cc:953
+#: src/util.cc:954
 msgid "Toggle calculate as you type"
 msgstr "Commuta el càlcul mentre teclegeu"
 
-#: src/util.cc:954
+#: src/util.cc:955
 msgid "Toggle programming keypad"
 msgstr "Commuta el teclat programari"
 
-#: src/util.cc:955
+#: src/util.cc:956
 msgid "Show keypad"
 msgstr "Mostra el teclat numèric"
 
-#: src/util.cc:956
+#: src/util.cc:957
 msgid "Show history"
 msgstr "Mostra l'historial"
 
-#: src/util.cc:957
+#: src/util.cc:958
 msgid "Search history"
 msgstr "Cerca en l'historial"
 
-#: src/util.cc:958
+#: src/util.cc:959
 msgid "Clear history"
 msgstr "Neteja l'historial"
 
-#: src/util.cc:959
+#: src/util.cc:960
 msgid "Show conversion"
 msgstr "Mostra la conversió"
 
-#: src/util.cc:960
+#: src/util.cc:961
 msgid "Show RPN stack"
 msgstr "Mostra la pila NPI"
 
-#: src/util.cc:962
+#: src/util.cc:963
 msgid "Manage variables"
 msgstr "Gestiona les variables"
 
-#: src/util.cc:963
+#: src/util.cc:964
 msgid "Manage functions"
 msgstr "Gestiona les funcions"
 
-#: src/util.cc:965
+#: src/util.cc:966
 msgid "Manage data sets"
 msgstr "Gestiona els conjunts de dades"
 
-#: src/util.cc:972
+#: src/util.cc:973
 msgid "New variable"
 msgstr "Variable nova"
 
-#: src/util.cc:973
+#: src/util.cc:974
 msgid "New function"
 msgstr "Funció nova"
 
-#: src/util.cc:974
+#: src/util.cc:975
 msgid "Open plot functions/data"
 msgstr "Obre el dibuix de funcions/dades"
 
-#: src/util.cc:975
+#: src/util.cc:976
 msgid "Open convert number bases"
 msgstr "Obre la conversió de bases numèriques"
 
-#: src/util.cc:976
+#: src/util.cc:977
 msgid "Open floating point conversion"
 msgstr "Obre la conversió de punt flotant"
 
-#: src/util.cc:977
+#: src/util.cc:978
 msgid "Open calendar conversion"
 msgstr "Obre la conversió de calendari"
 
-#: src/util.cc:978
+#: src/util.cc:979
 msgid "Open percentage calculation tool"
 msgstr "Obre l'eina de càlcul de percentatge"
 
-#: src/util.cc:979
+#: src/util.cc:980
 msgid "Open periodic table"
 msgstr "Obre la taula periòdica"
 
-#: src/util.cc:981
+#: src/util.cc:982
 msgid "Copy result"
 msgstr "Copia el resultat"
 
-#: src/util.cc:982
+#: src/util.cc:983
 msgid "Insert result"
 msgstr "Insereix el resultat"
 
-#: src/util.cc:983
+#: src/util.cc:984
 msgid "Save result image"
 msgstr "Desa una imatge del resultat"
 
-#: src/util.cc:984
+#: src/util.cc:985
 msgid "Help"
 msgstr "Ajuda"
 
-#: src/util.cc:985
+#: src/util.cc:986
 msgid "Quit"
 msgstr "Surt"
 
-#: src/util.cc:986
+#: src/util.cc:987
 msgid "Toggle chain mode"
 msgstr "Commuta el mode de cadena"
 
-#: src/util.cc:987
+#: src/util.cc:988
 msgid "Toggle keep above"
 msgstr "Commuta el manteniment amunt"
 
-#: src/util.cc:988
+#: src/util.cc:989
 msgid "Show/hide completion"
 msgstr "Mostra/amaga la compleció"
 
-#: src/util.cc:989
+#: src/util.cc:990
 msgid "Perform completion (activate first item)"
 msgstr "Realitza la compleció (activa el primer element)"
 
-#: src/util.cc:1057
+#: src/util.cc:1058
 #, fuzzy
 msgid "Formatted result"
 msgstr "Desa el resultat"
 
-#: src/util.cc:1058
+#: src/util.cc:1059
 #, fuzzy
 msgid "Unformatted ASCII result"
 msgstr "Copiar ASCII sense format"
 
-#: src/util.cc:1059
+#: src/util.cc:1060
 #, fuzzy
 msgid "Unformatted ASCII result without units"
 msgstr "Copiar ASCII sense format"
 
-#: src/util.cc:1060
+#: src/util.cc:1061
 #, fuzzy
 msgid "Formatted expression"
 msgstr "L'expressió està buida."
 
-#: src/util.cc:1061
+#: src/util.cc:1062
 #, fuzzy
 msgid "Unformatted ASCII expression"
 msgstr "Copiar ASCII sense format"
 
-#: src/util.cc:1062
+#: src/util.cc:1063
 #, fuzzy
 msgid "Formatted expression + result"
 msgstr "El camp d'expressió està buit."
 
-#: src/util.cc:1063
+#: src/util.cc:1064
 #, fuzzy
 msgid "Unformatted ASCII expression + result"
 msgstr "Copiar ASCII sense format"
