@@ -9,6 +9,7 @@ noinst_DATA = argumentrules.ui buttonsedit.ui calendarconversion.ui csvexport.ui
 	nbases.ui shortcuts.ui setbase.ui percentage.ui periodictable.ui plot.ui precision.ui preferences.ui \
 	unitedit.ui units.ui unknownedit.ui variableedit.ui variables.ui \
 	flags.gresource.xml ui.gresource.xml $(top_srcdir)/data/flags/*.png \
+	theme/gtk.css theme/gtk-dark.css theme/common.css \
 	qalculate-gtk.noinst.appdata.xml \
 	org.gnome.ShellSearchProvider2.xml io.github.Qalculate.search-provider.ini
 

@@ -8960,6 +8960,16 @@ void create_main_window() {
 	matrix_mstruct = new MathStructure();
 	mbak_convert.setUndefined();
 
+#ifdef _WIN32
+	// Windows 11 look (embedded theme, data/theme/), unless another theme has been chosen
+	if(gtk_theme < 0 && !g_getenv("GTK_THEME")) {
+		gchar *theme_name = NULL;
+		g_object_get(gtk_settings_get_default(), "gtk-theme-name", &theme_name, NULL);
+		if(!theme_name || g_strcmp0(theme_name, "Adwaita") == 0) g_object_set(gtk_settings_get_default(), "gtk-theme-name", "Windows11", NULL);
+		g_free(theme_name);
+	}
+#endif
+
 	main_builder = getBuilder("main.ui");
 	g_assert(main_builder != NULL);
 
@@ -9004,6 +9014,8 @@ void create_main_window() {
 	} else {
 		app_provider_theme = gtk_css_provider_new();
 		gtk_style_context_add_provider_for_screen(gdk_screen_get_default(), GTK_STYLE_PROVIDER(app_provider_theme), GTK_STYLE_PROVIDER_PRIORITY_APPLICATION);
+		// on Windows: title bar matching the chosen theme
+		color_scheme_follow_system(false);
 		switch(gtk_theme) {
 			case 0: {gtk_css_provider_load_from_resource(app_provider_theme, "/org/gtk/libgtk/theme/Adwaita/gtk-contained.css"); break;}
 			case 1: {gtk_css_provider_load_from_resource(app_provider_theme, "/org/gtk/libgtk/theme/Adwaita/gtk-contained-dark.css"); break;}

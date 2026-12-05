@@ -1,0 +1,459 @@
+/*
+ * Windows11 theme rules shared by gtk.css (light) and gtk-dark.css (dark).
+ * Loaded after Adwaita: selectors repeat Adwaita's (including :backdrop, since
+ * Windows 11 does not dim inactive windows) so that they win at equal specificity.
+ * Sizes and paddings are left to Adwaita to keep Qalculate's layout.
+ */
+
+/* Base */
+
+window, tooltip {
+	font-family: "Segoe UI Variable Text", "Segoe UI", sans-serif;
+	font-size: 10.5pt;
+}
+
+.background, .background:backdrop {
+	color: @w11_text;
+	background-color: @w11_bg;
+}
+
+.view, iconview, .view text, iconview text, textview text,
+.view:backdrop, iconview:backdrop, .view text:backdrop, iconview text:backdrop, textview text:backdrop {
+	color: @w11_text;
+	background-color: @theme_base_color;
+}
+
+textview border, textview border:backdrop {
+	background-color: @theme_base_color;
+}
+
+.view:disabled, iconview:disabled, .view text:disabled, iconview text:disabled, textview text:disabled,
+.view:backdrop:disabled, iconview:backdrop:disabled, .view text:backdrop:disabled, iconview text:backdrop:disabled, textview text:backdrop:disabled {
+	color: @w11_text_disabled;
+	background-color: @theme_base_color;
+}
+
+label:disabled, label:disabled:backdrop {
+	color: @w11_text_disabled;
+}
+
+.dim-label, label.dim-label, .dim-label:backdrop {
+	color: @w11_text_secondary;
+	opacity: 1;
+}
+
+separator, separator:backdrop {
+	background: @w11_divider;
+}
+
+frame > border, .frame, frame > border:backdrop, .frame:backdrop {
+	border-color: @w11_divider;
+}
+
+/* Selection: text uses the accent color; list rows a tint of it */
+
+label selection, entry selection, spinbutton:not(.vertical) selection,
+.view text selection, textview text selection,
+.view text selection:focus, textview text selection:focus,
+label:selected, .view:selected, .view:selected:focus, iconview:selected, iconview:selected:focus,
+.view text:selected, textview text:selected, .view text:selected:focus, textview text:selected:focus,
+row:selected {
+	color: @w11_accent_fg;
+	background-color: @w11_accent;
+}
+
+treeview.view:selected, treeview.view:selected:focus, treeview.view:selected:backdrop {
+	color: @w11_text;
+	background-color: alpha(@w11_accent, 0.3);
+	border-left-color: transparent;
+	border-top-color: transparent;
+}
+
+treeview.view, treeview.view:backdrop {
+	border-left-color: @w11_divider;
+	border-top-color: @w11_divider;
+}
+
+treeview.view header button, treeview.view header button:hover, treeview.view header button:active,
+treeview.view header button:backdrop {
+	color: @w11_text_secondary;
+	background-color: @theme_base_color;
+	background-image: none;
+	border-color: @w11_divider;
+	font-weight: normal;
+}
+
+/* Buttons */
+
+button, button:backdrop,
+notebook > header > tabs > arrow, notebook > header > tabs > arrow:backdrop {
+	color: @w11_text;
+	border-color: @w11_stroke;
+	border-bottom-color: @w11_stroke_bottom;
+	border-radius: 4px;
+	background-color: @w11_control;
+	background-image: none;
+	box-shadow: none;
+	text-shadow: none;
+	-gtk-icon-shadow: none;
+	outline-color: alpha(@w11_focus, 0.7);
+	transition: background-color 83ms linear;
+}
+
+button:hover, button:hover:backdrop {
+	color: @w11_text;
+	border-color: @w11_stroke;
+	border-bottom-color: @w11_stroke_bottom;
+	background-color: @w11_control_hover;
+	background-image: none;
+	box-shadow: none;
+	text-shadow: none;
+	-gtk-icon-shadow: none;
+	-gtk-icon-effect: none;
+}
+
+button:active, button:backdrop:active {
+	color: @w11_text_secondary;
+	border-color: @w11_stroke;
+	background-color: @w11_control_pressed;
+	background-image: none;
+	box-shadow: none;
+}
+
+/* Checked toggle buttons (Exact, a/b, ...) use the accent color, like WinUI ToggleButton */
+button:checked, button:backdrop:checked {
+	color: @w11_accent_fg;
+	border-color: @w11_accent;
+	border-bottom-color: shade(@w11_accent, 0.85);
+	background-color: @w11_accent;
+	background-image: none;
+	box-shadow: none;
+}
+
+button:checked:hover, button:checked:hover:backdrop {
+	color: @w11_accent_fg;
+	border-color: @w11_accent;
+	background-color: alpha(@w11_accent, 0.9);
+}
+
+button:checked:active, button:backdrop:checked:active {
+	color: alpha(@w11_accent_fg, 0.8);
+	background-color: alpha(@w11_accent, 0.8);
+}
+
+/* An open drop-down (menu button) looks pressed, not selected */
+button.popup:checked, button.popup:backdrop:checked, button.popup:checked:hover {
+	color: @w11_text_secondary;
+	border-color: @w11_stroke;
+	border-bottom-color: @w11_stroke_bottom;
+	background-color: @w11_control_pressed;
+}
+
+button:disabled, button:backdrop:disabled,
+button:disabled:active, button:disabled:checked,
+button:backdrop:disabled:active, button:backdrop:disabled:checked,
+notebook > header > tabs > arrow:disabled {
+	color: @w11_text_disabled;
+	border-color: @w11_stroke;
+	background-color: @w11_control_disabled;
+	background-image: none;
+	box-shadow: none;
+}
+
+button.flat, button.flat:backdrop, button.flat:disabled, button.flat:backdrop:disabled,
+button.sidebar-button, button.sidebar-button:backdrop {
+	border-color: transparent;
+	background-color: transparent;
+	background-image: none;
+	box-shadow: none;
+}
+
+button.flat:hover, button.flat:hover:backdrop {
+	border-color: transparent;
+	background-color: @w11_subtle_hover;
+}
+
+button.flat:active, button.flat:checked, button.flat:backdrop:active, button.flat:backdrop:checked {
+	color: @w11_text_secondary;
+	border-color: transparent;
+	background-color: @w11_subtle_pressed;
+}
+
+/* Accent button: "=" on the keypad, default dialog actions */
+button.suggested-action, button.suggested-action:backdrop {
+	color: @w11_accent_fg;
+	border-color: @w11_accent;
+	border-bottom-color: shade(@w11_accent, 0.85);
+	background-color: @w11_accent;
+	background-image: none;
+	box-shadow: none;
+	text-shadow: none;
+	-gtk-icon-shadow: none;
+}
+
+button.suggested-action:hover, button.suggested-action:hover:backdrop {
+	color: @w11_accent_fg;
+	border-color: alpha(@w11_accent, 0.9);
+	background-color: alpha(@w11_accent, 0.9);
+	background-image: none;
+	box-shadow: none;
+	text-shadow: none;
+}
+
+button.suggested-action:active, button.suggested-action:checked,
+button.suggested-action:backdrop:active, button.suggested-action:backdrop:checked {
+	color: alpha(@w11_accent_fg, 0.8);
+	border-color: alpha(@w11_accent, 0.8);
+	background-color: alpha(@w11_accent, 0.8);
+	background-image: none;
+	box-shadow: none;
+}
+
+button.suggested-action:disabled, button.suggested-action:backdrop:disabled {
+	color: @w11_text_disabled;
+	border-color: @w11_stroke;
+	background-color: @w11_control_disabled;
+	background-image: none;
+}
+
+/* Keypad digits are one step lighter than the operators, like Windows Calculator */
+button.digit, button.digit:backdrop {
+	background-color: @w11_digit;
+}
+
+button.digit:hover, button.digit:hover:backdrop {
+	background-color: @w11_digit_hover;
+}
+
+button.digit:active, button.digit:backdrop:active {
+	background-color: @w11_digit_pressed;
+}
+
+/* Text boxes */
+
+spinbutton:not(.vertical), entry, spinbutton:not(.vertical):backdrop, entry:backdrop {
+	color: @w11_text;
+	border-color: @w11_stroke;
+	border-bottom-color: @w11_field_bottom;
+	border-radius: 4px;
+	background-color: @w11_field;
+	background-image: none;
+	box-shadow: none;
+	text-shadow: none;
+}
+
+spinbutton:focus:not(.vertical), entry:focus, spinbutton:focus:not(.vertical):backdrop, entry:focus:backdrop {
+	border-color: @w11_stroke;
+	border-bottom-color: @w11_accent;
+	background-color: @w11_field_focus;
+	box-shadow: inset 0 -1px @w11_accent;
+}
+
+spinbutton:disabled:not(.vertical), entry:disabled, spinbutton:disabled:not(.vertical):backdrop, entry:disabled:backdrop {
+	color: @w11_text_disabled;
+	border-color: @w11_stroke;
+	background-color: @w11_control_disabled;
+	box-shadow: none;
+}
+
+/* Menu bar and menus */
+
+menubar, .menubar, menubar:backdrop, .menubar:backdrop {
+	background-color: @w11_bg;
+	box-shadow: none;
+	padding: 0 4px;
+}
+
+menubar > menuitem, .menubar > menuitem {
+	margin: 3px 1px;
+	padding: 4px 10px;
+	border-radius: 4px;
+	color: @w11_text;
+}
+
+menubar > menuitem:hover, .menubar > menuitem:hover {
+	color: @w11_text;
+	background-color: @w11_subtle_hover;
+	box-shadow: none;
+}
+
+menubar > menuitem:disabled, .menubar > menuitem:disabled {
+	color: @w11_text_disabled;
+}
+
+menu, .menu, .context-menu {
+	padding: 4px 0;
+	color: @w11_text;
+	background-color: @w11_menu_bg;
+	border: 1px solid @w11_menu_border;
+}
+
+menu menuitem, .menu menuitem, .context-menu menuitem {
+	min-height: 20px;
+	margin: 0 4px;
+	padding: 5px 10px;
+	border-radius: 4px;
+	color: @w11_text;
+}
+
+menu menuitem:hover, .menu menuitem:hover, .context-menu menuitem:hover {
+	color: @w11_text;
+	background-color: @w11_subtle_hover;
+}
+
+menu menuitem:disabled, .menu menuitem:disabled, .context-menu menuitem:disabled,
+menu menuitem:disabled:backdrop, .menu menuitem:disabled:backdrop, .context-menu menuitem:disabled:backdrop {
+	color: @w11_text_disabled;
+}
+
+menu menuitem:backdrop, .menu menuitem:backdrop, .context-menu menuitem:backdrop {
+	color: @w11_text;
+}
+
+menu menuitem:backdrop:hover, .menu menuitem:backdrop:hover, .context-menu menuitem:backdrop:hover {
+	color: @w11_text;
+	background-color: @w11_subtle_hover;
+}
+
+menu menuitem accelerator, .menu menuitem accelerator, .context-menu menuitem accelerator,
+menu menuitem arrow, .menu menuitem arrow, .context-menu menuitem arrow {
+	color: @w11_text_secondary;
+}
+
+menu separator, .menu separator, .context-menu separator {
+	margin: 4px 0;
+}
+
+/* Expanders (Keypad, History, Conversion) */
+
+expander title > arrow {
+	color: @w11_text_secondary;
+}
+
+expander title > arrow:hover, expander title:hover > arrow {
+	color: @w11_text;
+}
+
+/* Scrollbars: thin and transparent, like Windows 11 */
+
+scrollbar, scrollbar:backdrop {
+	background-color: transparent;
+}
+
+scrollbar.top, scrollbar.bottom, scrollbar.left, scrollbar.right {
+	border-color: transparent;
+}
+
+scrollbar slider, scrollbar slider:backdrop {
+	background-color: @w11_scroll_thumb;
+}
+
+scrollbar slider:hover {
+	background-color: @w11_text_secondary;
+}
+
+scrollbar slider:hover:active {
+	background-color: @w11_text;
+}
+
+scrollbar.overlay-indicator:not(.dragging):not(.hovering) slider {
+	background-color: @w11_scroll_thumb;
+	border-color: transparent;
+}
+
+/* Tooltips */
+
+tooltip, tooltip.background {
+	color: @w11_text;
+	background-color: @w11_menu_bg;
+	border: 1px solid @w11_menu_border;
+	border-radius: 4px;
+	box-shadow: none;
+	text-shadow: none;
+}
+
+tooltip * {
+	color: @w11_text;
+}
+
+/* Check boxes and radio buttons */
+
+check, radio, check:backdrop, radio:backdrop {
+	color: @w11_accent_fg;
+	border-color: @w11_check_border;
+	background-color: @w11_check_bg;
+	background-image: none;
+	box-shadow: none;
+}
+
+check { border-radius: 4px; }
+
+check:hover, radio:hover {
+	background-image: none;
+	background-color: @w11_control_hover;
+}
+
+check:checked, radio:checked, check:indeterminate, radio:indeterminate,
+check:checked:backdrop, radio:checked:backdrop, check:indeterminate:backdrop, radio:indeterminate:backdrop {
+	color: @w11_accent_fg;
+	border-color: @w11_accent;
+	background-color: @w11_accent;
+	background-image: none;
+	box-shadow: none;
+}
+
+check:checked:hover, radio:checked:hover, check:indeterminate:hover, radio:indeterminate:hover {
+	background-image: none;
+	background-color: alpha(@w11_accent, 0.9);
+}
+
+check:disabled, radio:disabled, check:checked:disabled, radio:checked:disabled,
+check:indeterminate:disabled, radio:indeterminate:disabled {
+	color: @w11_text_disabled;
+	border-color: @w11_stroke;
+	background-color: @w11_control_disabled;
+	background-image: none;
+}
+
+/* Sliders, switches, progress bars */
+
+scale trough highlight, scale trough highlight:backdrop, scale highlight, scale highlight:backdrop,
+progressbar > trough > progress, progressbar > trough > progress:backdrop {
+	border-color: @w11_accent;
+	background-color: @w11_accent;
+	background-image: none;
+}
+
+scale slider, scale slider:backdrop, scale slider:hover {
+	border-color: @w11_stroke;
+	background-color: @w11_control;
+	background-image: none;
+	box-shadow: inset 0 0 0 4px @w11_control, inset 0 0 0 9px @w11_accent;
+}
+
+switch:checked, switch:backdrop:checked {
+	border-color: @w11_accent;
+	background-color: @w11_accent;
+	color: @w11_accent_fg;
+}
+
+/* Notebook tabs (dialog pages): accent marker like WinUI navigation */
+
+notebook > header.top > tabs > tab:checked { box-shadow: inset 0 -3px @w11_accent; }
+notebook > header.bottom > tabs > tab:checked { box-shadow: inset 0 3px @w11_accent; }
+notebook > header.left > tabs > tab:checked { box-shadow: inset 3px 0 @w11_accent; }
+notebook > header.right > tabs > tab:checked { box-shadow: inset -3px 0 @w11_accent; }
+
+notebook > header, notebook > header:backdrop {
+	background-color: @w11_bg;
+	border-color: @w11_divider;
+}
+
+/* Popovers */
+
+popover.background, popover.background:backdrop {
+	color: @w11_text;
+	background-color: @w11_menu_bg;
+	border: 1px solid @w11_menu_border;
+	border-radius: 8px;
+}

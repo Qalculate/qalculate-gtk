@@ -26,7 +26,7 @@ if PLATFORM_WIN32
 qalculate_gtk_LDFLAGS = -mwindows
 endif
 
-ui.c : $(top_srcdir)/data/ui.gresource.xml $(top_srcdir)/data/*.ui
+ui.c : $(top_srcdir)/data/ui.gresource.xml $(top_srcdir)/data/*.ui $(top_srcdir)/data/theme/*.css
 	glib-compile-resources --generate-source --target=$@ --sourcedir=$(top_srcdir)/data $(top_srcdir)/data/ui.gresource.xml
 	
 flags.c : $(top_srcdir)/data/flags.gresource.xml $(top_srcdir)/data/flags/*.png
@@ -89,6 +89,10 @@ qalculate_gtk_LDADD = \
 
 if PLATFORM_MACOS
 qalculate_gtk_LDADD += $(GTK_MAC_LIBS)
+endif
+
+if PLATFORM_WIN32
+qalculate_gtk_LDADD += -ldwmapi
 endif
 
 if ENABLE_SEARCH_PROVIDER
