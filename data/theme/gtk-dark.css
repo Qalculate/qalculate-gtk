@@ -1,0 +1,55 @@
+/*
+ * Windows11: Windows 11 (Fluent) look for Qalculate! on Windows, dark variant.
+ * Adwaita dark restyled by common.css. Colors are WinUI 3 theme resources
+ * flattened to opaque values on the window background.
+ * w11_accent is replaced at runtime by the Windows accent color (colorscheme.cc).
+ */
+@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-contained-dark.css");
+@import url("resource:///org/gtk/libgtk/theme/Windows11/common.css");
+
+@define-color w11_bg #202020;
+@define-color w11_layer #272727;
+@define-color w11_field #2b2b2b;
+@define-color w11_field_focus #1f1f1f;
+@define-color w11_field_bottom #9a9a9a;
+@define-color w11_control #2d2d2d;
+@define-color w11_control_hover #323232;
+@define-color w11_control_pressed #272727;
+@define-color w11_control_disabled #2a2a2a;
+@define-color w11_digit #3b3b3b;
+@define-color w11_digit_hover #363636;
+@define-color w11_digit_pressed #303030;
+@define-color w11_stroke #363636;
+@define-color w11_stroke_bottom #2e2e2e;
+@define-color w11_divider #333333;
+@define-color w11_subtle_hover rgba(255, 255, 255, 0.059);
+@define-color w11_subtle_pressed rgba(255, 255, 255, 0.04);
+@define-color w11_text #ffffff;
+@define-color w11_text_secondary #cfcfcf;
+@define-color w11_text_disabled #757575;
+@define-color w11_menu_bg #2c2c2c;
+@define-color w11_menu_border #3a3a3a;
+@define-color w11_scroll_thumb #9a9a9a;
+@define-color w11_check_border #9a9a9a;
+@define-color w11_check_bg #262626;
+@define-color w11_focus #ffffff;
+@define-color w11_accent #60cdff;
+@define-color w11_accent_fg #000000;
+
+@define-color theme_fg_color @w11_text;
+@define-color theme_text_color @w11_text;
+@define-color theme_bg_color @w11_bg;
+@define-color theme_base_color @w11_layer;
+@define-color theme_selected_bg_color @w11_accent;
+@define-color theme_selected_fg_color @w11_accent_fg;
+@define-color insensitive_fg_color @w11_text_disabled;
+@define-color insensitive_bg_color @w11_control_disabled;
+@define-color insensitive_base_color @w11_layer;
+@define-color theme_unfocused_fg_color @w11_text;
+@define-color theme_unfocused_text_color @w11_text;
+@define-color theme_unfocused_bg_color @w11_bg;
+@define-color theme_unfocused_base_color @w11_layer;
+@define-color theme_unfocused_selected_bg_color @w11_accent;
+@define-color theme_unfocused_selected_fg_color @w11_accent_fg;
+@define-color borders @w11_stroke;
+@define-color unfocused_borders @w11_stroke;

@@ -30,6 +30,11 @@
 		<file preprocess="xml-stripblanks">variableedit.ui</file>
 		<file preprocess="xml-stripblanks">variables.ui</file>
 	</gresource>
+	<gresource prefix="/org/gtk/libgtk/theme/Windows11">
+		<file alias="gtk.css">theme/gtk.css</file>
+		<file alias="gtk-dark.css">theme/gtk-dark.css</file>
+		<file alias="common.css">theme/common.css</file>
+	</gresource>
 	<gresource prefix="/qalculate-gtk/icons">
 		<file alias="scalable/actions/rpn-swap-symbolic.svg">icons/scalable/rpn-swap-symbolic.svg</file>
 		<file alias="16x16/actions/rpn-swap-symbolic.symbolic.png">icons/16x16/rpn-swap-symbolic.png</file>

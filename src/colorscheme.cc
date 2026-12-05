@@ -11,7 +11,7 @@
 
 #include "colorscheme.h"
 
-#if defined(_WIN32) || defined(__APPLE__)
+#if defined(__APPLE__)
 
 // No XDG desktop portal: behaves like the default theme
 void color_scheme_follow_system(bool) {}
@@ -22,6 +22,128 @@ void color_scheme_follow_system(bool) {}
 #include "historyview.h"
 
 extern bool b_busy_result;
+
+static gboolean refresh_colors(gpointer) {
+	// reload_history() would invalidate the history entry of a result that is being added
+	if(b_busy_result) return TRUE;
+	update_colors(false);
+	reload_history();
+	return FALSE;
+}
+
+#ifdef _WIN32
+
+#include <gdk/gdkwin32.h>
+#include <windows.h>
+#include <dwmapi.h>
+
+#ifndef DWMWA_USE_IMMERSIVE_DARK_MODE
+#	define DWMWA_USE_IMMERSIVE_DARK_MODE 20
+#endif
+
+extern int gtk_theme;
+
+static bool following = false, dark_title_bars = false, change_pending = false;
+static gulong map_hook_id = 0;
+static GtkCssProvider *accent_provider = NULL;
+
+// Settings > Personalization > Colors > Choose your default app mode
+static bool windows_apps_use_dark() {
+	DWORD v = 1, size = sizeof(v);
+	if(RegGetValueA(HKEY_CURRENT_USER, "Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize", "AppsUseLightTheme", RRF_RT_REG_DWORD, NULL, &v, &size) != ERROR_SUCCESS) return false;
+	return v == 0;
+}
+
+// AccentPalette holds 8 RGBA shades of the accent color, lightest first. Windows 11 apps
+// use SystemAccentColorLight2 (index 1) on dark backgrounds and SystemAccentColorDark1 (index 4) on light ones.
+static void update_accent(bool dark) {
+	if(!accent_provider) {
+		accent_provider = gtk_css_provider_new();
+		gtk_style_context_add_provider_for_screen(gdk_screen_get_default(), GTK_STYLE_PROVIDER(accent_provider), GTK_STYLE_PROVIDER_PRIORITY_APPLICATION);
+	}
+	BYTE p[32];
+	DWORD size = sizeof(p);
+	if(RegGetValueA(HKEY_CURRENT_USER, "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Accent", "AccentPalette", RRF_RT_REG_BINARY, NULL, p, &size) != ERROR_SUCCESS || size < sizeof(p)) {
+		// keep the theme's default accent color
+		gtk_css_provider_load_from_data(accent_provider, "", -1, NULL);
+		return;
+	}
+	int i = (dark ? 1 : 4) * 4;
+	gchar *css = g_strdup_printf("@define-color w11_accent #%02x%02x%02x;", p[i], p[i + 1], p[i + 2]);
+	gtk_css_provider_load_from_data(accent_provider, css, -1, NULL);
+	g_free(css);
+}
+
+static void set_title_bar(GtkWidget *w) {
+	GdkWindow *win = gtk_widget_get_window(w);
+	if(!win) return;
+	HWND hwnd = (HWND) gdk_win32_window_get_handle(win);
+	BOOL dark = dark_title_bars;
+	DwmSetWindowAttribute(hwnd, DWMWA_USE_IMMERSIVE_DARK_MODE, &dark, sizeof(dark));
+	// repaint the non-client area of windows that are already shown
+	SetWindowPos(hwnd, NULL, 0, 0, 0, 0, SWP_NOMOVE | SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE | SWP_FRAMECHANGED);
+}
+
+static gboolean on_widget_map(GSignalInvocationHint*, guint, const GValue *params, gpointer) {
+	GObject *o = (GObject*) g_value_get_object(&params[0]);
+	if(GTK_IS_WINDOW(o) && gtk_widget_is_toplevel(GTK_WIDGET(o))) set_title_bar(GTK_WIDGET(o));
+	return TRUE;
+}
+
+static void update_title_bars(bool dark) {
+	dark_title_bars = dark;
+	if(!map_hook_id) map_hook_id = g_signal_add_emission_hook(g_signal_lookup("map", GTK_TYPE_WIDGET), 0, on_widget_map, NULL, NULL);
+	GList *list = gtk_window_list_toplevels();
+	for(GList *l = list; l != NULL; l = l->next) {
+		if(gtk_widget_get_mapped(GTK_WIDGET(l->data))) set_title_bar(GTK_WIDGET(l->data));
+	}
+	g_list_free(list);
+}
+
+static void apply_windows_colors() {
+	bool dark = windows_apps_use_dark();
+	g_object_set(gtk_settings_get_default(), "gtk-application-prefer-dark-theme", dark, NULL);
+	update_accent(dark);
+	update_title_bars(dark);
+}
+
+static gboolean on_windows_colors_changed(gpointer) {
+	change_pending = false;
+	if(!following) return FALSE;
+	apply_windows_colors();
+	// refresh now, or retry until the result has been added to the history
+	if(refresh_colors(NULL)) g_timeout_add_full(G_PRIORITY_DEFAULT_IDLE, 100, refresh_colors, NULL, NULL);
+	return FALSE;
+}
+
+// WM_SETTINGCHANGE "ImmersiveColorSet" is sent to every top-level window when the app mode or accent color changes
+static GdkFilterReturn on_message(GdkXEvent *xevent, GdkEvent*, gpointer) {
+	MSG *msg = (MSG*) xevent;
+	if(msg->message == WM_SETTINGCHANGE && msg->lParam && lstrcmpW((LPCWSTR) msg->lParam, L"ImmersiveColorSet") == 0 && !change_pending) {
+		change_pending = true;
+		g_idle_add(on_windows_colors_changed, NULL);
+	}
+	return GDK_FILTER_CONTINUE;
+}
+
+void color_scheme_follow_system(bool follow) {
+	if(!gtk_settings_get_default()) return;
+	if(follow) {
+		if(!following) gdk_window_add_filter(NULL, on_message, NULL);
+		following = true;
+		apply_windows_colors();
+		return;
+	}
+	if(following) {
+		gdk_window_remove_filter(NULL, on_message, NULL);
+		following = false;
+		g_object_set(gtk_settings_get_default(), "gtk-application-prefer-dark-theme", FALSE, NULL);
+	}
+	// title bars match an explicitly chosen dark theme (Adwaita dark, HighContrast inverse)
+	update_title_bars(gtk_theme == 1 || gtk_theme == 3);
+}
+
+#else
 
 #define PORTAL_BUS_NAME "org.freedesktop.portal.Desktop"
 #define PORTAL_OBJECT_PATH "/org/freedesktop/portal/desktop"
@@ -48,14 +170,6 @@ static void apply_color_scheme(GVariant *value) {
 		g_object_set(gtk_settings_get_default(), "gtk-application-prefer-dark-theme", dark, NULL);
 	}
 	g_variant_unref(v);
-}
-
-static gboolean refresh_colors(gpointer) {
-	// reload_history() would invalidate the history entry of a result that is being added
-	if(b_busy_result) return TRUE;
-	update_colors(false);
-	reload_history();
-	return FALSE;
 }
 
 static void on_setting_changed(GDBusConnection*, const gchar*, const gchar*, const gchar*, const gchar*, GVariant *parameters, gpointer) {
@@ -98,5 +212,7 @@ void color_scheme_follow_system(bool follow) {
 	g_variant_unref(value);
 	g_variant_unref(reply);
 }
+
+#endif /* _WIN32 */
 
 #endif
