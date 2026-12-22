@@ -46,6 +46,7 @@ EvaluationOptions search_eo;
 PrintOptions search_po;
 bool search_complex_angle_form = false;
 bool search_ignore_locale = false;
+bool search_translate_names = true;
 bool search_adaptive_interval_display = true;
 bool search_do_imaginary_j = false;
 string search_default_currency;
@@ -698,6 +699,7 @@ void load_preferences_search() {
 	search_eo.interval_calculation = INTERVAL_CALCULATION_VARIANCE_FORMULA;
 	search_complex_angle_form = false;
 	search_ignore_locale = false;
+	search_translate_names = true;
 	search_adaptive_interval_display = true;
 
 	bool search_simplified_percentage = true;
@@ -731,6 +733,8 @@ void load_preferences_search() {
 					parse_qalculate_version(svalue, version_numbers);
 				} else if(svar == "ignore_locale") {
 					search_ignore_locale = v;
+				} else if(svar == "translate_names") {
+					search_translate_names = v;
 				} else if(svar == "default_currency") {
 					search_default_currency = svalue;
 				} else if(svar == "min_deci") {
@@ -987,6 +991,9 @@ int main (int argc, char *argv[]) {
 	CALCULATOR->setExchangeRatesWarningEnabled(false);
 	load_preferences_search();
 
+#if (QALCULATE_MAJOR_VERSION > 5 || (QALCULATE_MAJOR_VERSION == 5 && QALCULATE_MINOR_VERSION > 13))
+	if(!search_translate_names) CALCULATOR->setLoadingOfLocalizedNamesDisabled(true);
+#endif
 	CALCULATOR->loadExchangeRates();
 	if(!CALCULATOR->loadGlobalDefinitions()) g_print(_("Failed to load global definitions!\n"));
 	CALCULATOR->loadLocalDefinitions();

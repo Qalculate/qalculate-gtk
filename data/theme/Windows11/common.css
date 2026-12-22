@@ -9,6 +9,7 @@
 
 /* Windows 11 text size (the default system font size is 9 pt) */
 window, dialog, tooltip {
+	font-family: "Segoe UI Variable Text", "Segoe UI", sans-serif;
 	font-size: 14px;
 }
 
@@ -231,7 +232,7 @@ button.digit:active, button.digit:backdrop:active {
 
 /* Text boxes */
 
-spinbutton:not(.vertical), entry, spinbutton:not(.vertical):backdrop, entry:backdrop {
+spinbutton:not(.vertical), entry, spinbutton:not(.vertical):backdrop, entry:backdrop, entry.read-only:focus, entry.read-only:focus:backdrop {
 	color: @w11_text;
 	border-color: @w11_stroke;
 	border-bottom-color: @w11_field_bottom;
@@ -242,11 +243,29 @@ spinbutton:not(.vertical), entry, spinbutton:not(.vertical):backdrop, entry:back
 	text-shadow: none;
 }
 
-spinbutton:focus:not(.vertical), entry:focus, spinbutton:focus:not(.vertical):backdrop, entry:focus:backdrop {
+spinbutton:focus:not(.vertical), entry:not(.read-only):focus, spinbutton:focus:not(.vertical):backdrop, entry:not(.read-only):focus:backdrop {
 	border-color: @w11_stroke;
 	border-bottom-color: @w11_accent;
 	background-color: @w11_field_focus;
 	box-shadow: inset 0 -1px @w11_accent;
+}
+
+textview:not(.read-only):not(.expressionedit):focus > text {
+	border-color: @w11_stroke;
+	border-bottom-color: @w11_accent;
+	background-color: @w11_field_focus;
+	box-shadow: inset 0 -2px @w11_accent;
+}
+
+textview:not(.read-only):not(.expressionedit) > text {
+	color: @w11_text;
+	border-color: @w11_stroke;
+	border-bottom-color: @w11_field_bottom;
+	background-color: @w11_field;
+	background-image: none;
+	box-shadow: none;
+	text-shadow: none;
+	box-shadow: inset 0 -1px @w11_field_bottom
 }
 
 spinbutton:disabled:not(.vertical), entry:disabled, spinbutton:disabled:not(.vertical):backdrop, entry:disabled:backdrop {

@@ -168,6 +168,10 @@ void create_application(GtkApplication *app) {
 
 	while(gtk_events_pending()) gtk_main_iteration();
 
+#if (QALCULATE_MAJOR_VERSION > 5 || (QALCULATE_MAJOR_VERSION == 5 && QALCULATE_MINOR_VERSION > 13))
+	if(!translate_names) CALCULATOR->setLoadingOfLocalizedNamesDisabled(true);
+#endif
+
 	CALCULATOR->loadExchangeRates();
 
 	//load global definitions

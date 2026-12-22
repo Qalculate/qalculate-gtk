@@ -136,7 +136,7 @@ bool scientific_notminuslast = true;
 bool scientific_noprefix = true;
 int auto_prefix = 0;
 
-bool ignore_locale = false;
+bool ignore_locale = false, translate_names = true;
 string custom_lang;
 
 string default_currency;
@@ -6068,6 +6068,7 @@ void load_preferences() {
 	close_with_esc = -1;
 
 	ignore_locale = false;
+	translate_names = true;
 
 	automatic_fraction = false;
 	default_fraction_fraction = -1;
@@ -6223,6 +6224,8 @@ void load_preferences() {
 						default_currency = svalue;
 					} else if(svar == "ignore_locale") {
 						ignore_locale = v;
+					} else if(svar == "translate_names") {
+						translate_names = v;
 					} else if(svar == "window_title_mode") {
 						if(v >= 0 && v <= 4) title_type = v;
 					} else if(svar == "check_version") {
@@ -6764,6 +6767,7 @@ bool save_preferences(bool mode, bool allow_cancel) {
 	if(!custom_lang.empty()) fprintf(file, "language=%s\n", custom_lang.c_str());
 	if(!default_currency.empty()) fprintf(file, "default_currency=%s\n", default_currency.c_str());
 	fprintf(file, "ignore_locale=%i\n", ignore_locale);
+	if(!translate_names) fprintf(file, "translate_names=%i\n", translate_names);
 	fprintf(file, "load_global_definitions=%i\n", load_global_defs);
 	fprintf(file, "local_currency_conversion=%i\n", evalops.local_currency_conversion);
 	fprintf(file, "use_binary_prefixes=%i\n", CALCULATOR->usesBinaryPrefixes());
@@ -8960,16 +8964,6 @@ void create_main_window() {
 	matrix_mstruct = new MathStructure();
 	mbak_convert.setUndefined();
 
-#ifdef _WIN32
-	// Windows 11 look (data/theme/Windows11), unless another theme has been chosen
-	if(gtk_theme < 0 && !g_getenv("GTK_THEME")) {
-		gchar *theme_name = NULL;
-		g_object_get(gtk_settings_get_default(), "gtk-theme-name", &theme_name, NULL);
-		if(!theme_name || g_strcmp0(theme_name, "Adwaita") == 0) g_object_set(gtk_settings_get_default(), "gtk-theme-name", "Windows11", NULL);
-		g_free(theme_name);
-	}
-#endif
-
 	main_builder = getBuilder("main.ui");
 	g_assert(main_builder != NULL);
 
@@ -9015,12 +9009,14 @@ void create_main_window() {
 		app_provider_theme = gtk_css_provider_new();
 		gtk_style_context_add_provider_for_screen(gdk_screen_get_default(), GTK_STYLE_PROVIDER(app_provider_theme), GTK_STYLE_PROVIDER_PRIORITY_APPLICATION);
 		// on Windows: title bar matching the chosen theme
-		color_scheme_follow_system(false);
+		color_scheme_follow_system(gtk_theme == 4 || gtk_theme == 5);
 		switch(gtk_theme) {
-			case 0: {gtk_css_provider_load_from_resource(app_provider_theme, "/org/gtk/libgtk/theme/Adwaita/gtk-contained.css"); break;}
+			case 0: {gtk_css_provider_load_from_resource(app_provider_theme, "/org/gtk/libgtk/theme/Adwaita/gtk-dark.css"); break;}
 			case 1: {gtk_css_provider_load_from_resource(app_provider_theme, "/org/gtk/libgtk/theme/Adwaita/gtk-contained-dark.css"); break;}
 			case 2: {gtk_css_provider_load_from_resource(app_provider_theme, "/org/gtk/libgtk/theme/HighContrast/gtk-contained.css"); break;}
 			case 3: {gtk_css_provider_load_from_resource(app_provider_theme, "/org/gtk/libgtk/theme/HighContrast/gtk-contained-inverse.css"); break;}
+			case 4: {gtk_css_provider_load_from_resource(app_provider_theme, "/org/gtk/libgtk/theme/Windows11/gtk.css"); break;}
+			case 5: {gtk_css_provider_load_from_resource(app_provider_theme, "/org/gtk/libgtk/theme/Windows11/gtk-dark.css"); break;}
 		}
 	}
 #endif

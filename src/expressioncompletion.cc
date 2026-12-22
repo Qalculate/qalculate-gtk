@@ -1446,7 +1446,25 @@ void do_completion(bool to_menu, bool force) {
 				} else if(item && to_type == 5) {
 					if(item->type() == TYPE_UNIT && ((Unit*) item)->isCurrency() && (to_menu || !item->isHidden() || item == CALCULATOR->getLocalCurrency()) && item != exact_unit) b_match = 6;
 				} else if(item && to_type == 2 && str.empty() && current_from_struct) {
-					if(item->type() == TYPE_VARIABLE && (item == CALCULATOR->v_percent || item == CALCULATOR->v_permille) && current_from_struct->isNumber() && !current_from_struct->isInteger() && !current_from_struct->number().imaginaryPartIsNonZero()) b_match = 2;
+					if(item->type() == TYPE_VARIABLE && ((Variable*) item)->isKnown()) {
+						if((item == CALCULATOR->getVariableById(VARIABLE_ID_PERCENT) || item == CALCULATOR->getVariableById(VARIABLE_ID_PERMILLE)) && current_from_struct->isNumber() && !current_from_struct->isInteger() && !current_from_struct->number().imaginaryPartIsNonZero()) {
+							b_match = 2;
+						} else if(current_from_struct->isNumber() && current_from_struct->number() > 10000) {
+							if(item->referenceName() == "thousand") {
+								b_match = 2;
+							} else if(current_from_struct->number() > 1000000L) {
+								if(item->referenceName() == "million") {
+									b_match = 2;
+								} else if(((KnownVariable*) item)->expression() == "1E9" && current_from_struct->number() > Number(1, 1, 9)) {
+									Variable *v = CALCULATOR->getActiveVariable("thousand");
+									if(!v || item->category() == v->category()) b_match = 2;
+								} else if(((KnownVariable*) item)->expression() == "1E12" && current_from_struct->number() > Number(1, 1, 12)) {
+									Variable *v = CALCULATOR->getActiveVariable("thousand");
+									if(!v || item->category() == v->category()) b_match = 2;
+								}
+							}
+						}
+					}
 				} else if(prefix && to_type < 2) {
 					for(size_t name_i = 1; name_i <= prefix->countNames() && !b_match; name_i++) {
 						const string *pname = &prefix->getName(name_i).name;

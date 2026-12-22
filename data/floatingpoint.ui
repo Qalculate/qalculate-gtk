@@ -217,13 +217,16 @@
                 <property name="xalign">1</property>
                 <property name="primary-icon-activatable">False</property>
                 <property name="secondary-icon-activatable">False</property>
+                <style>
+                  <class name="read-only"/>
+                </style>
               </object>
               <packing>
                 <property name="left-attach">1</property>
                 <property name="top-attach">8</property>
               </packing>
             </child>
-	    <child>
+            <child>
               <object class="GtkEntry" id="fp_entry_floathex">
                 <property name="visible">True</property>
                 <property name="can-focus">True</property>
@@ -233,6 +236,9 @@
                 <property name="xalign">1</property>
                 <property name="primary-icon-activatable">False</property>
                 <property name="secondary-icon-activatable">False</property>
+                <style>
+                  <class name="read-only"/>
+                </style>
               </object>
               <packing>
                 <property name="left-attach">1</property>
@@ -249,6 +255,9 @@
                 <property name="xalign">1</property>
                 <property name="primary-icon-activatable">False</property>
                 <property name="secondary-icon-activatable">False</property>
+                <style>
+                  <class name="read-only"/>
+                </style>
               </object>
               <packing>
                 <property name="left-attach">1</property>
@@ -264,6 +273,9 @@
                 <property name="xalign">1</property>
                 <property name="primary-icon-activatable">False</property>
                 <property name="secondary-icon-activatable">False</property>
+                <style>
+                  <class name="read-only"/>
+                </style>
               </object>
               <packing>
                 <property name="left-attach">1</property>

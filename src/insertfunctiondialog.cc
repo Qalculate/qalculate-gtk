@@ -786,6 +786,7 @@ void insert_function(MathFunction *f, GtkWindow *parent, bool add_to_menu) {
 		GtkWidget *descr = gtk_text_view_new();
 		gtk_text_view_set_wrap_mode(GTK_TEXT_VIEW(descr), GTK_WRAP_WORD);
 		gtk_text_view_set_editable(GTK_TEXT_VIEW(descr), FALSE);
+		gtk_style_context_add_class(gtk_widget_get_style_context(descr), "read-only");
 		GtkTextBuffer *buffer = gtk_text_view_get_buffer(GTK_TEXT_VIEW(descr));
 		string str;
 		if(!f->description().empty()) str += f->description();

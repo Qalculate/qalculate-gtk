@@ -35,7 +35,7 @@ extern bool display_expression_status;
 extern std::string text_color;
 extern bool text_color_set;
 extern bool show_parsed_instead_of_result;
-extern bool ignore_locale;
+extern bool ignore_locale, translate_names;
 extern bool rpn_keys;
 extern int close_with_esc;
 extern bool check_version;

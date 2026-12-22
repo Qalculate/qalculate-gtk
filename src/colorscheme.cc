@@ -105,10 +105,15 @@ static void update_title_bars(bool dark) {
 }
 
 static void apply_windows_colors() {
-	bool dark = windows_apps_use_dark();
-	g_object_set(gtk_settings_get_default(), "gtk-application-prefer-dark-theme", dark, NULL);
-	update_accent(dark);
-	update_title_bars(dark);
+	if(gtk_theme < 0) {
+		bool dark = windows_apps_use_dark();
+		g_object_set(gtk_settings_get_default(), "gtk-application-prefer-dark-theme", dark, NULL);
+		update_title_bars(dark);
+	} else {
+		update_accent(gtk_theme % 2 == 1);
+		update_title_bars(gtk_theme % 2 == 1);
+		g_object_set(gtk_settings_get_default(), "gtk-application-prefer-dark-theme", FALSE, NULL);
+	}
 }
 
 static gboolean on_windows_colors_changed(gpointer) {
@@ -119,6 +124,7 @@ static gboolean on_windows_colors_changed(gpointer) {
 	if(refresh_colors(NULL)) g_timeout_add_full(G_PRIORITY_DEFAULT_IDLE, 100, refresh_colors, NULL, NULL);
 	return FALSE;
 }
+
 
 // WM_SETTINGCHANGE "ImmersiveColorSet" is sent to every top-level window when the app mode or accent color changes,
 // WM_SYSCOLORCHANGE when the system colors (e.g. the highlight color) change
@@ -144,8 +150,8 @@ void color_scheme_follow_system(bool follow) {
 		following = false;
 		g_object_set(gtk_settings_get_default(), "gtk-application-prefer-dark-theme", FALSE, NULL);
 	}
-	// title bars match an explicitly chosen dark theme (Adwaita dark, HighContrast inverse)
-	update_title_bars(gtk_theme == 1 || gtk_theme == 3);
+	// title bars match an explicitly chosen dark theme
+	update_title_bars(gtk_theme % 2 == 1);
 }
 
 #else
