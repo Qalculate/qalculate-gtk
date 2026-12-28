@@ -66,11 +66,11 @@ msgstr ""
 
 #: data/qalculate-gtk.noinst.appdata.xml:26
 msgid "The main window with history visible"
-msgstr ""
+msgstr "A janela principal com o histórico visível"
 
 #: data/qalculate-gtk.noinst.appdata.xml:30
 msgid "The main window with keypad visible"
-msgstr ""
+msgstr "A janela principal com o teclado visível"
 
 #: data/argumentrules.ui:22 data/functionedit.ui:635
 msgid "Argument Rules"
@@ -2735,13 +2735,6 @@ msgid "Allow multiple instances"
 msgstr "Permitir várias instâncias"
 
 #: data/preferences.ui:242
-#, fuzzy
-#| msgid ""
-#| "Allow multiple instances of the Qalculate! main window to be open at the "
-#| "same time.\n"
-#| "\n"
-#| "Note that only the mode, history and definitions of the last closed "
-#| "instance will be saved."
 msgid ""
 "Allow multiple instances of the Qalculate! main window to be open at the "
 "same time.\n"
@@ -2749,11 +2742,11 @@ msgid ""
 "Note that only the mode, history and definitions of the last closed instance "
 "will be saved."
 msgstr ""
-"Permite que várias instâncias da janela principal do Qalculate! sejam "
-"abertas. \n"
+"Permite que várias instâncias da janela principal do Qalculate! estejam "
+"abertas ao mesmo tempo.\n"
 "\n"
-"Observe que apenas o modo, histórico e definições da última instância "
-"fechada serão guardados."
+"Tenha em atenção que só serão guardados o modo, o histórico e as definições "
+"da última instância fechada."
 
 #: data/preferences.ui:257
 msgid "Notify when a new version is available"
@@ -2971,20 +2964,16 @@ msgid "Hide all"
 msgstr "Ocultar tudo"
 
 #: data/preferences.ui:876
-#, fuzzy
-#| msgid "Show Parsed Expression"
 msgid "Show result above expression"
-msgstr "Mostrar expressão analisada"
+msgstr "Mostrar o resultado acima da expressão"
 
 #: data/preferences.ui:903
 msgid "Number of expression lines"
 msgstr "Número de linhas de expressão"
 
 #: data/preferences.ui:929
-#, fuzzy
-#| msgid "Custom result font"
 msgid "Custom result height"
-msgstr "Fonte do resultado personalizada"
+msgstr "Altura do resultado personalizada"
 
 #: data/preferences.ui:969
 msgid "Display expression status"
@@ -3180,18 +3169,16 @@ msgid "Digit grouping"
 msgstr "Agrupamento de dígitos"
 
 #: data/preferences.ui:1452
-#, fuzzy
 msgid "Standard"
-msgstr "padrão"
+msgstr "Padrão"
 
 #: data/preferences.ui:1453
-#, fuzzy
 msgid "Local"
-msgstr "local"
+msgstr "Local"
 
 #: data/preferences.ui:1454
 msgid "Custom"
-msgstr ""
+msgstr "Personalizado"
 
 #: data/preferences.ui:1511
 msgid "Multiplication sign"
@@ -3329,9 +3316,8 @@ msgid "Text color"
 msgstr "Cor do texto"
 
 #: data/preferences.ui:2341
-#, fuzzy
 msgid "Highlight parenthesis background"
-msgstr "Parêntese direito"
+msgstr "Realçar o fundo dos parênteses"
 
 #: data/preferences.ui:2394
 msgid "Custom application font"
@@ -4619,19 +4605,15 @@ msgid "Inactive"
 msgstr "Inativo"
 
 #: src/functionsdialog.cc:303
-#, fuzzy, c-format
-#| msgid ""
-#| "Retrieves data from the %s data set for a given object and property. If "
-#| "\"%s\" is typed as property, a dialog window will pop up with all "
-#| "properties of the object."
+#, c-format
 msgid ""
 "Retrieves data from the %s data set for a given object and property. If "
 "\"%s\" is typed as property, a dialog window will pop up with all properties "
 "of the object."
 msgstr ""
-"Recupera dados do conjunto de dados %s para um determinado objeto e "
-"propriedade. Se \"%s\" for digitado como propriedade, uma janela de diálogo "
-"será exibida com todas as propriedades do objeto."
+"Obtém dados do conjunto de dados %s para um determinado objeto e "
+"propriedade. Se escrever \"%s\" como propriedade, abre-se uma janela de "
+"diálogo com todas as propriedades do objeto."
 
 #: src/functionsdialog.cc:315 src/insertfunctiondialog.cc:794
 msgid "Example:"
@@ -5341,6 +5323,8 @@ msgid ""
 "Deactivation of interval arithmetic might result in inaccurate output. Do "
 "you want to deactivate it anyway?"
 msgstr ""
+"Desativar a aritmética de intervalos pode dar resultados imprecisos. "
+"Pretende desativá-la mesmo assim?"
 
 #: src/menubar.cc:1217
 msgid "Save Mode"
